@@ -77,9 +77,44 @@ html[data-theme=dark] .facts li{background:#122325}
 html[data-theme=dark] .btn-main{background:#2f8f77}html[data-theme=dark] .btn-main:hover{background:#3aa58b}
 html[data-theme=dark] .btn-alt{background:#1d3a35;color:#cfeee3;border-color:#2f5249}
 html[data-theme=dark] .card:hover{border-color:#3f7a6a;box-shadow:0 20px 48px rgba(0,0,0,.5)}.prio{display:block;font-size:.78rem;font-weight:700;color:var(--muted);margin:-.1rem 0 .2rem}.badge.con{background:#f6e7d3;color:#7e4b1c}.badge.pro{background:#dcefe6;color:#0d5244}.con-t{color:#7e4b1c;font-size:.82rem}.pro-t{color:#0d5244;font-size:.82rem}.card.soon{background:var(--surface);animation-delay:.05s}.card.soon::before{background:linear-gradient(90deg,#cfd9d3,#e3e8e4)}.card.soon h3{font-size:1.2rem}.card.soon .statement{font-size:.9rem;background:#f3f6f1;border-inline-start-color:#b7c7bd}.card.soon .statement+.statement{margin-top:-.5rem}.soon-note{margin-top:auto;display:flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;color:var(--muted);padding-top:.6rem;border-top:1px dashed var(--line)}.soon-note .dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,164,65,.2)}html[data-theme=dark] .badge.con{background:#3a2a1a;color:#f0c08a}html[data-theme=dark] .badge.pro{background:#1d3a35;color:#9fe0c9}html[data-theme=dark] .con-t{color:#f0c08a}html[data-theme=dark] .pro-t{color:#9fe0c9}html[data-theme=dark] .card.soon .statement{background:#122325;border-inline-start-color:#35605a}</style>
-</head>
+<style id="tone">
+/* ---- fix: dark hover on icon buttons ---- */
+html[data-theme=dark] .icon-btn:hover,html[data-theme=dark] .theme-toggle:hover{background:#2a5048!important;border-color:#4a8b7e}
+.icon-btn:hover,.theme-toggle:hover{border-color:#9cc3b4}
+/* ---- tooltips ---- */
+.icon-btn,.theme-toggle{position:relative}
+.icon-btn::after,.theme-toggle::after{content:attr(data-tip);position:absolute;top:calc(100% + .55rem);left:0;z-index:30;padding:.35rem .7rem;border-radius:.5rem;background:#0f332d;color:#f6fbf7;font-size:.78rem!important;font-weight:600;line-height:1.6;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.28);opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .18s,transform .18s}
+.icon-btn:hover::after,.icon-btn:focus-visible::after,.theme-toggle:hover::after,.theme-toggle:focus-visible::after{opacity:1;transform:none}
+html[data-theme=dark] .icon-btn::after,html[data-theme=dark] .theme-toggle::after{background:#e8f2ec;color:#10231f}
+@media (hover:none){.icon-btn::after,.theme-toggle::after{display:none}}
+/* ---- soft, varied text palette (light) ---- */
+:root{--c-h2:#17594f;--c-h3:#3b4a96;--c-h4:#9a5f0b;--c-strong:#8a3b52;--c-link:#2358a8;--c-kicker:#a8456a;--text-soft:#2a3b36}
+body{color:var(--text-soft)}
+html[data-theme] :is(.chapter,.panel,.results,.content,.toc,dialog,.card,.qa-body,.cite-card,.field-card) :is(h1,h2){font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif;color:var(--c-h2);font-weight:800}
+html[data-theme] :is(.chapter,.panel,.results,.content,.dialog,dialog,.card,.qa-body,.cite-card,.field-card,.section-head) :is(h3){font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif;color:var(--c-h3);font-weight:760}
+html[data-theme] :is(.chapter,.panel,.results,.dialog,dialog,.qa-body,.practice-group) h4{color:var(--c-h4)}
+html[data-theme] .panel-head h1,.content-head h2{font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif}
+html[data-theme] .panel-head h1{color:var(--c-h2)}
+html[data-theme] main :is(p,li,td,dd) strong,main :is(p,li,td,dd) b{color:var(--c-strong)}
+html[data-theme] main :is(p,li,dd) a:not(.btn):not(.text-action):not(.jump){color:var(--c-link)}
+html[data-theme] .chapter-number,.num,.card-tag,.stage-top p,.prio,.q-num{color:var(--c-kicker)}
+.field-card[data-kind="آسیب"] .card-tag{color:#a1581a}.field-card[data-kind="پرسشگری"] .card-tag{color:#3b4a96}
+html[data-theme] .card h3{color:var(--c-h3)}
+html[data-theme] .statement,.quote,.callout{color:#2b3f3a}
+/* ---- soft, varied text palette (dark) ---- */
+html[data-theme=dark]{--c-h2:#8fdcc6;--c-h3:#b3c0fa;--c-h4:#f3c883;--c-strong:#f4b9a6;--c-link:#8fcbf0;--c-kicker:#f0a3bd;--text-soft:#cfdcd4}
+html[data-theme=dark] body{color:var(--text-soft)}
+html[data-theme=dark] .statement,html[data-theme=dark] .quote,html[data-theme=dark] .callout,html[data-theme=dark] .qa-body{color:#d3e0d8}
+html[data-theme=dark] .field-card[data-kind="آسیب"] .card-tag{color:#f2bc84}
+html[data-theme=dark] .field-card[data-kind="پرسشگری"] .card-tag{color:#aab8f6}
+html[data-theme=dark] .chapter-number,html[data-theme=dark] .num,html[data-theme=dark] .prio,html[data-theme=dark] .q-num,html[data-theme=dark] .field-card .card-tag{color:var(--c-kicker)}
+html[data-theme=dark] .field-card[data-kind="آسیب"] .card-tag{color:#f2bc84!important}
+html[data-theme=dark] .field-card[data-kind="پرسشگری"] .card-tag{color:#aab8f6!important}
+html[data-theme=dark] .qa summary{color:#e3ece6}
+html[data-theme=dark] .qa summary .q-num{color:#f0a3bd}
+</style></head>
 <body>
-<header class="bar"><div class="frame"><a class="brand" href="./"><i aria-hidden="true">پ</i><span>پرسا<small>مرکز مناظره‌ها</small></span></a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" title="حالت تیره / روشن">☾</button></div></header>
+<header class="bar"><div class="frame"><a class="brand" href="./"><i aria-hidden="true">پ</i><span>پرسا<small>مرکز مناظره‌ها</small></span></a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" data-tip="تغییر حالت تیره / روشن">☾</button></div></header>
 <main class="frame">
 <section class="hero"><small>کرسی آزاداندیشی</small><h1>مرکز مناظره‌های پرسا</h1><p>برای هر گزاره، یک راهنمای کامل مناظره و یک بانک پرسش و پاسخ آماده است. گزاره را انتخاب کنید و از همان‌جا وارد شوید.</p></section>
 <div class="section-title"><h2>گزاره‌ها</h2><span>به ترتیب اولویت · ۸ گزاره</span></div>
