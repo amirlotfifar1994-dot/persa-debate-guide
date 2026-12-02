@@ -983,7 +983,7 @@ html[data-theme=dark] .defence-grid .field-card:first-child{background:linear-gr
 </style><meta name="description" content="راهنمای مناظرهٔ گزارهٔ اول کرسی آزاداندیشی: هوش مصنوعی در دانشگاه — مسیر سخنرانی، استدلال‌ها، نظریه‌ها، شواهد و تمرین.">
 <meta name="robots" content="noindex,nofollow"><meta property="og:title" content="پرسا | راهنمای مناظره"><meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f5245'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white' font-family='Tahoma'%3E%D9%BE%3C/text%3E%3C/svg%3E">
-<script>try{if(sessionStorage.getItem('persa-auth')!=='1')document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
+<script>try{if(!(+localStorage.getItem('persa-auth-until')>Date.now()))document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
 <style id="gate">
 html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
 #gate{display:none}html.locked #gate{display:grid}
@@ -996,6 +996,49 @@ html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
 #gate button{margin-top:.8rem;width:100%;padding:.65rem;border:0;border-radius:.7rem;background:#0f5245;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
 #gate .g-err{min-height:1.4rem;margin:.5rem 0 0;color:#b3402a;font-size:.85rem}
 #gate form.shake{animation:sh .35s}@keyframes sh{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style><style id="pro">
+:root{--gold:#d9a441;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font-feature-settings:"ss01","kern";letter-spacing:-.003em}
+.panel-head h1,.banner h1{letter-spacing:-.025em}
+.panel-head{padding-bottom:1rem;margin-bottom:1.3rem;border-bottom:1px solid var(--line);position:relative}
+.panel-head::after{content:"";position:absolute;bottom:-1px;inset-inline-start:0;width:5rem;height:3px;border-radius:3px;background:linear-gradient(90deg,#2c8a74,var(--gold))}
+.workspace-nav a{position:relative}
+.workspace-nav a[aria-current=page]::after{content:"";position:absolute;bottom:-.55rem;left:50%;width:1.2rem;height:3px;margin-left:-.6rem;border-radius:3px;background:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1.1rem 0 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:.85rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.8rem}
+.stat b{font-size:1.65rem;line-height:1;color:var(--accent-strong);font-variant-numeric:tabular-nums;font-weight:800}
+.stat span{font-size:.85rem;color:var(--muted);line-height:1.5}
+.stat i{display:none;place-items:center;width:2.4rem;height:2.4rem;border-radius:.75rem;background:var(--wash);font-style:normal;font-size:1.15rem}
+.field-card,.cite-card,.panel{overflow:hidden}
+.field-card{background-image:linear-gradient(180deg,rgba(63,143,120,.06),transparent 5rem)}
+.field-card .card-tag{display:inline-block;padding:.1rem .6rem;border-radius:2rem;background:var(--wash);font-size:.78rem;font-weight:700;align-self:flex-start}
+.defence-grid>*,.cite-grid>*,.field-grid>*{animation:rise .5s var(--ease) both}
+.defence-grid>*:nth-child(2),.cite-grid>*:nth-child(2){animation-delay:.06s}
+.defence-grid>*:nth-child(3),.cite-grid>*:nth-child(3){animation-delay:.12s}
+.defence-grid>*:nth-child(4),.cite-grid>*:nth-child(4){animation-delay:.18s}
+.quote::before{content:"\201C";position:absolute;top:-.2rem;inset-inline-end:.8rem;font-size:3.6rem;line-height:1;color:rgba(63,143,120,.22);font-family:Georgia,serif;pointer-events:none}
+.stage-top p{color:var(--accent-strong)}
+.table-wrap{background:var(--surface)}
+th[scope=row]{font-weight:760}
+.chapter{padding:clamp(1rem,2.4vw,1.8rem)}
+.chapter p{max-width:68ch}
+.chapter h2{letter-spacing:-.02em}
+.site-foot{border-top:1px solid var(--line);margin-top:1rem;padding-top:1.4rem!important}
+.site-foot a{color:var(--accent-strong);text-decoration:none;margin-inline:.5rem;font-weight:700}
+.site-foot a:hover{text-decoration:underline}
+#gate form{border:1px solid #d6e3da}
+#gate .g-lock{margin:.2rem 0 .6rem;font-size:.78rem;color:#6b7f78}
+@media (max-width:840px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-nav a[aria-current=page]::after{display:none}}
+@media (max-width:420px){.stat{padding:.65rem .75rem}.stat b{font-size:1.35rem}.stat i{display:none}}
+html[data-theme=dark] .stat{background:var(--surface);border-color:var(--line)}
+html[data-theme=dark] .stat i{background:#1d3a35}
+html[data-theme=dark] .stat b{color:#7fd8bd}
+html[data-theme=dark] .field-card{background-image:linear-gradient(180deg,rgba(95,196,168,.08),transparent 5rem)}
+html[data-theme=dark] .field-card .card-tag{background:#1d3a35}
+html[data-theme=dark] .site-foot{color:#8aa39b!important;border-color:var(--line)}
+html[data-theme=dark] .site-foot a{color:#7fd8bd}
+html[data-theme=dark] .panel-head{border-color:var(--line)}
+@media print{.stats,.theme-toggle,#gate{display:none!important}body::before{content:"پرسا · راهنمای مناظرهٔ گزارهٔ اول";display:block;font-weight:800;font-size:1.1rem;border-bottom:2px solid #000;margin-bottom:.8rem;padding-bottom:.3rem}}
 </style></head>
 <body id="top">
 <a class="skip" href="#workspace">رفتن به محتوای اصلی</a>
@@ -1010,6 +1053,7 @@ html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
   <p class="banner-statement">«استفاده گسترده از هوش مصنوعی در دانشگاه‌ها، روحیه پرسشگری و تفکر نقادانه دانشجویان را تضعیف می‌کند.»</p></div>
   <div class="stance-box"><h2>موضع پرسا · مخالف گزاره</h2><p>پذیرش پاسخ آماده خطر دارد و شیوهٔ استفاده می‌تواند نتیجه را تغییر دهد. <strong>شواهد بررسی‌شده برای حکم کلی دربارهٔ هر دو پیامد در دانشگاه کافی نیستند.</strong></p></div>
 </header>
+<div class="stats" aria-label="خلاصهٔ محتوا"><div class="stat"><i aria-hidden="true">📘</i><div><b>۱۸</b><span>فصل در کتابچه</span></div></div><div class="stat"><i aria-hidden="true">❓</i><div><b>۱۲۰</b><span>پرسش و پاسخ</span></div></div><div class="stat"><i aria-hidden="true">🗂</i><div><b>۲۵</b><span>کارت استنادی</span></div></div><div class="stat"><i aria-hidden="true">🎯</i><div><b>۶</b><span>تمرین اعتراض</span></div></div></div>
 <div class="session-layout">
   <section class="panel" aria-labelledby="speech-title"><h2 id="speech-title">مسیر سخنرانی</h2>
   <div class="stage-tabs" role="tablist" aria-label="مراحل سخنرانی"><button role="tab" type="button" id="step-0" aria-controls="speech-0" aria-selected="true" tabindex="0"><span class="step">۱</span>آغاز</button><button role="tab" type="button" id="step-1" aria-controls="speech-1" aria-selected="false" tabindex="-1"><span class="step">۲</span>پاسخ به حریف</button><button role="tab" type="button" id="step-2" aria-controls="speech-2" aria-selected="false" tabindex="-1"><span class="step">۳</span>جمع‌بندی</button></div>
@@ -2775,5 +2819,5 @@ const chapters = [...document.querySelectorAll('#book > .chapter')];
 
 </script>
 <div class="progress" aria-hidden="true"><i id="pbar"></i></div><button type="button" class="to-top" id="totop" aria-label="بازگشت به بالا">↑</button>
-<script>(()=>{const b=document.getElementById('pbar'),t=document.getElementById('totop');const u=()=>{const h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';t.classList.toggle('show',h.scrollTop>600)};addEventListener('scroll',u,{passive:true});t.onclick=()=>scrollTo({top:0,behavior:'smooth'});u()})();</script><script>(()=>{const h=document.documentElement,b=document.getElementById('theme-toggle');const k='persa-theme';let t=null;try{t=localStorage.getItem(k)}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const set=v=>{h.dataset.theme=v;if(b){b.textContent=v==='dark'?'☀':'☾';b.setAttribute('aria-pressed',v==='dark')}const m=document.querySelector('meta[name=theme-color]');if(m)m.content=v==='dark'?'#0e1b19':'#14323d'};set(t);b&&b.addEventListener('click',()=>{t=h.dataset.theme==='dark'?'light':'dark';set(t);try{localStorage.setItem(k,t)}catch(e){}})})();</script><footer class="site-foot" style="text-align:center;color:#6b7f78;font-size:.82rem;padding:1.2rem 1rem 2rem">پرسا · راهنمای مناظرهٔ گزارهٔ اول · کرسی آزاداندیشی</footer><div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>برای ورود، رمز عبور را وارد کنید.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز عبور" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
-<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{sessionStorage.setItem('persa-auth','1')}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز نادرست است.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script></body></html>
+<script>(()=>{const b=document.getElementById('pbar'),t=document.getElementById('totop');const u=()=>{const h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';t.classList.toggle('show',h.scrollTop>600)};addEventListener('scroll',u,{passive:true});t.onclick=()=>scrollTo({top:0,behavior:'smooth'});u()})();</script><script>(()=>{const h=document.documentElement,b=document.getElementById('theme-toggle');const k='persa-theme';let t=null;try{t=localStorage.getItem(k)}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const set=v=>{h.dataset.theme=v;if(b){b.textContent=v==='dark'?'☀':'☾';b.setAttribute('aria-pressed',v==='dark')}const m=document.querySelector('meta[name=theme-color]');if(m)m.content=v==='dark'?'#0e1b19':'#14323d'};set(t);b&&b.addEventListener('click',()=>{t=h.dataset.theme==='dark'?'light':'dark';set(t);try{localStorage.setItem(k,t)}catch(e){}})})();</script><footer class="site-foot" style="text-align:center;color:#6b7f78;font-size:.82rem;padding:1.2rem 1rem 2rem"><nav aria-label="پیوندهای پایین صفحه"><a href="#session">مسیر جلسه</a><a href="#arguments">استدلال‌ها</a><a href="#evidence">شواهد</a><a href="#rehearsal">تمرین</a><a href="#library">کتابچه</a></nav><p style="margin:.7rem 0 0">پرسا · راهنمای مناظرهٔ گزارهٔ اول · کرسی آزاداندیشی</p></footer><div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>برای ورود، رمز عبور را وارد کنید.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز عبور" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
+<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز نادرست است.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script></body></html>
