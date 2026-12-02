@@ -255,7 +255,7 @@ html[data-theme=dark] .qa-tools button[aria-pressed=true]{background:#4a3a14;bor
 .phrase{display:flex;flex-direction:column;gap:.5rem}
 .copy-phrase{align-self:flex-start}
 .qa summary .star{margin-inline-start:.3rem;color:#d9a441;font-size:.95rem}
-.toast{position:fixed;inset-inline:0;bottom:1.2rem;margin-inline:auto;width:max-content;max-width:90vw;z-index:70;padding:.55rem 1.1rem;border-radius:2rem;background:#0f332d;color:#f6fbf7;font-size:.85rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transform:translateY(10px);transition:opacity .2s,transform .2s;pointer-events:none}
+.toast{position:fixed;inset-inline:0;bottom:4.8rem;margin-inline:auto;width:max-content;max-width:90vw;z-index:70;padding:.55rem 1.1rem;border-radius:2rem;background:#0f332d;color:#f6fbf7;font-size:.85rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transform:translateY(10px);transition:opacity .2s,transform .2s;pointer-events:none}
 .toast.show{opacity:1;transform:none}
 html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.qa-tools .rt{flex-basis:100%}}
@@ -265,7 +265,7 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
 <a class="skip-link" href="#questions">رفتن به پاسخ‌ها</a>
 <header class="workspace-bar"><div class="frame">
   <a class="brand" href="../"><span class="brand-glyph" aria-hidden="true">پ</span> پرسا</a>
-  <a class="hub-link icon-btn" href="../" data-tip="بازگشت به صفحهٔ همهٔ گزاره‌ها" aria-label="همهٔ گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" data-tip="تغییر حالت تیره / روشن">☾</button>
+  <a class="hub-link icon-btn" href="../" data-tip="برگرد به فهرست گزاره‌ها" aria-label="فهرست گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تیره یا روشن" data-tip="تیره یا روشن؟">☾</button>
 </div></header>
 <main class="frame">
   <header class="hero">
@@ -833,8 +833,8 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
 })();
 
 </script>
-<div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>برای ورود، رمز عبور را وارد کنید.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز عبور" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
-<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز نادرست است.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script><script>(()=>{const h=document.documentElement,b=document.getElementById("theme-toggle"),k="persa-theme";let t=null;try{t=localStorage.getItem(k)}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";const set=v=>{h.dataset.theme=v;if(b){b.textContent=v==="dark"?"☀":"☾";b.setAttribute("aria-pressed",v==="dark")}};set(t);b&&b.addEventListener("click",()=>{t=h.dataset.theme==="dark"?"light":"dark";set(t);try{localStorage.setItem(k,t)}catch(e){}})})();</script><script>(()=>{const nav=document.querySelector(".workspace-nav,.workspace-bar nav");if(!nav)return;const go=()=>{const a=nav.querySelector("[aria-current]");if(a&&nav.scrollWidth>nav.clientWidth){const x=a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2;nav.scrollTo({left:x,behavior:"smooth"})}};addEventListener("hashchange",()=>setTimeout(go,60));setTimeout(go,300)})();</script><div class="progress" aria-hidden="true"><i id="pbar"></i></div><button type="button" class="to-top" id="totop" aria-label="بازگشت به بالا">↑</button><script>(()=>{const b=document.getElementById("pbar"),t=document.getElementById("totop");const u=()=>{const h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+"%";t.classList.toggle("show",h.scrollTop>600)};addEventListener("scroll",u,{passive:true});t.onclick=()=>scrollTo({top:0,behavior:"smooth"});u()})();</script><script>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>رمز را بنویس تا وارد شوی.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز ورود" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
+<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز درست نیست؛ یک بار دیگر امتحان کن.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script><script>(()=>{const h=document.documentElement,b=document.getElementById("theme-toggle"),k="persa-theme";let t=null;try{t=localStorage.getItem(k)}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";const set=v=>{h.dataset.theme=v;if(b){b.textContent=v==="dark"?"☀":"☾";b.setAttribute("aria-pressed",v==="dark")}};set(t);b&&b.addEventListener("click",()=>{t=h.dataset.theme==="dark"?"light":"dark";set(t);try{localStorage.setItem(k,t)}catch(e){}})})();</script><script>(()=>{const nav=document.querySelector(".workspace-nav,.workspace-bar nav");if(!nav)return;const go=()=>{const a=nav.querySelector("[aria-current]");if(a&&nav.scrollWidth>nav.clientWidth){const x=a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2;nav.scrollTo({left:x,behavior:"smooth"})}};addEventListener("hashchange",()=>setTimeout(go,60));setTimeout(go,300)})();</script><div class="progress" aria-hidden="true"><i id="pbar"></i></div><button type="button" class="to-top" id="totop" aria-label="برو بالا">↑</button><script>(()=>{const b=document.getElementById("pbar"),t=document.getElementById("totop");const u=()=>{const h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+"%";t.classList.toggle("show",h.scrollTop>600)};addEventListener("scroll",u,{passive:true});t.onclick=()=>scrollTo({top:0,behavior:"smooth"});u()})();</script><script>
 (() => {
   const fa = n => new Intl.NumberFormat('fa-IR',{useGrouping:false}).format(n);
   const qs = [...document.querySelectorAll('details.qa')];
@@ -842,7 +842,7 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
   let bm = new Set(); try { bm = new Set(JSON.parse(localStorage.getItem(KEY)||'[]')); } catch(e){}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...bm])); } catch(e){} };
   const toastEl = Object.assign(document.createElement('div'),{className:'toast',role:'status'}); toastEl.setAttribute('aria-live','polite'); document.body.appendChild(toastEl);
-  let tt; const toast = m => { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(()=>toastEl.classList.remove('show'), 1800); };
+  let tt; const toast = m => { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(()=>toastEl.classList.remove('show'), 2000); };
   const copy = async (text, msg) => {
     try { await navigator.clipboard.writeText(text); }
     catch(e){ const t=document.createElement('textarea'); t.value=text; t.style.position='fixed'; t.style.opacity='0'; document.body.appendChild(t); t.select(); try{document.execCommand('copy')}catch(x){} t.remove(); }
@@ -850,55 +850,74 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
   };
   const words = el => (el.textContent.trim().match(/\S+/g)||[]).length;
   const mins = el => Math.max(1, Math.round(words(el)/170));
+  const status = document.getElementById('search-status');
+  const inp = document.getElementById('find-question');
+  let only = false, keepId = null;
   const visible = () => qs.filter(q => !q.hidden && !q.classList.contains('bm-off'));
   // --- stats strip
   const totalWords = qs.reduce((s,q)=>s+words(q.querySelector('.qa-body')),0);
-  const stats = document.createElement('div'); stats.className = 'stats'; stats.setAttribute('aria-label','خلاصهٔ پرسش و پاسخ');
-  stats.innerHTML = '<div class="stat"><b>'+fa(qs.length)+'</b><span>پرسش و پاسخ</span></div><div class="stat"><b id="st-bm">'+fa(bm.size)+'</b><span>نشان‌شده</span></div><div class="stat"><b>'+fa(document.querySelectorAll('.qa-section').length||2)+'</b><span>بخش موضوعی</span></div><div class="stat"><b>'+fa(Math.round(totalWords/170))+'</b><span>دقیقه مطالعهٔ کامل</span></div>';
+  const stats = document.createElement('div'); stats.className = 'stats'; stats.setAttribute('aria-label','یک نگاه کلی');
+  stats.innerHTML = '<div class="stat"><b>'+fa(qs.length)+'</b><span>پرسش با پاسخ کامل</span></div><div class="stat"><b id="st-bm">'+fa(bm.size)+'</b><span>نگه‌داشته‌ای</span></div><div class="stat"><b>'+fa(document.querySelectorAll('.qa-section').length||2)+'</b><span>بخش موضوعی</span></div><div class="stat"><b>'+fa(Math.round(totalWords/170))+'</b><span>دقیقه تا خواندن همه‌اش</span></div>';
   const form = document.getElementById('qa-search'); form.parentNode.insertBefore(stats, form);
   const stBm = () => { document.getElementById('st-bm').textContent = fa(bm.size); };
+  // note shown when the saved-only filter leaves nothing
+  const note = document.createElement('p'); note.className = 'empty'; note.hidden = true; note.id = 'bm-empty';
+  form.after(note);
   // --- per-question tools
-  qs.forEach((q,i) => {
+  qs.forEach(q => {
     const body = q.querySelector('.qa-body'); const id = q.id;
     const title = q.querySelector('summary span:last-child').textContent.trim();
     const tools = document.createElement('div'); tools.className = 'qa-tools';
-    tools.innerHTML = '<span class="rt">حدود '+fa(mins(body))+' دقیقه مطالعه</span><button type="button" data-act="copy">کپی پاسخ</button><button type="button" data-act="link">کپی لینک</button><button type="button" data-act="bm" aria-pressed="false">☆ نشان‌گذاری</button>';
+    tools.innerHTML = '<span class="rt">خواندنش حدود '+fa(mins(body))+' دقیقه وقت می‌گیرد</span><button type="button" data-act="copy">کپی پاسخ</button><button type="button" data-act="link">کپی لینک</button><button type="button" data-act="bm" aria-pressed="false">☆ نگهش دار</button>';
     const pn = document.createElement('div'); pn.className = 'qa-pn';
     pn.innerHTML = '<button type="button" data-act="prev">‹ پرسش قبلی</button><button type="button" data-act="next">پرسش بعدی ›</button>';
     body.append(tools, pn);
-    const setBm = () => { const on = bm.has(id); const b = tools.querySelector('[data-act=bm]'); b.setAttribute('aria-pressed', on); b.textContent = on ? '★ نشان‌شده' : '☆ نشان‌گذاری'; const s = q.querySelector('summary'); let st = s.querySelector('.star'); if (on && !st) { st = document.createElement('span'); st.className='star'; st.textContent='★'; st.setAttribute('aria-hidden','true'); s.querySelector('span:last-child').after(st); } else if (!on && st) st.remove(); };
+    const setBm = () => { const on = bm.has(id); const b = tools.querySelector('[data-act=bm]'); b.setAttribute('aria-pressed', on); b.textContent = on ? '★ نگه داشته شد' : '☆ نگهش دار'; const s = q.querySelector('summary'); let st = s.querySelector('.star'); if (on && !st) { st = document.createElement('span'); st.className='star'; st.textContent='★'; st.setAttribute('aria-hidden','true'); s.querySelector('span:last-child').after(st); } else if (!on && st) st.remove(); };
     setBm();
     body.addEventListener('click', e => {
       const b = e.target.closest('button[data-act]'); if (!b || !body.contains(b)) return;
       const act = b.dataset.act;
       if (act === 'copy') { const paras=[...body.querySelectorAll('p')].map(p=>p.textContent.trim()).join('\n\n'); copy(title+'\n\n'+paras, 'پاسخ کپی شد'); }
-      else if (act === 'link') copy(location.origin+location.pathname+'#'+id, 'لینک پرسش کپی شد');
-      else if (act === 'bm') { bm.has(id) ? bm.delete(id) : bm.add(id); save(); setBm(); stBm(); applyBm(); toast(bm.has(id)?'به نشان‌شده‌ها اضافه شد':'از نشان‌شده‌ها حذف شد'); }
+      else if (act === 'link') copy(location.origin+location.pathname+'#'+id, 'لینک این پرسش کپی شد');
+      else if (act === 'bm') { const had = bm.has(id); had ? bm.delete(id) : bm.add(id); save(); setBm(); stBm(); keepId = had ? id : null; applyBm(); toast(had ? 'از نگه‌داشته‌ها برداشته شد' : 'نگهش داشتم'); }
       else if (act === 'prev' || act === 'next') { const v = visible(); const k = v.indexOf(q); const t = v[k + (act==='next'?1:-1)]; if (t) { q.open=false; location.hash = t.id; } }
     });
-    // phrase copy buttons
     body.querySelectorAll('.phrase').forEach(ph => {
       const bt = document.createElement('button'); bt.type='button'; bt.className='copy-phrase'; bt.textContent='کپی جملهٔ آماده';
       bt.addEventListener('click', () => copy(ph.cloneNode(true).textContent.replace('کپی جملهٔ آماده','').trim(), 'جملهٔ آماده کپی شد'));
       ph.appendChild(bt);
     });
   });
-  const syncPn = () => { const v = visible(); qs.forEach(q => { const p=q.querySelector('[data-act=prev]'), n=q.querySelector('[data-act=next]'); const k=v.indexOf(q); p.disabled = k<=0; n.disabled = k<0 || k>=v.length-1; }); };
-  // --- bookmark filter button
-  const row = document.querySelector('.search-row'); const bmBtn = document.createElement('button'); bmBtn.type='button'; bmBtn.className='button'; bmBtn.setAttribute('aria-pressed','false'); bmBtn.textContent='★ نشان‌شده‌ها'; row.appendChild(bmBtn);
-  let only = false;
-  function applyBm(){ qs.forEach(q => q.classList.toggle('bm-off', only && !bm.has(q.id))); bmBtn.setAttribute('aria-pressed', only); syncPn(); }
-  bmBtn.addEventListener('click', () => { if (only===false && bm.size===0) { toast('هنوز پرسشی نشان‌دار نکرده‌اید'); return; } only = !only; applyBm(); });
-  new MutationObserver(syncPn).observe(document.getElementById('questions')||document.body,{subtree:true,attributes:true,attributeFilter:['hidden']});
+  // --- saved-only filter
+  const row = document.querySelector('.search-row'); const bmBtn = document.createElement('button'); bmBtn.type='button'; bmBtn.className='button'; bmBtn.setAttribute('aria-pressed','false'); bmBtn.textContent='★ نگه‌داشته‌ها'; row.appendChild(bmBtn);
+  function refresh(){
+    const v = visible(); const total = qs.length;
+    qs.forEach(q => { const p=q.querySelector('[data-act=prev]'), n=q.querySelector('[data-act=next]'); const k=v.indexOf(q); p.disabled = k<=0; n.disabled = k<0 || k>=v.length-1; });
+    if (only) {
+      status.textContent = v.length ? fa(v.length)+' پرسش از '+fa(total)+' (فقط نگه‌داشته‌ها)' : 'چیزی پیدا نشد';
+      const origEmpty = document.querySelector('.empty:not(#bm-empty):not([hidden])');
+      note.hidden = !(v.length === 0 && !origEmpty);
+      if (!note.hidden) note.textContent = bm.size ? 'در میان پرسش‌هایی که نگه داشته‌ای، چیزی با این جست‌وجو جور درنیامد.' : 'هنوز پرسشی را نگه نداشته‌ای. روی «نگهش دار» پایین هر پاسخ بزن.';
+    } else note.hidden = true;
+  }
+  function applyBm(){ qs.forEach(q => q.classList.toggle('bm-off', only && !bm.has(q.id) && q.id !== keepId)); bmBtn.setAttribute('aria-pressed', only); refresh(); }
+  bmBtn.addEventListener('click', () => {
+    if (!only && bm.size === 0) { toast('هنوز چیزی را نگه نداشته‌ای؛ اول یک پرسش را ستاره‌دار کن'); return; }
+    only = !only; keepId = null; applyBm();
+    if (!only) inp.dispatchEvent(new Event('input',{bubbles:true}));
+  });
+  new MutationObserver(refresh).observe(document.getElementById('questions')||document.body,{subtree:true,attributes:true,attributeFilter:['hidden']});
+  inp.addEventListener('input', () => { keepId = null; setTimeout(refresh, 0); });
+  // a direct link to a question the filter is hiding: drop the filter instead of landing on nothing
+  addEventListener('hashchange', () => { const t = document.getElementById(location.hash.slice(1)); if (only && t && t.classList && t.classList.contains('bm-off')) { only = false; applyBm(); inp.dispatchEvent(new Event('input',{bubbles:true})); toast('فیلتر را برداشتم تا این پرسش دیده شود'); } });
   applyBm();
-  // --- keyboard: "/" focuses search, Esc clears
-  const inp = document.getElementById('find-question');
+  // --- keyboard
   document.addEventListener('keydown', e => {
     const tag = (document.activeElement||{}).tagName;
     if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && !e.ctrlKey && !e.metaKey) { e.preventDefault(); inp.focus(); inp.select(); }
     else if (e.key === 'Escape' && document.activeElement === inp) { document.getElementById('clear-query').click(); inp.blur(); }
   });
-  const lab = document.querySelector('#qa-search label'); if (lab) lab.insertAdjacentHTML('beforeend',' <span class="kbd" title="میان‌بر">/</span>');
+  const lab = document.querySelector('#qa-search label'); if (lab) lab.insertAdjacentHTML('beforeend',' <span class="kbd" title="کلید / را بزن تا مستقیم بروی سراغ جست‌وجو">/</span>');
 })();
 </script></body>
 </html>
