@@ -265,7 +265,7 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
 <a class="skip-link" href="#questions">رفتن به پاسخ‌ها</a>
 <header class="workspace-bar"><div class="frame">
   <a class="brand" href="../"><span class="brand-glyph" aria-hidden="true">پ</span> پرسا</a>
-  <a class="hub-link icon-btn" href="../" data-tip="برگرد به فهرست گزاره‌ها" aria-label="فهرست گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تیره یا روشن" data-tip="تیره یا روشن؟">☾</button>
+  <button type="button" class="theme-toggle search-btn" data-search-open data-tip="جست‌وجو در همه‌جا (Ctrl+K)" aria-label="جست‌وجو در همهٔ بخش‌ها"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><a class="hub-link icon-btn" href="../" data-tip="برگرد به فهرست گزاره‌ها" aria-label="فهرست گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تیره یا روشن" data-tip="تیره یا روشن؟">☾</button>
 </div></header>
 <main class="frame">
   <header class="hero">
@@ -919,5 +919,5 @@ html[data-theme=dark] .toast{background:#e8f2ec;color:#10231f}
   });
   const lab = document.querySelector('#qa-search label'); if (lab) lab.insertAdjacentHTML('beforeend',' <span class="kbd" title="کلید / را بزن تا مستقیم بروی سراغ جست‌وجو">/</span>');
 })();
-</script></body>
+</script><script src="../assets/search.js" defer></script></body>
 </html>
