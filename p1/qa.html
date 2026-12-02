@@ -176,12 +176,47 @@ html[data-theme=dark] .qa-body{color:#d6e6df}
 html[data-theme=dark] .qa-body .phrase{background:#173330;border-color:#4fb59a}
 html[data-theme=dark] .q-num{color:#cfeee3}
 html[data-theme=dark] .index-number{color:#8fd6bd}
-html[data-theme=dark] .empty{border-color:#35605a}</style><style id="slim">.icon-btn{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;flex:none;border-radius:.65rem;background:#eaf3ed;color:#184f42!important;border:1px solid #d4e4db;font-size:0!important;padding:0!important;text-decoration:none}.icon-btn::before{content:"⌂";font-size:1.25rem;line-height:1}.icon-btn:hover{background:#dcece3!important}html[data-theme=dark] .icon-btn{background:#1d3a35;color:#cfeee3!important;border-color:#2f5249}.workspace-bar .frame{flex-wrap:nowrap;gap:.55rem;min-height:3.7rem}.workspace-bar nav{flex:1 1 auto;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 .9rem,#000 calc(100% - .9rem),transparent);mask-image:linear-gradient(90deg,transparent,#000 .9rem,#000 calc(100% - .9rem),transparent)}.workspace-bar nav::-webkit-scrollbar{display:none}.workspace-bar nav a{flex:none;white-space:nowrap;font-size:.85rem;padding:.4rem .7rem}.workspace-bar .theme-toggle{margin:0!important}@media (max-width:420px){.brand{font-size:0}.brand-glyph{font-size:1.1rem}}</style></head>
+html[data-theme=dark] .empty{border-color:#35605a}</style><style id="slim">.icon-btn{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;flex:none;border-radius:.65rem;background:#eaf3ed;color:#184f42!important;border:1px solid #d4e4db;font-size:0!important;padding:0!important;text-decoration:none}.icon-btn::before{content:"⌂";font-size:1.25rem;line-height:1}.icon-btn:hover{background:#dcece3!important}html[data-theme=dark] .icon-btn{background:#1d3a35;color:#cfeee3!important;border-color:#2f5249}.workspace-bar .frame{flex-wrap:nowrap;gap:.55rem;min-height:3.7rem}.workspace-bar nav{flex:1 1 auto;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 .9rem,#000 calc(100% - .9rem),transparent);mask-image:linear-gradient(90deg,transparent,#000 .9rem,#000 calc(100% - .9rem),transparent)}.workspace-bar nav::-webkit-scrollbar{display:none}.workspace-bar nav a{flex:none;white-space:nowrap;font-size:.85rem;padding:.4rem .7rem}.workspace-bar .theme-toggle{margin:0!important}@media (max-width:420px){.brand{font-size:0}.brand-glyph{font-size:1.1rem}}</style><style id="tone">
+/* ---- fix: dark hover on icon buttons ---- */
+html[data-theme=dark] .icon-btn:hover,html[data-theme=dark] .theme-toggle:hover{background:#2a5048!important;border-color:#4a8b7e}
+.icon-btn:hover,.theme-toggle:hover{border-color:#9cc3b4}
+/* ---- tooltips ---- */
+.icon-btn,.theme-toggle{position:relative}
+.icon-btn::after,.theme-toggle::after{content:attr(data-tip);position:absolute;top:calc(100% + .55rem);left:0;z-index:30;padding:.35rem .7rem;border-radius:.5rem;background:#0f332d;color:#f6fbf7;font-size:.78rem!important;font-weight:600;line-height:1.6;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.28);opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .18s,transform .18s}
+.icon-btn:hover::after,.icon-btn:focus-visible::after,.theme-toggle:hover::after,.theme-toggle:focus-visible::after{opacity:1;transform:none}
+html[data-theme=dark] .icon-btn::after,html[data-theme=dark] .theme-toggle::after{background:#e8f2ec;color:#10231f}
+@media (hover:none){.icon-btn::after,.theme-toggle::after{display:none}}
+/* ---- soft, varied text palette (light) ---- */
+:root{--c-h2:#17594f;--c-h3:#3b4a96;--c-h4:#9a5f0b;--c-strong:#8a3b52;--c-link:#2358a8;--c-kicker:#a8456a;--text-soft:#2a3b36}
+body{color:var(--text-soft)}
+html[data-theme] :is(.chapter,.panel,.results,.content,.toc,dialog,.card,.qa-body,.cite-card,.field-card) :is(h1,h2){font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif;color:var(--c-h2);font-weight:800}
+html[data-theme] :is(.chapter,.panel,.results,.content,.dialog,dialog,.card,.qa-body,.cite-card,.field-card,.section-head) :is(h3){font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif;color:var(--c-h3);font-weight:760}
+html[data-theme] :is(.chapter,.panel,.results,.dialog,dialog,.qa-body,.practice-group) h4{color:var(--c-h4)}
+html[data-theme] .panel-head h1,.content-head h2{font-family:'Estedad Embedded','Vazirmatn Embedded',Tahoma,sans-serif}
+html[data-theme] .panel-head h1{color:var(--c-h2)}
+html[data-theme] main :is(p,li,td,dd) strong,main :is(p,li,td,dd) b{color:var(--c-strong)}
+html[data-theme] main :is(p,li,dd) a:not(.btn):not(.text-action):not(.jump){color:var(--c-link)}
+html[data-theme] .chapter-number,.num,.card-tag,.stage-top p,.prio,.q-num{color:var(--c-kicker)}
+.field-card[data-kind="آسیب"] .card-tag{color:#a1581a}.field-card[data-kind="پرسشگری"] .card-tag{color:#3b4a96}
+html[data-theme] .card h3{color:var(--c-h3)}
+html[data-theme] .statement,.quote,.callout{color:#2b3f3a}
+/* ---- soft, varied text palette (dark) ---- */
+html[data-theme=dark]{--c-h2:#8fdcc6;--c-h3:#b3c0fa;--c-h4:#f3c883;--c-strong:#f4b9a6;--c-link:#8fcbf0;--c-kicker:#f0a3bd;--text-soft:#cfdcd4}
+html[data-theme=dark] body{color:var(--text-soft)}
+html[data-theme=dark] .statement,html[data-theme=dark] .quote,html[data-theme=dark] .callout,html[data-theme=dark] .qa-body{color:#d3e0d8}
+html[data-theme=dark] .field-card[data-kind="آسیب"] .card-tag{color:#f2bc84}
+html[data-theme=dark] .field-card[data-kind="پرسشگری"] .card-tag{color:#aab8f6}
+html[data-theme=dark] .chapter-number,html[data-theme=dark] .num,html[data-theme=dark] .prio,html[data-theme=dark] .q-num,html[data-theme=dark] .field-card .card-tag{color:var(--c-kicker)}
+html[data-theme=dark] .field-card[data-kind="آسیب"] .card-tag{color:#f2bc84!important}
+html[data-theme=dark] .field-card[data-kind="پرسشگری"] .card-tag{color:#aab8f6!important}
+html[data-theme=dark] .qa summary{color:#e3ece6}
+html[data-theme=dark] .qa summary .q-num{color:#f0a3bd}
+</style></head>
 <body id="top">
 <a class="skip-link" href="#questions">رفتن به پاسخ‌ها</a>
 <header class="workspace-bar"><div class="frame">
   <a class="brand" href="../"><span class="brand-glyph" aria-hidden="true">پ</span> پرسا</a>
-  <a class="hub-link icon-btn" href="../" title="همهٔ گزاره‌ها" aria-label="همهٔ گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" title="حالت تیره / روشن">☾</button>
+  <a class="hub-link icon-btn" href="../" data-tip="بازگشت به صفحهٔ همهٔ گزاره‌ها" aria-label="همهٔ گزاره‌ها">همهٔ گزاره‌ها</a><nav aria-label="ناوبری"><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a></nav><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" data-tip="تغییر حالت تیره / روشن">☾</button>
 </div></header>
 <main class="frame">
   <header class="hero">
