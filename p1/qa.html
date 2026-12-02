@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="۴۰ پرسش و پاسخ مناظرهٔ گزارهٔ اول، نسخهٔ مطالعهٔ تیم پرسا">
+<title>پرسش و پاسخ توسعه یافته | پرسا</title>
+<style>
+@font-face{font-family:"Vazirmatn Embedded";src:url(../assets/vazirmatn.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad Embedded";src:url(../assets/estedad.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+:root {
+  color-scheme:light;
+  --ink:#15352e;
+  --muted:#536860;
+  --paper:#f5f4ed;
+  --surface:#fffdf7;
+  --edge:#d8e1d7;
+  --accent:#205748;
+  --soft:#eaf1e8;
+  --display:'Estedad Embedded',Tahoma,sans-serif;
+  scroll-padding-top:5rem;
+}
+*,*::before,*::after { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:'Vazirmatn Embedded',Tahoma,sans-serif; }
+[hidden] { display:none !important; }
+a { color:inherit; }
+a:hover { text-decoration-thickness:2px; }
+button,input { font:inherit; }
+button { cursor:pointer; }
+:focus-visible { outline:2px solid #347e69; outline-offset:3px; }
+.frame { width:min(73rem,100% - 2.5rem); margin-inline:auto; }
+.workspace-bar { position:sticky; inset-block-start:0; background:#fffdf8f5; z-index:4; border-block-end:1px solid var(--edge); }
+.workspace-bar .frame { display:flex; align-items:center; justify-content:space-between; gap:.7rem; min-height:3.85rem; }
+.brand { display:inline-flex; align-items:center; gap:.55rem; font-weight:800; text-decoration:none; white-space:nowrap; }
+.brand-glyph { display:grid; place-items:center; background:#183f35; color:#f9f4de; border-radius:.6rem; width:2.05rem; height:2.05rem; font-family:var(--display); }
+.workspace-bar nav { display:flex; align-items:center; gap:.28rem; }
+.workspace-bar nav a { display:inline-block; padding:.45rem .65rem; border-radius:.42rem; text-decoration:none; font-size:.88rem; font-weight:650; }
+.workspace-bar nav a:hover { background:#e9f1e8; }
+.skip-link { position:fixed; z-index:9; top:.4rem; right:.8rem; transform:translateY(-160%); padding:.65rem; background:var(--surface); }
+.skip-link:focus { transform:none; }
+.hero {
+  position:relative;
+  margin-block:1.55rem 1rem;
+  padding:clamp(1.2rem,4vw,2.9rem);
+  border-radius:1.1rem;
+  background:linear-gradient(108deg,#112c28,#205243);
+  color:#fffdf3;
+  box-shadow:0 12px 25px #15352e12;
+}
+.hero-meta { color:#e7ecd8; font-size:.86rem; font-weight:620; margin:0 0 .58rem; }
+h1,h2,h3 { font-family:var(--display); }
+.hero h1 { margin:0; font-size:clamp(1.65rem,3.8vw,2.6rem); font-weight:800; line-height:1.56; }
+.hero blockquote { margin:1.2rem 0 0; max-width:67rem; padding:.78rem .93rem; background:#eaf4e813; border-radius:.55rem; border-inline-start:3px solid #c0d0a6; font-size:clamp(.95rem,2vw,1.14rem); line-height:1.96; }
+.search {
+  background:var(--surface);
+  border:1px solid var(--edge);
+  border-radius:.85rem;
+  padding:.9rem 1rem;
+  margin-block:1rem;
+}
+.search label { display:block; font-size:.89rem; font-weight:760; margin-block-end:.34rem; }
+.search-row { display:flex; align-items:center; gap:.5rem; }
+.search input {
+  flex:1 1 11rem;
+  min-width:0;
+  min-height:2.75rem;
+  padding:.42rem .7rem;
+  border-radius:.48rem;
+  color:var(--ink);
+  background:white;
+  border:1px solid #aebfb4;
+}
+.search input::placeholder { color:#576b62; opacity:1; }
+.status { margin:.48rem 0 0; font-size:.83rem; color:var(--muted); }
+.button { min-height:2.5rem; padding:.37rem .65rem; border-radius:.48rem; background:#f0f3e8; color:var(--accent); border:1px solid #c7d7c8; font-size:.84rem; font-weight:700; }
+.button:hover:enabled { background:#dfeadf; }
+.button:disabled { opacity:.58; cursor:default; }
+.layout { display:grid; grid-template-columns:minmax(15rem, 19.5rem) minmax(0,1fr); align-items:start; gap:1.1rem; }
+.index { position:sticky; inset-block-start:4.7rem; max-height:calc(100vh - 5.65rem); overflow:auto; background:var(--surface); border-radius:.85rem; border:1px solid var(--edge); padding:.78rem; }
+.index details + details { border-block-start:1px solid var(--edge); margin-block-start:.45rem; padding-block-start:.4rem; }
+.index summary { font-family:var(--display); font-size:.86rem; font-weight:760; padding:.35rem .25rem; cursor:pointer; }
+.index-list { padding:0; margin:.25rem 0 0; list-style:none; display:grid; gap:.12rem; }
+.index-list a { display:grid; grid-template-columns:1.65rem minmax(0,1fr); align-items:start; padding:.36rem .37rem; border-radius:.4rem; font-size:.84rem; line-height:1.7; gap:.18rem; text-decoration:none; }
+.index-list a:hover,.index-list a[aria-current=location] { background:var(--soft); }
+.index-number { color:#40675a; font-weight:740; font-variant-numeric:tabular-nums; }
+.content { min-width:0; }
+.content-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem; margin-block-end:.76rem; }
+.content-head h2 { margin:0; font-size:1.3rem; }
+.actions { display:flex; align-items:center; gap:.35rem; flex-wrap:wrap; }
+.section-head { display:flex; align-items:center; justify-content:space-between; gap:.5rem; margin-block:1.15rem .48rem; }
+.section-head h3 { margin:0; font-size:.91rem; font-weight:750; }
+.section-head span { font-size:.78rem; font-weight:620; color:var(--muted); }
+.qa { min-width:0; margin:0 0 .56rem; background:var(--surface); border:1px solid var(--edge); border-radius:.73rem; }
+.qa[open] { border-color:#a9c5b1; }
+.qa:target { box-shadow:0 0 0 2px #9dc7b6; }
+.qa summary {
+  display:grid;
+  grid-template-columns:2rem minmax(0,1fr) 1rem;
+  align-items:start;
+  gap:.52rem;
+  list-style:none;
+  padding:.8rem .85rem;
+  font-weight:740;
+  line-height:1.75;
+  cursor:pointer;
+}
+.qa summary::-webkit-details-marker { display:none; }
+.qa summary:hover { background:#f2f5ee; border-radius:.73rem; }
+.qa summary::after { content:'+'; color:var(--accent); font-size:1.18rem; font-weight:500; text-align:center; }
+.qa[open] summary::after { content:'−'; }
+.q-num { background:var(--soft); color:#2d5a4d; font-size:.82rem; padding:.11rem .25rem; font-weight:740; text-align:center; border-radius:.35rem; font-variant-numeric:tabular-nums; }
+.qa-body { padding:.9rem 1.05rem 1rem; border-block-start:1px solid var(--edge); font-size:1rem; line-height:2.03; color:#243b34; }
+.qa-body p { margin:0 0 .9rem; }
+.qa-body p:last-child { margin-block-end:0; }
+.qa-body strong { color:var(--accent); }
+.qa-body .phrase { background:#eef4eb; border-inline-start:3px solid #afc7aa; padding:.6rem .8rem; border-radius:.35rem; }
+.math { display:inline; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.empty { padding:1.1rem; background:var(--surface); border:1px dashed #b3c9b8; border-radius:.65rem; }
+footer { margin-block:1.6rem 1rem; padding-block:1rem .3rem; border-block-start:1px solid var(--edge); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.65rem; color:var(--muted); font-size:.83rem; }
+@media (max-width:780px) {
+  .frame { width:calc(100% - 1.6rem); }
+  .layout { grid-template-columns:minmax(0,1fr); gap:.75rem; }
+  .index { position:static; max-height:none; }
+  .index-list { max-height:12.5rem; overflow:auto; }
+}
+@media (max-width:465px) {
+  .hero { margin-block-start:.85rem; }
+  .workspace-bar nav a { padding-inline:.35rem; font-size:.8rem; }
+  .qa-body { padding-inline:.8rem; font-size:.96rem; }
+  .qa summary { padding-inline:.62rem; gap:.38rem; font-size:.92rem; }
+}
+@media print {
+  :root { background:white; color:#111; }
+  .frame { width:100%; }
+  .workspace-bar,.search,.actions,.index,.empty,footer,.skip-link { display:none !important; }
+  .layout { display:block; }
+  .hero,.hero blockquote { color:#111; background:white; box-shadow:none; border-color:#ccc; margin-block-start:0; }
+  .hero-meta { color:#111; }
+  .qa { border:0; background:white; }
+  .qa summary { break-after:avoid; padding-inline:0; }
+  .qa-body { padding-inline:0; }
+  .qa summary::after { content:none !important; }
+  .qa-body p { widows:3; orphans:3; }
+}
+
+</style>
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f5245'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white' font-family='Tahoma'%3E%D9%BE%3C/text%3E%3C/svg%3E"><script>try{if(!(+localStorage.getItem('persa-auth-until')>Date.now()))document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script>
+<style id="gate">
+html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
+#gate{display:none}html.locked #gate{display:grid}
+#gate{position:fixed;inset:0;z-index:100;place-items:center;padding:1rem;background:radial-gradient(ellipse at 20% 110%,#1f5e4f,transparent 55%),#0a2420;font-family:Vazirmatn,Tahoma,sans-serif}
+#gate form{width:min(23rem,100%);background:#f8fbf7;border-radius:1.2rem;padding:1.8rem 1.5rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#142e2a}
+#gate .g-logo{display:grid;place-items:center;width:3.4rem;height:3.4rem;margin:0 auto .7rem;border-radius:1rem;background:linear-gradient(145deg,#157a63,#0c4034);color:#fff;font-size:1.9rem;font-weight:800;padding-bottom:.4rem}
+#gate h1{font-size:1.25rem;margin:.1rem 0 .2rem;color:#142e2a}#gate p{margin:.1rem 0 1rem;color:#4b625b;font-size:.9rem}
+#gate input{width:100%;text-align:center;letter-spacing:.5em;font-size:1.4rem;padding:.6rem;border:1px solid #aebfb7;border-radius:.7rem;background:#fff;color:#142e2a}
+#gate input:focus{outline:3px solid #c98a2b;outline-offset:2px}
+#gate button{margin-top:.8rem;width:100%;padding:.65rem;border:0;border-radius:.7rem;background:#0f5245;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+#gate .g-err{min-height:1.4rem;margin:.5rem 0 0;color:#b3402a;font-size:.85rem}
+#gate form.shake{animation:sh .35s}@keyframes sh{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style><style>.theme-toggle{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;padding:0;border-radius:.65rem;background:#eaf3ed;color:#184f42;border:1px solid #d4e4db;font-size:1.1rem;line-height:1;flex:none;cursor:pointer}html[data-theme=dark] .theme-toggle{background:#1d3a35;color:#ffe3a2;border-color:#2f5249}.hub-link{color:#536860;text-decoration:none;font-size:.88rem;font-weight:700;padding:.46rem .76rem;border-radius:.55rem;white-space:nowrap}.hub-link:hover{background:#e2eee7;color:#154d40}html[data-theme=dark] .hub-link{color:#9db5ad}html[data-theme=dark] .hub-link:hover{background:#1d3a35;color:#cdeee2}html{scroll-behavior:smooth}.workspace-bar nav .theme-toggle{margin-inline-start:.4rem}
+.hero{background:radial-gradient(ellipse at 0% 120%,#2b7a66 0,transparent 55%),#0f332d}
+.qa{transition:box-shadow .2s,border-color .2s}.qa[open]{box-shadow:0 6px 20px rgba(18,58,51,.08)}
+.qa-body .phrase{position:relative}
+html[data-theme=dark]{color-scheme:dark;--ink:#e4efe9;--muted:#9db5ad;--paper:#0e1b19;--surface:#15262a;--edge:#2a4140;--accent:#7fd8bd;--soft:#1d3a35}
+html[data-theme=dark] .workspace-bar{background:rgba(14,27,25,.92)}
+html[data-theme=dark] .workspace-bar nav a:hover{background:#1d3a35}
+html[data-theme=dark] .brand-glyph{background:#2f8f77;color:#fff}
+html[data-theme=dark] .hero{background:radial-gradient(ellipse at 0% 120%,#1f5e4f 0,transparent 55%),#0a2420;border:1px solid #1f3b36}
+html[data-theme=dark] .search input{background:#0f201f;color:var(--ink);border-color:#35605a}
+html[data-theme=dark] .search input::placeholder{color:#7f9a92}
+html[data-theme=dark] .button{background:#1d3a35;color:#cfeee3;border-color:#35605a}
+html[data-theme=dark] .button:hover:enabled{background:#25483f}
+html[data-theme=dark] .qa summary:hover{background:#1a3330}
+html[data-theme=dark] .qa[open]{border-color:#3f7a6a}
+html[data-theme=dark] .qa-body{color:#d6e6df}
+html[data-theme=dark] .qa-body .phrase{background:#173330;border-color:#4fb59a}
+html[data-theme=dark] .q-num{color:#cfeee3}
+html[data-theme=dark] .index-number{color:#8fd6bd}
+html[data-theme=dark] .empty{border-color:#35605a}</style></head>
+<body id="top">
+<a class="skip-link" href="#questions">رفتن به پاسخ‌ها</a>
+<header class="workspace-bar"><div class="frame">
+  <a class="brand" href="../"><span class="brand-glyph" aria-hidden="true">پ</span> پرسا</a>
+  <nav aria-label="ناوبری"><a href="../">همهٔ گزاره‌ها</a><a href="guide.html">راهنمای مناظره</a><a href="#index">نقشهٔ پرسش‌ها</a><a href="#questions">خواندن پاسخ‌ها</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="تغییر حالت تیره/روشن" title="حالت تیره / روشن">☾</button></nav>
+</div></header>
+<main class="frame">
+  <header class="hero">
+    <p data-source="1" class="hero-meta">گزاره رسمی شماره ۰۱ | موضع تیم: منتقد</p>
+    <h1 data-source="0">پرسا | پرسش و پاسخ مناظره گزاره ۰۱</h1>
+    <blockquote data-source="2">«استفاده گسترده از هوش مصنوعی در دانشگاه‌ها، روحیه پرسشگری و تفکر نقادانه دانشجویان را تضعیف می‌کند.»</blockquote>
+  </header>
+  <form class="search" id="qa-search" role="search" aria-label="جست‌وجو در پرسش و پاسخ" hidden>
+    <label for="find-question">جست‌وجو در پرسش و پاسخ</label>
+    <div class="search-row">
+      <input type="search" id="find-question" placeholder="مثل ۲۲، پرسشگری یا Ates" aria-controls="questions" autocomplete="off">
+      <button class="button" type="button" id="clear-query" disabled>پاک کردن</button>
+    </div>
+    <p id="search-status" class="status" role="status">۴۰ پرسش و پاسخ</p>
+  </form>
+  <div class="layout">
+    <nav class="index" id="index" aria-label="نقشهٔ پرسش‌ها">
+<details open><summary data-source="3">نقشه پرسش‌ها | بخش اول</summary><ol class="index-list">
+<li><a href="#q-01"><span class="index-number">۰۱</span><span data-source="4">آیا شما منکر آسیب هوش مصنوعی به تفکر نقادانه هستید؟</span></a></li>
+<li><a href="#q-02"><span class="index-number">۰۲</span><span data-source="5">گستردگی استفاده چه تفاوتی با استفاده افراطی یا وابسته دارد؟</span></a></li>
+<li><a href="#q-03"><span class="index-number">۰۳</span><span data-source="6">ما نگفتیم همه دانشجویان آسیب می‌بینند؛ اثر میانگین منفی است. چرا مثال مثبت می‌زنید؟</span></a></li>
+<li><a href="#q-04"><span class="index-number">۰۴</span><span data-source="7">دانشجویان در دنیای واقعی عمدتاً دنبال جواب آماده‌اند؛ استفاده سقراطی شما آرمانی نیست؟</span></a></li>
+<li><a href="#q-05"><span class="index-number">۰۵</span><span data-source="8">آیا شما صرفاً می‌گویید چون آسیب اثبات نشده، پس گزاره نادرست است؟</span></a></li>
+<li><a href="#q-06"><span class="index-number">۰۶</span><span data-source="9">چرا شما از پایداری اثر حرف می‌زنید؟ گزاره نگفته است آسیب باید بلندمدت باشد.</span></a></li>
+<li><a href="#q-07"><span class="index-number">۰۷</span><span data-source="10">وقتی هوش مصنوعی کار ذهنی را آسان می‌کند، چرا ذهن ضعیف‌تر نشود؟</span></a></li>
+<li><a href="#q-08"><span class="index-number">۰۸</span><span data-source="11">آیا جانشینی و تقویت تفکر صرفاً دو سناریوی نظری خوش‌بینانه و بدبینانه نیستند؟</span></a></li>
+<li><a href="#q-09"><span class="index-number">۰۹</span><span data-source="12">آیا دسترسی آسان به پاسخ، انگیزه پرسیدن و کنجکاوی را از بین نمی‌برد؟</span></a></li>
+<li><a href="#q-10"><span class="index-number">۱۰</span><span data-source="13">آیا تعداد بیشتر سؤال یا مکالمه با AI، نشانه تقویت پرسشگری است؟</span></a></li>
+<li><a href="#q-11"><span class="index-number">۱۱</span><span data-source="14">اگر دانشجو برای نقد پاسخ‌های AI هم به AI متکی باشد، استقلال معرفتی او چه می‌شود؟</span></a></li>
+<li><a href="#q-12"><span class="index-number">۱۲</span><span data-source="15">هوش مصنوعی خطا و پاسخ ساختگی دارد؛ آیا اعتماد به آن ذاتاً تفکر نقادانه را تضعیف نمی‌کند؟</span></a></li>
+<li><a href="#q-13"><span class="index-number">۱۳</span><span data-source="16">چرا پژوهش Stadler درباره افت کیفیت استدلال را نمی‌پذیرید؟</span></a></li>
+<li><a href="#q-14"><span class="index-number">۱۴</span><span data-source="17">پژوهش Bastani نشان داد تمرین بهتر با AI اما یادگیری مستقل بدتر است؛ پاسخ شما چیست؟</span></a></li>
+<li><a href="#q-15"><span class="index-number">۱۵</span><span data-source="18">اگر Liu افت استدلال بدون AI را نشان داده، چگونه می‌توان از موضع پرسا دفاع کرد؟</span></a></li>
+<li><a href="#q-16"><span class="index-number">۱۶</span><span data-source="19">پژوهش Barcaui حتی پس از ۴۵ روز آسیب نشان داد؛ پس چرا همچنان احتیاط می‌کنید؟</span></a></li>
+<li><a href="#q-17"><span class="index-number">۱۷</span><span data-source="20">شاهد مثبت شما که دانشجو بدون ابزار بهتر عمل کند چیست؟</span></a></li>
+<li><a href="#q-18"><span class="index-number">۱۸</span><span data-source="21">در Ates بازخورد مستقیم تفاوت معناداری نداشت؛ آیا پس آسیب ندارد؟</span></a></li>
+<li><a href="#q-19"><span class="index-number">۱۹</span><span data-source="22">شاید سود Ates فقط به خاطر زمان یا آموزش بیشتر بوده، نه AI؛ پس چرا استناد می‌کنید؟</span></a></li>
+<li><a href="#q-20"><span class="index-number">۲۰</span><span data-source="23">آیا فراتحلیل‌ها از یک آزمایش منفرد معتبرتر نیستند؟</span></a></li>
+</ol></details>
+<details><summary data-source="24">نقشه پرسش‌ها | بخش دوم</summary><ol class="index-list">
+<li><a href="#q-21"><span class="index-number">۲۱</span><span data-source="25">آیا چهار فراتحلیل مثبت، چهار شاهد کاملاً مستقل به نفع شما هستند؟</span></a></li>
+<li><a href="#q-22"><span class="index-number">۲۲</span><span data-source="26">اگر g برابر ۰٫۶۹ باشد یعنی مهارت دانشجویان ۶۹ درصد افزایش یافته است؟</span></a></li>
+<li><a href="#q-23"><span class="index-number">۲۳</span><span data-source="27">مطالعات همبستگی و میانجی‌گری نشان می‌دهند AI باعث تنبلی معرفتی می‌شود؛ چرا علیت را نمی‌پذیرید؟</span></a></li>
+<li><a href="#q-24"><span class="index-number">۲۴</span><span data-source="28">اگر شواهد ایرانی نشان دهند دانشجویان نگران افت تفکر هستند، آیا این برای دانشگاه‌های ما کافی نیست؟</span></a></li>
+<li><a href="#q-25"><span class="index-number">۲۵</span><span data-source="29">راهکار واقعی شما برای دانشگاه چیست؟ صرف گفتن «درست استفاده کنید» کافی نیست.</span></a></li>
+<li><a href="#q-26"><span class="index-number">۲۶</span><span data-source="30">آیا با تأکید بر شیوه استفاده، مسئولیت طراحی فناوری را نادیده نمی‌گیرید؟</span></a></li>
+<li><a href="#q-27"><span class="index-number">۲۷</span><span data-source="31">اصل احتیاط می‌گوید تا اثبات بی‌ضرری نباید از AI در دانشگاه استفاده کنیم؛ چرا مخالفید؟</span></a></li>
+<li><a href="#q-28"><span class="index-number">۲۸</span><span data-source="32">با تفاوت نسخه‌های رایگان و پولی و دسترسی نابرابر، آیا پیشنهاد شما عملی است؟</span></a></li>
+<li><a href="#q-29"><span class="index-number">۲۹</span><span data-source="33">خود پرسا از AI برای تهیه پژوهش استفاده کرده؛ آیا همین نشان نمی‌دهد شما فکر کردن را واگذار کرده‌اید؟</span></a></li>
+<li><a href="#q-30"><span class="index-number">۳۰</span><span data-source="34">چرا ارزیابی رسمی GRADE یا خطر سوگیری کامل ندارید؟ چه چیزی نظرتان را عوض می‌کند؟</span></a></li>
+<li><a href="#q-31"><span class="index-number">۳۱</span><span data-source="35">آیا DPCAM مدل جدید و اعتبارسنجی‌شده‌ای است؟</span></a></li>
+<li><a href="#q-32"><span class="index-number">۳۲</span><span data-source="36">آیا مقایسه هوش مصنوعی با ماشین حساب، اینترنت یا کتاب قیاس مع‌الفارق نیست؟</span></a></li>
+<li><a href="#q-33"><span class="index-number">۳۳</span><span data-source="37">آیا ارزیابی بدون AI در عصر AI عادلانه و علمی است؟</span></a></li>
+<li><a href="#q-34"><span class="index-number">۳۴</span><span data-source="38">ممکن است هم تفکر نقادانه و هم پرسشگری تضعیف شوند؛ چرا جداگانه بررسی می‌کنید؟</span></a></li>
+<li><a href="#q-35"><span class="index-number">۳۵</span><span data-source="39">اگر تقریباً همه دانشجویان از AI استفاده می‌کنند، چرا خطر فراگیر را نمی‌پذیرید؟</span></a></li>
+<li><a href="#q-36"><span class="index-number">۳۶</span><span data-source="40">مطالعه Gerlich همبستگی منفی قوی گزارش کرده؛ آیا این شاهد مستقیم فرسایش تفکر نیست؟</span></a></li>
+<li><a href="#q-37"><span class="index-number">۳۷</span><span data-source="41">پژوهش MIT نشان داد مغز کاربران ChatGPT کمتر فعال می‌شود؛ دیگر چه شاهدی لازم دارید؟</span></a></li>
+<li><a href="#q-38"><span class="index-number">۳۸</span><span data-source="42">دانشجوی تازه‌کار اصلاً دانش کافی برای ارزیابی پاسخ AI ندارد؛ چگونه راهکار شما جواب می‌دهد؟</span></a></li>
+<li><a href="#q-39"><span class="index-number">۳۹</span><span data-source="43">آیا افزایش تقلب دانشگاهی خودش اثبات تضعیف تفکر نقادانه نیست؟</span></a></li>
+<li><a href="#q-40"><span class="index-number">۴۰</span><span data-source="44">اگر تیم مقابل هیچ مقاله‌ای ذکر نکند و فقط یک استدلال عقلانی یا مطالعه تازه مطرح کند، چه کنیم؟</span></a></li>
+</ol></details>
+    </nav>
+    <div class="content" id="questions">
+      <div class="content-head">
+        <h2>متن کامل ۴۰ پرسش و پاسخ</h2>
+        <div class="actions" hidden><button class="button" type="button" id="open-answers">باز کردن پاسخ‌ها</button><button class="button" type="button" id="close-answers">بستن پاسخ‌ها</button></div>
+      </div>
+      <p class="empty" id="empty" hidden>پرسشی پیدا نشد. واژه یا شمارهٔ دیگری را جست‌وجو کنید.</p>
+<section class="qa-section" aria-labelledby="questions-01">
+  <div class="section-head"><h3 id="questions-01">بخش اول</h3><span>۱ تا ۲۰</span></div>
+<details class="qa" id="q-01" data-number="1">
+  <summary><span class="q-num">۰۱</span><span data-source="45">آیا شما منکر آسیب هوش مصنوعی به تفکر نقادانه هستید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="46"><strong>پاسخ:</strong> نه. اجازه دهید محل اختلاف را دقیق کنیم. اگر دانشجو پاسخ آماده را بدون ارزیابی بپذیرد، بخشی از فرصت تمرین استدلال را از دست می‌دهد. بعضی پژوهش‌ها نیز کاهش کیفیت استدلال یا عملکرد مستقل را در شرایط مشخص گزارش کرده‌اند. بنابراین انکار خطر، هم از نظر علمی نادرست است و هم از نظر اخلاقی غیرمسئولانه.</span></p>
+<p><span data-source="47">اما پذیرش یک مسیر زیان‌بار، به معنای اثبات نتیجه کلی گزاره نیست. باید بدانیم این مسیر در استفاده گسترده دانشگاهی چقدر رایج است، چه اندازه اثری دارد و در کنار سایر شیوه‌های تعامل چه پیامد خالصی ایجاد می‌کند. در بانک شواهد پرسا، طراحی‌های آموزشی دیگری نیز وجود دارند که در آزمون بدون ابزار نتایج مثبت گزارش کرده‌اند. این یافته‌ها اثبات نمی‌کنند که اثر خالص استفاده رایج مثبت است؛ بلکه به ما نشان می‌دهند تصویر علمی را نمی‌توان فقط به یک مسیر تقلیل داد.</span></p>
+<p><span data-source="48">پس موضع ما دفاع از بی‌ضرری فناوری نیست. از این ادعای محدود دفاع می‌کنیم که شواهد حاضر، با وجود مخاطرات معتبر، هنوز برای حکم کلی درباره تضعیف روحیه پرسشگری و تفکر نقادانه کفایت ندارند. اگر شواهد مستقیم‌تر نتیجه دیگری نشان دهند، موضع علمی خود را اصلاح می‌کنیم.</span></p>
+<p><span data-source="49">این تفکیک به سیاست آموزشی نیز مربوط است: می‌توان درباره استفاده وابسته تدابیر پیشگیرانه اتخاذ کرد، بدون آنکه وقوع آسیب کلی در تمام دانشگاه‌ها را اثبات‌شده معرفی کنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-02" data-number="2">
+  <summary><span class="q-num">۰۲</span><span data-source="50">گستردگی استفاده چه تفاوتی با استفاده افراطی یا وابسته دارد؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="51"><strong>پاسخ:</strong> برای اینکه بتوانیم درباره اثر یک مواجهه سخن بگوییم، ابتدا باید آن مواجهه را تعریف کنیم. گستردگی ممکن است به تعداد کاربران دانشگاه، دفعات استفاده هر دانشجو یا گسترش کاربرد در تکالیف اشاره کند. هیچیک به‌خودی‌خود مشخص نمی‌کند دانشجو چه مقدار از فرایند اندیشیدن را به ابزار واگذار کرده است.</span></p>
+<p><span data-source="52">دو دانشجو را تصور کنیم که هر روز از یک مدل استفاده می‌کنند. یکی پاسخ تمرین را می‌گیرد و تحویل می‌دهد؛ دیگری ابتدا راه‌حل خود را می‌نویسد، سپس از ابزار می‌خواهد استدلالش را نقد کند و در نهایت پاسخ اصلاح‌شده را بدون ابزار توضیح می‌دهد. مثال ما فرضی است، اما فرق مواجهه را روشن می‌کند. مطالعات مداخله‌ای ثبت‌شده نیز نشان می‌دهند بعضی بسته‌های پاسخ‌محور و تأملی پیامدهای متفاوتی دارند.</span></p>
+<p><span data-source="53">البته این تفاوت به معنای بی‌اهمیت بودن شدت استفاده نیست. استفاده بیشتر ممکن است فرصت وابستگی یا فرصت تمرین را افزایش دهد و این خود نیازمند سنجش است. همچنین فراگیری اجتماعی ممکن است رفتار استادان و نظام ارزشیابی را تغییر دهد. بنابراین برای داوری درباره گزاره باید هم میزان استفاده و هم شیوه و زمینه آن را بسنجیم، نه اینکه یکی را جای دیگری قرار دهیم.</span></p>
+<p><span data-source="54">در یک پژوهش مناسب، فراوانی و نوع استفاده جداگانه ثبت می‌شوند و تغییر مهارت در شرایط مقایسه‌پذیر سنجیده می‌شود. در حال حاضر نتایج برخی مداخلات به تنهایی این پرسش جمعیتی را پاسخ نمی‌دهند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-03" data-number="3">
+  <summary><span class="q-num">۰۳</span><span data-source="55">ما نگفتیم همه دانشجویان آسیب می‌بینند؛ اثر میانگین منفی است. چرا مثال مثبت می‌زنید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="56"><strong>پاسخ:</strong> اگر گزاره درباره اثر میانگین یا روند غالب باشد، باید آن را در همان سطح بررسی کنیم. فرض کنید در یک مثال کاملاً فرضی، ۷۰ درصد دانشجویان از ابزار به شکلی استفاده کنند که نمره مستقلشان کاهش یابد و ۳۰ درصد به شکلی که نمره افزایش یابد. حتی با وجود گروه دوم، اثر میانگین ممکن است منفی باشد. برعکس نیز امکان دارد؛ صرف شمار گروه‌ها کافی نیست، زیرا اندازه اثر هر الگو نیز اهمیت دارد.</span></p>
+<p><span data-source="57">شواهد مثبت ما از این جهت ارزش دارند که تبیین تک‌مسیره را با چالش مواجه می‌کنند و برای شناسایی شرایط متفاوت مفیدند. آنها جایگزین داده‌ای درباره فراوانی واقعی الگوها نیستند. فراتحلیل مداخلات طراحی‌شده هم الزاماً اثر خالص رفتار طبیعی دانشجویان را برآورد نمی‌کند.</span></p>
+<p><span data-source="58">بنابراین به جای طرح ادعای مطلق معکوس، می‌پرسیم کدام مطالعه یا ترکیب موجه مطالعات، اثر میانگین در جامعه دانشگاهی مورد نظر را با تعریف مناسب مواجهه و پیامد برآورد کرده است؟ اگر چنین داده‌ای با کیفیت مناسب در جهت منفی وجود داشته باشد، از نظر ما شاهد مهمی است. در مجموعه موجود، هنوز این حلقه استدلالی به اندازه کافی پوشش داده نشده است.</span></p>
+<p><span data-source="59">نباید شرطی ناممکن برای اثبات گزاره بگذاریم. لازم نیست حریف همه دانشگاه‌های جهان را بررسی کند؛ کافی است شواهد متناسب با دامنه ادعای خود و با اعتبار بیرونی معقول ارائه دهد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-04" data-number="4">
+  <summary><span class="q-num">۰۴</span><span data-source="60">دانشجویان در دنیای واقعی عمدتاً دنبال جواب آماده‌اند؛ استفاده سقراطی شما آرمانی نیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="61"><strong>پاسخ:</strong> تفاوت محیط کنترل‌شده و محیط عادی دانشگاه یکی از جدی‌ترین مسائل پژوهش ماست. دانشجو در شرایط فشار زمانی، نمره‌محوری یا تکلیف نامناسب ممکن است به پاسخ آماده تمایل پیدا کند. بنابراین نمی‌توان صرف امکان گفت‌وگوی تأملی را شاهدی برای وقوع فراگیر آن دانست.</span></p>
+<p><span data-source="62">در عین حال، فراوانی استفاده و فراوانی پذیرش بدون ارزیابی دو چیز متفاوت‌اند. داده‌های ادراکی و مقطعی می‌توانند از وجود نگرانی خبر دهند، اما به‌تنهایی نشان نمی‌دهند چه درصدی از دانشجویان واقعاً فرایند استدلال خود را واگذار می‌کنند و این رفتار چه تغییر علّی در مهارتشان ایجاد کرده است. برای این منظور، مشاهده رفتار، سنجش پایه، مقایسه معتبر و آزمون مستقل اهمیت دارد.</span></p>
+<p><span data-source="63">آزمایش‌های آموزشی برای پاسخ به پرسش دیگری سودمندند: آیا می‌توان شیوه تعامل را تغییر داد و پیامد متفاوتی گرفت؟ برخی یافته‌های ثبت‌شده پاسخ امیدوارکننده‌ای برای بعضی طراحی‌ها دارند.</span></p>
+<p><span data-source="64">اما تا زمانی که داده‌های نماینده درباره کاربرد طبیعی نداشته باشیم، نباید از آنها ادعای سود عمومی بسازیم. همین انصاف را درباره تعمیم آثار منفی نیز رعایت می‌کنیم.</span></p>
+<p><span data-source="65">از نظر عملی باید طرح‌های آموزشی در محیط واقعی دانشگاه، با استادان و امکانات عادی و میزان پایبندی واقعی دانشجویان ارزیابی شوند. این پیشنهاد پژوهشی است، نه ادعای اثربخشی قطعی در ایران.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-05" data-number="5">
+  <summary><span class="q-num">۰۵</span><span data-source="66">آیا شما صرفاً می‌گویید چون آسیب اثبات نشده، پس گزاره نادرست است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="67"><strong>پاسخ:</strong> خیر. در منطق استدلال، رد اعتبار یک دلیل لزوماً به معنای اثبات نادرستی نتیجه آن نیست. اگر یک پژوهش رابطه‌ای مقطعی گزارش کرده باشد، ممکن است رابطه علّی نیز وجود داشته باشد؛ اما آن طرح به تنهایی این نتیجه را ثابت نمی‌کند. بنابراین ما از فقدان شاهد، نتیجه معکوس استخراج نمی‌کنیم.</span></p>
+<p><span data-source="68">بخش مثبت دفاع پرسا این است که بعضی پژوهش‌ها درباره شیوه‌های متفاوت تعامل و بعضی آزمون‌های بدون ابزار، پیامدهای متفاوت گزارش کرده‌اند. این شواهد با تبیین مشروط به نوع تعامل سازگارند. برخی مرورهای کمی نیز نتایج مثبت در سازه‌های مرتبط گزارش کرده‌اند، هرچند میزان هم‌پوشانی مطالعات و کیفیت سنجش باید لحاظ شود.</span></p>
+<p><span data-source="69">در نتیجه دستگاه استدلالی ما دو بخش دارد: نخست، تبیین اینکه چرا اثر به صورت یک حکم کلی از صرف استفاده قابل استنتاج نیست؛ دوم، ارائه شواهد مثبت و منفی برای نشان دادن اهمیت تفاوت شرایط. هر ادعای مثبت ما نیز بار اثبات دارد. اگر بگوییم یک طراحی خاص مفید است باید شاهد همان طراحی را ارائه دهیم؛ اگر بگوییم در همه دانشگاه‌ها مفید است، به شواهد بسیار متفاوتی نیاز داریم. ما ادعای دوم را مطرح نمی‌کنیم.</span></p>
+<p><span data-source="70">در مقام مناظره، می‌توان با گزاره مخالفت کرد و در عین حال پذیرفت که احتمال آسیب واقعی همچنان وجود دارد. این موضع عدم قطعیت علمی است، نه گریز از پاسخ.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-06" data-number="6">
+  <summary><span class="q-num">۰۶</span><span data-source="71">چرا شما از پایداری اثر حرف می‌زنید؟ گزاره نگفته است آسیب باید بلندمدت باشد.</span></summary>
+  <div class="qa-body">
+<p><span data-source="72"><strong>پاسخ:</strong> ما نباید شرطی به متن گزاره اضافه کنیم که در آن وجود ندارد. اگر دانشجو پس از مواجهه با فناوری در یک آزمون مستقل عملکرد ضعیف‌تری داشته باشد، این یافته مهم است؛ حتی اگر آزمون بلافاصله انجام شده باشد. مطالعاتی در بانک ما دقیقاً چنین نگرانی‌هایی را مستند می‌کنند.</span></p>
+<p><span data-source="73">با این حال، «روحیه پرسشگری» به تمایل فرد برای طرح و دنبال کردن پرسش مربوط است و «تفکر نقادانه» می‌تواند هم توانایی و هم گرایش به استفاده از آن را شامل شود. نمره پایین در یک تکلیف، ممکن است بازتاب افت موقت عملکرد یا اثر زمینه خاص باشد. برای نسبت دادن تغییر به خودِ توانایی یا گرایش عمومی، باید سنجش متناسب و ترجیحاً شواهد انتقال و تکرار در زمان یا موقعیت‌های متفاوت داشته باشیم.</span></p>
+<p><span data-source="74">از سوی دیگر، مطالعه یادداری پس از ۴۵ روز هم به تنهایی اثبات تضعیف پرسشگری یا تفکر نقادانه نیست، زیرا پیامد متفاوتی دارد. بنابراین بحث ما درخواست همیشگی پیگیری بلندمدت نیست، بلکه تطبیق افق زمانی و سازه با ادعای مورد بحث است. برای یک ادعای فوری، شاهد فوری ممکن است کاملاً مناسب باشد؛ برای یک ادعای فراگیر درباره تغییر گرایش، شاهد گسترده‌تری لازم است.</span></p>
+<p><span data-source="75">این معیار درباره یافته‌های مثبت نیز صادق است: بهتر شدن نمره در یک آزمون فوری یا افزایش سؤال در یک مکالمه نباید به تقویت پایدار ذهن تعمیم داده شود.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-07" data-number="7">
+  <summary><span class="q-num">۰۷</span><span data-source="76">وقتی هوش مصنوعی کار ذهنی را آسان می‌کند، چرا ذهن ضعیف‌تر نشود؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="77"><strong>پاسخ:</strong> اصل نگرانی شما را می‌پذیریم: مهارتی که تمرین نشود ممکن است فرصت رشد خود را از دست بدهد. در روان‌شناسی شناختی، برون‌سپاری بخشی از فعالیت ذهنی به یک ابزار بیرونی شناخته شده است. اما ارزش یا زیان این فرایند به آن بستگی دارد که چه چیزی واگذار می‌شود و هدف آموزشی چیست.</span></p>
+<p><span data-source="78">اگر هدف درس، توانایی ارزیابی استدلال باشد و دانشجو همین ارزیابی را به AI واگذار کند، احتمال کاهش مشارکت شناختی وجود دارد. در مقابل، اگر هدف تحلیل داده‌ها باشد و ابزار فقط دسته‌بندی اولیه را انجام دهد، دانشجو همچنان ممکن است بخش اصلی کار شناختی را خود انجام دهد. مثال دوم به معنی اثبات سود نیست؛ آزاد شدن زمان یا منابع ذهنی تضمین نمی‌کند که فرد از آنها درست استفاده کند.</span></p>
+<p><span data-source="79">در شواهد پرسا، برخی استفاده‌های پاسخ‌محور با عملکرد ضعیف‌تر مستقل همراه بوده‌اند و برخی بسته‌های تأملی در انتقال بدون ابزار نتایج بهتری گزارش کرده‌اند. پس برای شناخت جهت اثر، باید به تکلیف و فعالیت شناختی واقعی توجه کنیم. نتیجه علمی نمی‌تواند صرفاً از میزان راحتی ابزار به وضعیت توانایی انسان جهش کند. معیار مناسب در آموزش، توانایی یادگیرنده در انجام وظیفه هدف است، نه دشوار بودن هر مرحله از کار.</span></p>
+<p><span data-source="80">برون‌سپاری فعالیتی که خود هدف یادگیری است، با واگذاری فعالیتی کمکی تفاوت دارد. دانشگاه می‌تواند این مرز را در طراحی تکالیف و ارزشیابی روشن کند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-08" data-number="8">
+  <summary><span class="q-num">۰۸</span><span data-source="81">آیا جانشینی و تقویت تفکر صرفاً دو سناریوی نظری خوش‌بینانه و بدبینانه نیستند؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="82"><strong>پاسخ:</strong> تبیین علمی باید هم با داده‌ها سازگار باشد و هم امکان آزمون داشته باشد. در مسیر جانشینی، فرض می‌کنیم پذیرش مستقیم پاسخ ممکن است فرصت خودتولیدی و ارزیابی را کاهش دهد. در مسیر تقویت، فرض می‌کنیم تولید اولیه، دریافت بازخورد و بازنگری می‌توانند فرصت تمرین فعال را بیشتر کنند. این روابط پیشنهادی هستند؛ نمی‌توان هر حلقه را صرفاً به دلیل معقول بودن، اثبات‌شده نامید.</span></p>
+<p><span data-source="83">ارزش این تمایز در آن است که بعضی مطالعات، شیوه‌های تعامل متفاوت را به‌صورت مستقیم مقایسه کرده‌اند. برای نمونه، در یکی از بسته‌های دانشگاهی، بازخورد تأملی و ترکیبی در آزمون انتقال بدون AI نسبت به بازخورد صرفاً همتا نتایج بهتری داشتند. این شاهد برای تفاوت پیامد برخی طراحی‌ها مهم است، اما تمام اثر را به مؤلفه AI نسبت نمی‌دهد. مرور روایی دیگری نیز الگوی دو مسیر تقویت و جانشینی را پیشنهاد کرده است؛ آن مرور اعتبارسنجی مدل ما نیست.</span></p>
+<p><span data-source="84">پس چارچوب باید به پژوهش جهت بدهد، نه اینکه جای پژوهش بنشیند. اگر در یک آزمون کنترل‌شده، تفاوت در میزان مشارکت شناختی و انتقال مستقل مشاهده نشود، باید پیش‌بینی‌های آن را اصلاح کنیم. دفاع پرسا بر همین امکان آزمون و اصلاح استوار است.</span></p>
+<p><span data-source="85">یک مطالعه مناسب، زمان و آموزش گروه‌ها را تا حد امکان همسان می‌کند و فرایند خودتولیدی، بازنگری و پیامد مستقل را جداگانه اندازه می‌گیرد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-09" data-number="9">
+  <summary><span class="q-num">۰۹</span><span data-source="86">آیا دسترسی آسان به پاسخ، انگیزه پرسیدن و کنجکاوی را از بین نمی‌برد؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="87"><strong>پاسخ:</strong> در سخن شما یک فرض مهم وجود دارد: اینکه هدف دانشجو از پرسیدن، فقط پایان دادن به یک ابهام و دریافت پاسخ است. در بعضی موقعیت‌ها این فرض درست است؛ شخص ممکن است پس از گرفتن پاسخ دیگر پیگیری نکند. اما پرسشگری پژوهشی، علاوه بر کسب اطلاعات، شامل آزمودن مفروضات و پیگیری دلایل نیز هست.</span></p>
+<p><span data-source="88">فرض کنید دانشجو درباره یک نتیجه علمی سؤال می‌کند. بعد از دریافت پاسخ می‌تواند مکالمه را پایان دهد یا بپرسد چه داده‌ای پشت آن قرار دارد، چه تبیین جایگزینی وجود دارد و چه مشاهده‌ای آن را رد می‌کند. این دو فعالیت از نظر شناختی یکسان نیستند. برخی مطالعات ثبت‌شده درباره الگوهای سؤال و درگیری شناختی اطلاعاتی ارائه کرده‌اند؛ اما از این داده‌ها نمی‌توان نتیجه گرفت که هوش مصنوعی انگیزه پایدار پرسشگری را در همه دانشجویان افزایش می‌دهد یا کاهش می‌دهد.</span></p>
+<p><span data-source="89">بنابراین، هم احتمال خاموش شدن جست‌وجو را جدی می‌گیریم و هم امکان استفاده از پاسخ به عنوان آغاز بررسی عمیق‌تر را. جهت اثر در محیط واقعی باید اندازه‌گیری شود. از منظر تربیتی، یک ابزار که دانشجو را به تولید سؤال بعدی و بررسی پاسخ دعوت کند، قابل آزمون است؛ اما اثربخشی چنین طراحی‌ای را از امکان آن نتیجه نمی‌گیریم.</span></p>
+<p><span data-source="90">برای سنجش بهتر می‌توان کیفیت سؤال، انتخاب داوطلبانه پیگیری ابهام و عملکرد پرسشگری در یک مسئله تازه بدون ابزار را جداگانه بررسی کرد. اینها پیشنهاد سنجش‌اند، نه یافته گزارش‌شده در همه مقالات.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-10" data-number="10">
+  <summary><span class="q-num">۱۰</span><span data-source="91">آیا تعداد بیشتر سؤال یا مکالمه با AI، نشانه تقویت پرسشگری است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="92"><strong>پاسخ:</strong> خیر. برای پاسخ به این پرسش ابتدا باید مشخص کنیم سنجه چه چیزی را می‌سنجد. پرسیدن ده سؤال تعریفی ممکن است به کسب اطلاعات کمک کند، اما الزاماً همان فعالیتی نیست</span> <span data-source="93">که با طرح یک سؤال درباره اعتبار شواهد یا آزمون یک تبیین رقیب رخ می‌دهد. حتی تعداد پیام‌ها ممکن است شامل توضیح، پاسخ، درخواست بازنویسی و مواردی غیر از سؤال باشد.</span></p>
+<p><span data-source="94">در مجموعه موجود، مطالعه Qu الگوهای سؤال را در میان کاربران و ارتباط آنها با درگیری شناختی خودگزارشی بررسی کرده است. چنین پژوهشی برای شناخت کیفیت تعامل مفید است، اما مقایسه علّی استفاده و عدم استفاده را به دست نمی‌دهد. مطالعه Cheng نیز درباره رفتار سؤال و بازنگری نگارش اطلاعاتی ارائه کرده؛ شمار گفته‌ها در جدول مربوط را نباید به اشتباه شمار سؤال نامید.</span></p>
+<p><span data-source="95">بنابراین اگر تیم مقابل کاهش تعداد پیام‌ها را نشانه افت پرسشگری بداند، باید از آن بخواهیم سنجه را دقیق کند. اگر تیم خودمان نیز افزایش تعداد سؤال را به عنوان تقویت روحیه پرسشگری معرفی کند، همان اشکال به ما وارد است. سنجش این سازه نیازمند توجه به انگیزه، عمق و انتقال رفتار به موقعیت‌های دیگر است. در بانک فعلی، داده مستقیم کافی درباره همه این جنبه‌ها در کاربرد فراگیر وجود ندارد.</span></p>
+<p><span data-source="96">پرسشگری می‌تواند بخشی از تفکر نقادانه باشد، اما همپوشانی دو سازه مجوز مساوی گرفتن آنها نیست. باید هر دو بخش گزاره به تناسب تعریف و شاهد بررسی شوند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-11" data-number="11">
+  <summary><span class="q-num">۱۱</span><span data-source="97">اگر دانشجو برای نقد پاسخ‌های AI هم به AI متکی باشد، استقلال معرفتی او چه می‌شود؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="98"><strong>پاسخ:</strong> این اعتراض به قلب مسئله عاملیت شناختی اشاره دارد. حتی کسی که از مدل می‌خواهد پاسخ خودش را نقد کند، ممکن است داوری نهایی را دوباره به همان مدل بسپارد. اگر دانشجو صرفاً نقد تولیدشده را بپذیرد، تغییر شکل پرامپت الزاماً به معنی مشارکت نقادانه نیست.</span></p>
+<p><span data-source="99">برای اینکه استفاده تأملی واقعاً جنبه آموزشی داشته باشد، باید نقش یادگیرنده روشن باشد: ابتدا موضع یا راه‌حل خود را بسازد، نقدهای ابزار را با دلیل و منبع بررسی کند، موارد قابل قبول و غیرقابل قبول را توضیح دهد و در نهایت بتواند نتیجه را مستقل دفاع کند. این مراحل از چارچوب‌های نظری درگیری شناختی و خودتنظیمی الهام می‌گیرند؛ از آنها نمی‌توان اثربخشی قطعی هر برنامه‌ای را نتیجه گرفت.</span></p>
+<p><span data-source="100">در شواهد موجود، برخی طراحی‌های بازخورد تأملی با انتقال مستقل بهتر سازگارند، اما سهم هر مرحله مشخص نیست. مقیاس تفکر نقادانه در استفاده از AI نیز برای سنجش بعضی جنبه‌های رفتار طراحی شده، نه برای اثبات اینکه هر کاربر نقادانه عمل می‌کند. بنابراین پیشنهاد ما اتکا به نشانه‌های قابل مشاهده و آزمون بدون ابزار است. معیار استقلال، تعداد ابزارهای مورد استفاده یا نوع ظاهری پرسش نیست، بلکه توانایی حفظ مسئولیت داوری است.</span></p>
+<p><span data-source="101">در تمرین تیم نیز هر عضو باید منبع را خودش بخواند، استدلال مخالف را بازسازی کند و بدون دستیار توضیح دهد چه چیزی نظرش را تغییر می‌دهد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-12" data-number="12">
+  <summary><span class="q-num">۱۲</span><span data-source="102">هوش مصنوعی خطا و پاسخ ساختگی دارد؛ آیا اعتماد به آن ذاتاً تفکر نقادانه را تضعیف نمی‌کند؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="103"><strong>پاسخ:</strong> قابل اعتماد به نظر رسیدن یک پاسخ، دلیل درست بودن آن نیست. در استفاده دانشگاهی، پذیرفتن ارجاع نادرست یا استدلال بی‌پشتوانه می‌تواند کیفیت پژوهش و یادگیری را آسیب‌پذیر کند. بنابراین مسئولیت ارزیابی منبع و داوری علمی نباید به خود ابزار منتقل شود.</span></p>
+<p><span data-source="104">اما برای نتیجه‌گیری درباره تضعیف توانایی دانشجو، باید مشخص کنیم چه میزان از خطاها واقعاً پذیرفته می‌شوند و آیا این پذیرش به تغییر قابل اندازه‌گیری در مهارت یا گرایش نقادانه منجر می‌شود. نگرانی‌های ادراکی ثبت‌شده در نمونه ایرانی و پژوهش‌های مربوط به سنجش راستی‌آزمایی، برای شناسایی مسئله اهمیت دارند، اما معادل یک برآورد علّی از افت مهارت نیستند.</span></p>
+<p><span data-source="105">در مقام تربیتی، پیشنهاد ما این است که دانشجو میان تولید پاسخ و تأیید آن تمایز قائل شود؛ هر ادعای قابل استناد را با منبع اصلی مقابله کند و وقتی داده کافی ندارد، عدم قطعیت را گزارش دهد. این پیشنهاد به معنی آن نیست که همه دانشجویان توان یا انگیزه اجرای آن را دارند. دانشگاه و توسعه‌دهنده نیز در فراهم آوردن شرایط امن‌تر مسئولیت دارند. وجود خطا به تنهایی ثابت نمی‌کند هر مواجهه با ابزار مهارت را فرسوده می‌کند؛ همان‌طور که امکان راستی‌آزمایی، بی‌ضرری ابزار را تضمین نمی‌کند.</span></p>
+<p><span data-source="106">در مورد پرسا، نام یا DOI پیشنهادی یک مدل تا زمان مقابله با منبع معتبر، شاهد علمی محسوب نمی‌شود. همین قاعده را درباره دفاعیه خودمان نیز رعایت می‌کنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-13" data-number="13">
+  <summary><span class="q-num">۱۳</span><span data-source="107">چرا پژوهش Stadler درباره افت کیفیت استدلال را نمی‌پذیرید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="108"><strong>پاسخ:</strong> این نتیجه را می‌پذیریم. این مطالعه برای ما مهم است، زیرا به جای اکتفا به نظر کاربران، کیفیت توجیه در یک تکلیف علمی را بررسی کرده است. طبق داده ممیزی پرسا، دانشجویان در وضعیت جست‌وجو با GPT نسبت به گروه مقایسه کیفیت توجیه پایین‌تری نشان دادند. این نتیجه را نمی‌توان با استناد به رضایت کاربران یا سرعت پاسخ بی‌اعتبار کرد.</span></p>
+<p><span data-source="109">سؤال بعدی این است که این یافته دقیقاً چه ادعایی را پشتیبانی می‌کند. پیامد، کیفیت توجیه در یک تکلیف فوری پس از جست‌وجو است، نه سنجش کامل تغییر پایدار روحیه پرسشگری. همچنین در گزارش ممیزی، زمان سنجش دانش پیشین و احتمال مشکلات تعدیل پس از مواجهه ثبت شده است. این محدودیت‌ها به معنای بی‌ارزش بودن مطالعه نیستند؛ آنها مرز تفسیر را روشن می‌کنند.</span></p>
+<p><span data-source="110">از نظر علمی، مطالعه نشان می‌دهد راحتی شناختی و کیفیت محصول استدلال ممکن است در یک شرایط مشخص در جهت متفاوتی حرکت کنند. نتیجه باید در طراحی آموزش جدی گرفته شود. در کنار آن، باید مطالعاتی که شیوه‌های دیگر تعامل و آزمون‌های مستقل متفاوت دارند نیز بررسی</span> <span data-source="111">شوند. ما نمی‌گوییم شاهد منفی با شاهد مثبت حذف می‌شود؛ می‌گوییم برای نتیجه‌گیری کلی، مستقیم بودن و دامنه هر شاهد اهمیت دارد.</span></p>
+<p><span data-source="112">اگر داور عدد بخواهد، در رجیستری ممیزی مقدار eta squared برابر ۰٫۱۱ و p برابر ۰٫۰۰۱ برای کیفیت توجیه ثبت شده است. این مقدار به معنی افت یازده درصدی مهارت نیست.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-14" data-number="14">
+  <summary><span class="q-num">۱۴</span><span data-source="113">پژوهش Bastani نشان داد تمرین بهتر با AI اما یادگیری مستقل بدتر است؛ پاسخ شما چیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="114"><strong>پاسخ:</strong> این پژوهش یکی از روشن‌ترین مثال‌ها برای تفاوت انجام تکلیف و یادگیری است. اگر دانشجو یا دانش‌آموز در حضور دستیار پاسخ بیشتری به دست آورد، ممکن است تصور کنیم بهتر یاد گرفته است. اما آزمون بدون ابزار می‌تواند نشان دهد چه مقدار از دانش در اختیار خود فرد باقی مانده است. در مطالعه Bastani، داده ثبت‌شده درباره بازوی دریافت پاسخ مستقیم همین نگرانی را به طور جدی مطرح می‌کند.</span></p>
+<p><span data-source="115">برای تفسیر منصفانه باید دو محدودیت را در نظر بگیریم. نخست، مطالعه درباره ریاضی دبیرستان است و پیامد آن با روحیه پرسشگری و تفکر نقادانه دانشجویان دقیقاً یکی نیست. دوم، وجود بازوی دیگری با راهنمایی آموزشی نشان می‌دهد شرایط مداخله اهمیت دارد؛ ولی عدم تفاوت معنادار آزمون مستقل در آن بازو را نمی‌توان اثبات نبود آسیب یا هم‌ارزی دانست. بررسی کامل انطباق تحلیل با پیش‌ثبت نیز هنوز در ممیزی باز است.</span></p>
+<p><span data-source="116">نتیجه عملی برای پرسا این است که از سنجش یادگیری مستقل دفاع کنیم و بهبود تمرین را به تنهایی نشانه سود آموزشی نگیریم. این موضع، نگرانی حریف را می‌پذیرد و به جای رد کردن شاهد، آن را در محدوده معتبرش به کار می‌گیرد. شواهد دانشگاهی مرتبط باید در کنار آن، نه به جای آن، قرار گیرند.</span></p>
+<p><span data-source="117">در جدول ۱ رجیستری، ضریب ITT بازوی BASE در تمرین ۰٫۱۳۷ و آزمون مستقل منفی ۰٫۰۵۴ ثبت شده است. ارقام را درصد تغییر مهارت معرفی نکنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-15" data-number="15">
+  <summary><span class="q-num">۱۵</span><span data-source="118">اگر Liu افت استدلال بدون AI را نشان داده، چگونه می‌توان از موضع پرسا دفاع کرد؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="119"><strong>پاسخ:</strong> مطالعه Liu به پرسش ما نزدیک است، زیرا عملکرد استدلالی پس از حذف ابزار را ارزیابی می‌کند. در داده ممیزی، پذیرش مستقیم پاسخ با کاهش کیفیت استدلال مستقل همراه است. این نتیجه را نباید فقط به تفاوت کیفیت متن تولیدشده با AI تقلیل داد؛ آزمون مستقل برای تفسیر آموزشی اهمیت دارد.</span></p>
+<p><span data-source="120">با این حال، این یافته درباره یک الگوی خاص تعامل و انتقال نزدیک پس از فاصله کوتاه است. ریزش افتراقی نمونه نیز در ممیزی گزارش شده و می‌تواند بر اعتبار برآورد اثر بگذارد. مطالعه از وجود خطر</span> <span data-source="121">در پذیرش مستقیم حمایت می‌کند، نه از اندازه اثر خالص همه انواع استفاده در دانشگاه‌ها. درباره خودتولیدی نیز برآورد مثبت اسمی وجود دارد، اما بعد از اصلاح آزمون‌های متعدد، برتری احراز نشده است. پس نباید این بخش را به عنوان شاهد قطعی سود یا بی‌ضرری استفاده کنیم.</span></p>
+<p><span data-source="122">دفاع ما بر یک معیار متقارن استوار است: هر نتیجه را با همان کیفیت، مقایسه و پیامد خودش تفسیر می‌کنیم. این مطالعه برای طراحی آموزش و شناخت خطر وابستگی مهم است. برای تعیین اینکه آموزش تأملی در شرایط دیگر به انتقال بهتر می‌انجامد یا نه، باید به مطالعات مناسب همان پرسش مراجعه کنیم و محدودیت هر یک را جداگانه بسنجیم.</span></p>
+<p><span data-source="123">طبق جدول ۴، اختلاف تعدیل‌شده برای پذیرش مستقیم منفی ۰٫۳۸ و CI از منفی ۰٫۵۹ تا منفی ۰٫۱۸ است. مقدار d منفی ۰٫۲۸ است؛ فاصله اطمینان مذکور متعلق به اختلاف تعدیل‌شده است.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-16" data-number="16">
+  <summary><span class="q-num">۱۶</span><span data-source="124">پژوهش Barcaui حتی پس از ۴۵ روز آسیب نشان داد؛ پس چرا همچنان احتیاط می‌کنید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="125"><strong>پاسخ:</strong> استدلال شما ارزشمند است، زیرا نشان می‌دهد نمی‌توان همه نگرانی‌ها را فقط به عملکرد یک جلسه تقلیل داد. در مطالعه Barcaui، آزمون یادداری ۴۵روزه برای تکمیل‌کنندگان به نفع گروه کنترل بوده است. این نتیجه ضرورت توجه به یادگیری پس از فاصله زمانی را تقویت می‌کند.</span></p>
+<p><span data-source="126">اما لازم است دو پرسش جداگانه مطرح کنیم. نخست، آیا افرادی که آزمون تأخیری را تکمیل کردند به اندازه کافی نماینده نمونه اولیه‌اند؟ در بانک شواهد، ۸۵ تکمیل‌کننده از ۱۲۰ نفر ثبت شده‌اند. اگر ریزش با گروه یا توانایی مرتبط باشد، ممکن است بر برآورد اثر تأثیر بگذارد. نمی‌دانیم این تأثیر دقیقاً چه جهتی دارد؛ بنابراین ریزش را نه دلیل قطعی ابطال مطالعه، نه موضوعی بی‌اهمیت می‌دانیم. دوم، آزمون یادداری چه چیزی را می‌سنجد؟ حفظ دانش مهم است، ولی با ارزیابی استدلال و تمایل به پرسشگری یکسان نیست.</span></p>
+<p><span data-source="127">پس مطالعه برای نشان دادن یک خطر آموزشی در افق زمانی طولانی‌تر ارزش دارد، اما برای داوری درباره هر دو سازه گزاره به شواهد مستقیم‌تر نیاز داریم. در سیاست آموزشی، حتی همین نگرانی می‌تواند انگیزه‌ای برای سنجش مستقل و پیگیری تأخیری باشد؛ بدون ادعای قطعیت درباره پیامدی که پژوهش مستقیماً اندازه نگرفته است.</span></p>
+<p><span data-source="128">طبق جدول ۲، اندازه اثر d برابر ۰٫۶۸ به نفع کنترل و CI از ۰٫۲۴ تا ۱٫۱۲ است. این نتیجه مربوط به یادداری تکمیل‌کنندگان است، نه درصد افت تفکر نقادانه.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-17" data-number="17">
+  <summary><span class="q-num">۱۷</span><span data-source="129">شاهد مثبت شما که دانشجو بدون ابزار بهتر عمل کند چیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="130"><strong>پاسخ:</strong> این درخواست بسیار مهم است؛ زیرا کیفیت پاسخ در حضور دستیار را نباید جای توانایی یادگیرنده گرفت. شاهدی که برای این پرسش در بانک پرسا داریم، پژوهش Ates درباره طراحی</span> <span data-source="131">بازخورد در آموزش استدلال علمی است. طبق جدول چهار، گروه‌های بازخورد تأملی و ترکیبی در تکلیف انتقال بدون AI در هفته دهم نسبت به بازخورد همتا نتایج بهتری گزارش کرده‌اند.</span></p>
+<p><span data-source="132">ارزش این مقایسه آن است که صرفاً دو شیوه استفاده از AI را مقایسه نمی‌کند، بلکه یک بدیل آموزشی بدون AI نیز دارد. در عین حال، تفاوت زمان و اجزای آموزش و طراحی خوشه‌ای باید جدی گرفته شوند. ما نمی‌توانیم تمام برتری را به خود فناوری نسبت دهیم یا آن را به تمام دانشگاه‌ها تعمیم دهیم. همچنین باید میان زمان اجرای برنامه و مدت پیگیری پس از پایان آن تمایز بگذاریم.</span></p>
+<p><span data-source="133">پس استدلال مثبت پرسا این نیست که هوش مصنوعی همیشه یادگیری مستقل را بهتر می‌کند. ادعای مستندتر این است که بعضی بسته‌های آموزشی دارای AI می‌توانند در برخی شرایط به انتقال مستقل بهتر از یک بدیل مشخص منجر شوند. این شاهد، در کنار مطالعات منفی، اهمیت طراحی تعامل را تقویت می‌کند و نشان می‌دهد عملکرد مستقل را باید در هر شرایط جداگانه سنجید.</span></p>
+<p><span data-source="134">در جدول ۴ بخش B، d برای تأملی و ترکیبی نسبت به همتا به ترتیب ۰٫۲۷ و ۰٫۳۶ است؛ p برابر ۰٫۰۰۳ و کمتر از ۰٫۰۰۱ گزارش شده‌اند. این نتایج قطعی درباره اثر خالص استفاده رایج نیستند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-18" data-number="18">
+  <summary><span class="q-num">۱۸</span><span data-source="135">در Ates بازخورد مستقیم تفاوت معناداری نداشت؛ آیا پس آسیب ندارد؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="136"><strong>پاسخ:</strong> خیر. پرسش شما به یک خطای رایج در تفسیر آمار مربوط است. وقتی نتیجه آزمون معنادار نیست، نمی‌توان گفت اثر حتماً صفر است. ممکن است تفاوت واقعاً کوچک باشد یا داده‌ها و دقت برآورد برای تشخیص آن کافی نباشند. برای ادعای هم‌ارزی، باید حدودی که از نظر آموزشی قابل قبول‌اند از قبل تعریف شوند و تحلیل متناسب انجام شود.</span></p>
+<p><span data-source="137">در مطالعه Ates، بازخورد مستقیم در مقایسه با بازخورد همتا در انتقال مستقل تفاوت معنادار نشان نداده است. فاصله اطمینان ضریب مدل هم مقادیر منفی و هم مثبت را پوشش می‌دهد. در نتیجه نه مجازیم از این مقایسه ادعای آسیب قطعی بسازیم و نه بی‌ضرری قطعی. درباره بازوی Tutor در Bastani نیز همین احتیاط لازم است. در Liu نیز باید میان مقدار معناداری اسمی و نتیجه اصلاح چندگانه تمایز بگذاریم.</span></p>
+<p><span data-source="138">این قاعده برای تیم ما صرفاً یک ابزار نقد حریف نیست. اگر پژوهشی اثر نامطلوب را احراز نکرده باشد، نمی‌توان آن را بدون قید به عنوان دلیل بی‌ضرری AI معرفی کرد. آنچه در برخی مقایسه‌های دیگر Ates گزارش شده، برتری بسته‌های تأملی و ترکیبی نسبت به همتاست؛ این یافته مستقلی از نتیجه غیرمعنادار بازخورد مستقیم است.</span></p>
+<p><span data-source="139">در رجیستری، b برابر منفی ۰٫۳۶، CI از منفی ۰٫۸۵ تا ۰٫۱۳، d برابر منفی ۰٫۱۲ و p برابر ۰٫۱۴۹ است. CI به b تعلق دارد، نه d.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-19" data-number="19">
+  <summary><span class="q-num">۱۹</span><span data-source="140">شاید سود Ates فقط به خاطر زمان یا آموزش بیشتر بوده، نه AI؛ پس چرا استناد می‌کنید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="141"><strong>پاسخ:</strong> وقتی یک مداخله چند جزء دارد، مقایسه آن با گروه دیگر معمولاً اثر کل بسته را نشان می‌دهد، نه اثر جداگانه هر جزء. اگر گروه تأملی آموزش بیشتری درباره بازنگری دریافت کند یا زمان متفاوتی برای تکلیف صرف کند، ممکن است بخشی از برتری به همان عناصر مربوط باشد. تصادفی‌سازی به مقایسه گروه‌ها کمک می‌کند، اما اجزای یک بسته را به خودی خود از یکدیگر جدا نمی‌کند.</span></p>
+<p><span data-source="142">ما به مطالعه استناد می‌کنیم چون سؤال محدودی را پاسخ می‌دهد: آیا یک طراحی آموزشی شامل AI می‌تواند در تکلیف انتقال مستقل نسبت به یک بدیل مشخص عملکرد بهتری داشته باشد؟ نتیجه ثبت‌شده در آن مطالعه از چنین امکانی حمایت می‌کند. اگر کسی مدعی باشد حتی در یک بسته مناسب، حضور AI لزوماً با افت عملکرد مستقل همراه است، این شواهد با آن ادعای مطلق سازگار نیستند. اما گزاره رسمی لزوماً یک ادعای مطلق نیست، بنابراین این مطالعه به تنهایی آن را رد نمی‌کند.</span></p>
+<p><span data-source="143">برای ارزیابی اثر خاص فناوری، مقایسه گروه‌های همسان از نظر زمان، آموزش و بازخورد، با و بدون AI، یا طراحی عاملی مناسب سودمند است. در موضع آموزشی نیز می‌توان درباره کارآمدی یک بسته تصمیم گرفت، حتی اگر سهم دقیق مؤلفه‌ها جدا نشده باشد؛ البته هزینه و امکان اجرا باید ارزیابی شوند.</span></p>
+<p><span data-source="144">با پذیرش این محدودیت، از یک ادعای ضعیف‌تر اما معتبرتر دفاع می‌کنیم: شواهد موجود امکان اثر مثبت برخی بسته‌های دارای AI را نشان می‌دهند، نه اینکه خود AI به تنهایی علت برتری است.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-20" data-number="20">
+  <summary><span class="q-num">۲۰</span><span data-source="145">آیا فراتحلیل‌ها از یک آزمایش منفرد معتبرتر نیستند؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="146"><strong>پاسخ:</strong> فراتحلیل با ترکیب برآوردهای مطالعات می‌تواند به تخمین دقیق‌تر و بررسی تفاوت نتایج کمک کند. در بانک پرسا، چند مرور کمی نتایج مثبتی درباره برخی سازه‌های تفکر نقادانه یا تفکر مرتبه‌بالا گزارش کرده‌اند. این نتایج ارزشمندند و نباید صرفاً چون با یک مطالعه منفی تفاوت دارند کنار گذاشته شوند.</span></p>
+<p><span data-source="147">اما قدرت یک فراتحلیل تابع داده‌هایی است که ترکیب می‌کند. اگر برخی مطالعات خودگزارش گرایش، برخی عملکرد تکلیف با ابزار و برخی آزمون مستقل را سنجیده باشند، میانگین استانداردشده لزوماً پاسخ یک پرسش واحد درباره مهارت مستقل نیست. همچنین وابستگی اندازه‌های اثر، ناهمگونی و خطر سوگیری می‌توانند دقت و تعمیم برآورد را محدود کنند.</span></p>
+<p><span data-source="148">از این رو، برای سؤال درباره انتقال بدون ابزار، مطالعه‌ای که دقیقاً این پیامد را با مقایسه‌گر مرتبط سنجیده ممکن است مستقیم‌تر از یک برآورد کلی یادگیری باشد. برای سؤال درباره گرایش یا اثر</span> <span data-source="149">میانگین در مطالعات مداخله‌ای، مرور مناسب می‌تواند تصویر وسیع‌تری بدهد. نتیجه این نیست که همواره یکی بر دیگری برتری دارد. باید شواهد را با پرسش پژوهشی منطبق کنیم و توضیح دهیم هر منبع چه بخش از استدلال را پشتیبانی می‌کند.</span></p>
+<p><span data-source="150">در مناظره از جمع کردن اندازه اثر مرورها یا شمار نمونه‌های آنها خودداری می‌کنیم. هنوز فراتحلیل جدیدی در پروژه انجام نشده است.</span></p>
+  </div>
+</details>
+</section>
+<section class="qa-section" aria-labelledby="questions-21">
+  <div class="section-head"><h3 id="questions-21">بخش دوم</h3><span>۲۱ تا ۴۰</span></div>
+<details class="qa" id="q-21" data-number="21">
+  <summary><span class="q-num">۲۱</span><span data-source="151">آیا چهار فراتحلیل مثبت، چهار شاهد کاملاً مستقل به نفع شما هستند؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="152"><strong>پاسخ:</strong> خیر. فرض کنید یک آزمایش دانشگاهی در دو مرور نظام‌مند وارد شده باشد. اگر نتیجه آن در هر دو مرور مثبت باشد، با دو آزمایش مستقل روبه‌رو نیستیم. هر مرور ممکن است پرسش، معیار ورود یا روش آماری متفاوت داشته باشد، اما بخشی از داده اولیه مشترک است.</span></p>
+<p><span data-source="153">در پروژه پرسا، اشتراک بعضی مطالعات اولیه در مرورها ثبت شده، ولی فهرست کامل همه مرورهای مؤثر احراز نشده است. بنابراین نمی‌توانیم درصد نهایی هم‌پوشانی را اعلام کنیم یا به سادگی برآوردهای چهار مرور را در یک میانگین جدید ترکیب کنیم. علاوه بر هم‌پوشانی میان مرورها، باید وابستگی اندازه‌های اثر در داخل یک مرور را نیز بررسی کرد؛ این دو مسئله متفاوت‌اند.</span></p>
+<p><span data-source="154">ارزش مرورها در اینجا به شمار آنها نیست. می‌توانیم ببینیم چه پیامدهایی بررسی شده‌اند، برآوردها در چه شرایطی مثبت یا منفی‌اند و کدام تفاوت‌ها به دامنه یا روش مربوط می‌شوند. حتی اگر همه مرورها نتیجه مثبت داشته باشند، چنین نتیجه‌ای به تنهایی استفاده رایج دانشگاهی یا پایداری روحیه پرسشگری را اثبات نمی‌کند. با این رویکرد، نه شاهدی را بیش از ظرفیت آن تقویت می‌کنیم و نه به دلیل عدم استقلال کامل، تمام مرورها را کنار می‌گذاریم.</span></p>
+<p><span data-source="155">اختلاف کدگذاری مدت مطالعه Urban و رقم زیرگروه پسادبیرستان S011 هنوز باز است. از آنها برای نتیجه قطعی یا تحلیل مدت استفاده استفاده نکنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-22" data-number="22">
+  <summary><span class="q-num">۲۲</span><span data-source="156">اگر g برابر ۰٫۶۹ باشد یعنی مهارت دانشجویان ۶۹ درصد افزایش یافته است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="157"><strong>پاسخ:</strong> خیر. وقتی دو گروه با مقیاس‌های مختلف اندازه‌گیری می‌شوند، پژوهشگر ممکن است اختلاف میانگین را برحسب واحدی استاندارد گزارش کند. مقدار g حدود ۰٫۶۹ به معنای اختلاف استانداردشده بر اساس روش مورد استفاده است، نه اینکه هر دانشجو ۶۹ درصد توانمندتر شده باشد. همچنین از این مقدار نمی‌توان بدون اطلاعات اضافی، درصد افراد بهبودیافته را محاسبه کرد.</span></p>
+<p><span data-source="158">فاصله اطمینان میزان عدم قطعیت برآورد را در چارچوب مفروضات روش نشان می‌دهد. اندازه اثر مثبت یا معنادار نیز لزوماً برای تصمیم آموزشی کافی نیست؛ ممکن است سازه‌ای غیر از پیامد مورد نظر را اندازه گرفته باشد یا از لحاظ کاربردی اثر محدود و پرهزینه‌ای داشته باشد. در مرورها، تفاوت ابزارها و جمعیت‌ها اهمیت ویژه دارد.</span></p>
+<p><span data-source="159">بنابراین اگر داور از ما عدد بخواهد، ابتدا مشخص می‌کنیم عدد مربوط به چه پیامدی است و سپس همراه با فاصله اطمینان و محدودیت آن ارائه می‌کنیم. همین قاعده درباره ضرایب رگرسیون، همبستگی و شاخص eta squared صادق است. مقدار این شاخص‌ها به درصد افزایش یا کاهش مهارت تبدیل نمی‌شود مگر در چارچوب مشخصی که چنین تفسیری را واقعاً مجاز کند. هدف ارائه عدد، دقیق‌تر کردن استدلال است، نه بزرگ جلوه دادن اثر.</span></p>
+<p><span data-source="160">برای نمونه S011 در بانک پرسا <bdi class="math" dir="ltr">g = 0٫691</bdi> با <bdi class="math" dir="ltr">CI [0٫464, 0٫918]</bdi> برای تفکر نقادانه ثبت کرده است. وابستگی احتمالی اثرها و کیفیت مرور همچنان محدودیت‌اند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-23" data-number="23">
+  <summary><span class="q-num">۲۳</span><span data-source="161">مطالعات همبستگی و میانجی‌گری نشان می‌دهند AI باعث تنبلی معرفتی می‌شود؛ چرا علیت را نمی‌پذیرید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="162"><strong>پاسخ:</strong> برای اینکه بتوانیم بگوییم استفاده از AI موجب تغییر در یک ویژگی شده است، باید تبیین‌های رقیب را جدی بگیریم. ممکن است استفاده وابسته به ضعف فراشناخت منجر شود. در جهت معکوس، ممکن است دانشجویی که از ابتدا در نظارت بر فهم خود مشکل دارد بیشتر به پاسخ آماده روی بیاورد. عوامل دیگری مانند فشار تحصیلی، دانش پیشین یا شیوه ارزشیابی نیز ممکن است بر هر دو متغیر اثر بگذارند.</span></p>
+<p><span data-source="163">مطالعات مقطعی و مدل‌های میانجی می‌توانند نشان دهند یک الگوی آماری با تبیین پیشنهادی سازگار است. اما سازگاری با تبیین، معادل اثبات ترتیب علّی حلقه‌های آن نیست. در بانک ما مطالعه‌ای مسیر غیرمستقیم منفی مرتبط با گرایش نقادانه گزارش کرده است. این یافته برای شناسایی فرضیه و طراحی آموزش ارزشمند است، ولی از آن نمی‌توان بدون شواهد بیشتر نتیجه گرفت که این مسیر علّی در تمام دانشجویان اتفاق می‌افتد.</span></p>
+<p><span data-source="164">از نظر پرسا، شواهد مشاهده‌ای بخشی مهم از شناخت استفاده واقعی‌اند و صرف غیرآزمایشی بودن، دلیل حذف آنها نیست. برای تقویت استنباط می‌توان از سنجش پایه، ترتیب زمانی روشن، کنترل موجه مخدوش‌کننده‌ها و طرح‌های مقایسه‌ای مناسب استفاده کرد. این معیار را درباره همبستگی‌های مثبت خودمان نیز رعایت می‌کنیم.</span></p>
+<p><span data-source="165">در S019، مسیر غیرمستقیم ترتیبی β منفی ۰٫۰۸ با CI منفی ۰٫۱۰ تا منفی ۰٫۰۵ گزارش شده است. از این ضریب به عنوان اندازه افت علّی مهارت استفاده نکنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-24" data-number="24">
+  <summary><span class="q-num">۲۴</span><span data-source="166">اگر شواهد ایرانی نشان دهند دانشجویان نگران افت تفکر هستند، آیا این برای دانشگاه‌های ما کافی نیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="167"><strong>پاسخ:</strong> نباید به علت وجود شواهد بین‌المللی، تجربه دانشجویان ایرانی را نادیده بگیریم. شرایط آموزش، دسترسی به ابزار، زبان و طراحی ارزشیابی ممکن است با نمونه‌های کشورهای دیگر تفاوت</span> <span data-source="168">داشته باشند. بنابراین مطالعات بومی برای تشخیص مسئله و طراحی پرسش‌های پژوهشی اهمیت ویژه دارند.</span></p>
+<p><span data-source="169">در بانک پرسا، مطالعه Mohammadkarimi و Omar اطلاعاتی از نگرانی‌ها و ادراک دانشجویان ایرانی ارائه می‌کند. این داده‌ها می‌توانند نشان دهند کاربران چه مخاطراتی را احساس می‌کنند؛ اما برای تعیین میزان افت واقعی مهارت، باید خودِ عملکرد و تغییر آن را اندازه‌گیری کرد. همچنین نمی‌توان از پاسخ به یک گویه درباره سوگیری، درصد افت توانایی نقد در همه دانشجویان ایرانی را نتیجه گرفت.</span></p>
+<p><span data-source="170">در مقابل، نتایج مثبت پژوهش‌های خارج از ایران نیز به خودی خود اثربخشی همان طراحی‌ها در دانشگاه ایرانی را ثابت نمی‌کنند. پیشنهاد ما آزمون تدریجی و محلی، با گروه مقایسه و شاخص‌های مناسب یادگیری مستقل است. در داوری مناظره، شاهد بومی ارزشمند است، اما نوع شاهد و ادعایی که پشتیبانی می‌کند باید مشخص باشد. این رویکرد مانع دو خطا می‌شود: نادیده گرفتن زمینه ایران و تعمیم ناموجه داده‌های ادراکی به اثر علّی در کل جمعیت دانشگاهی.</span></p>
+<p><span data-source="171">در گزارش ممیزی، درباره مخرج عدد ۸۹ درصد هشدار داده شده است؛ این عدد را به عنوان درصد دانشجویان دارای افت واقعی مهارت بیان نکنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-25" data-number="25">
+  <summary><span class="q-num">۲۵</span><span data-source="172">راهکار واقعی شما برای دانشگاه چیست؟ صرف گفتن «درست استفاده کنید» کافی نیست.</span></summary>
+  <div class="qa-body">
+<p><span data-source="173"><strong>پاسخ:</strong> ما نیز قبول داریم که توصیه اخلاقی کلی کافی نیست. اگر نظام آموزشی فقط پاسخ نهایی را پاداش دهد، ممکن است دانشجو بتواند بدون مشارکت کافی در فرایند یادگیری نمره بگیرد. بنابراین باید وظیفه شناختی هدف را در طراحی تکلیف مشخص کنیم.</span></p>
+<p><span data-source="174">پیشنهاد ما چهار مرحله دارد. در آغاز، دانشجو مسئله را خودش تحلیل و پیش‌نویس استدلالش را ثبت کند. سپس می‌تواند از AI برای دریافت نقد یا طرح سؤال رقیب استفاده کند. در مرحله سوم، نقدها و ادعاهای ابزار را با منابع اصلی بررسی و دلیل پذیرش یا ردشان را توضیح دهد. در پایان، بخشی از ارزیابی به دفاع مستقل از استدلال و حل مسئله‌ای تازه بدون ابزار اختصاص یابد. این یک طراحی پیشنهادی است که از اصول خودتنظیمی و مشارکت فعال و بعضی شواهد بسته‌های بازخورد الهام می‌گیرد.</span></p>
+<p><span data-source="175">اما نباید از امکان طراحی، نتیجه بگیریم اجرای آن ساده یا همیشه موفق است. زمان استاد، دسترسی برابر، ظرفیت فنی، حریم خصوصی و بار ارزشیابی باید بررسی شوند. دانشگاه می‌تواند ابتدا در مقیاس محدود آن را ارزیابی کند و با مشاهده نتایج، برنامه را اصلاح کند. چنین رویکردی هم خطر استفاده وابسته را جدی می‌گیرد و هم امکان استفاده آموزشی را بدون ادعای بی‌ضرری حفظ می‌کند.</span></p>
+<p><span data-source="176">در یک درس پژوهش، مثلاً دانشجو باید بتواند قبل از دریافت بازخورد، فرضیه و دلیل اولیه خود را ارائه کند و بعد از بازخورد توضیح دهد چه چیزی را چرا تغییر داده است. نمونه پیشنهادی است.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-26" data-number="26">
+  <summary><span class="q-num">۲۶</span><span data-source="177">آیا با تأکید بر شیوه استفاده، مسئولیت طراحی فناوری را نادیده نمی‌گیرید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="178"><strong>پاسخ:</strong> خیر. اگر مدل به شکلی طراحی شده باشد که پاسخ مستقیم را با اطمینان ظاهری در اختیار کاربر قرار دهد، این ویژگی ممکن است انتخاب‌های یادگیرنده را تحت تأثیر قرار دهد. در سوی دیگر، یک محیط آموزشی می‌تواند از دانشجو دلیل بخواهد یا قبل از ارائه راه‌حل، او را به تلاش اولیه دعوت کند. بنابراین نوع فناوری و تنظیمات آن بخشی از مواجهه‌ای است که در پژوهش باید تعریف شود.</span></p>
+<p><span data-source="179">همزمان، استاد با نوع تکلیف و نظام ارزشیابی و دانشجو با نحوه مشارکت خود در شکل‌گیری پیامد نقش دارند. در بانک ما بعضی مقایسه‌های مداخله‌ای درباره تغییر شیوه ارائه بازخورد وجود دارند. این داده‌ها اهمیت طراحی را برای شرایط خاص مطرح می‌کنند، اما سهم دقیق طراحی رابط، زمان آموزش و رفتار کاربر را در تمام محیط‌ها مشخص نکرده‌اند.</span></p>
+<p><span data-source="180">پس پیشنهاد پرسا یک رویکرد چندسطحی است: توسعه‌دهندگان باید برای قابلیت اعتماد و جلوگیری از اتکای بی‌مبنا پاسخ‌گو باشند؛ دانشگاه باید هدف یادگیری و معیار ارزیابی را روشن کند؛ و دانشجو باید مسئولیت علمی ادعاهای خودش را حفظ کند. این تقسیم مسئولیت یک موضع هنجاری و آموزشی است، نه نتیجه اثبات‌شده یک مدل علّی. ما از هیچیک از بازیگران سلب مسئولیت نمی‌کنیم و هزینه یا محدودیت راهکارها را نیز نادیده نمی‌گیریم.</span></p>
+<p><span data-source="181">ممکن است حتی کاربران دارای مهارت بالا نیز به پاسخ ظاهراً قانع‌کننده اعتماد کنند. طراحی راهکار باید این امکان را لحاظ کند و تنها بر توصیه به خودکنترلی تکیه نکند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-27" data-number="27">
+  <summary><span class="q-num">۲۷</span><span data-source="182">اصل احتیاط می‌گوید تا اثبات بی‌ضرری نباید از AI در دانشگاه استفاده کنیم؛ چرا مخالفید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="183"><strong>پاسخ:</strong> در آموزش با توانایی‌های مهم انسان سر و کار داریم؛ به همین دلیل نمی‌توانیم برای سیاست‌گذاری همیشه تا حصول قطعیت کامل صبر کنیم. شواهد منفی درباره پذیرش مستقیم، کیفیت استدلال و یادداری برای جدی گرفتن مخاطرات کافی‌اند. این شواهد ممکن است دلیل موجهی برای محدود کردن استفاده در برخی تکالیف یا الزام به آزمون مستقل باشند.</span></p>
+<p><span data-source="184">اما اصل احتیاط یک ملاحظه سیاستی و اخلاقی است، نه روش اثبات اینکه اثر علّی فراگیر بالفعل رخ داده است. اگر درباره اثر یک فناوری عدم قطعیت داریم، باید هزینه و فایده بدیل‌ها را نیز بسنجیم. ممنوعیت گسترده ممکن است فرصت برخی کاربردهای آموزشی را محدود کند؛ آزادی نامحدود نیز ممکن است ریسک وابستگی را افزایش دهد. هیچکدام بدون بررسی، راه‌حل قطعی محسوب نمی‌شود.</span></p>
+<p><span data-source="185">راهکار متناسب می‌تواند ابتدا از حفاظت مهارت‌های پایه و استفاده محدود در ارزیابی مستقل آغاز شود و در موقعیت‌های آموزش تأملی، تجربه‌های کنترل‌شده و ارزیابی‌شونده فراهم کند. این توصیه از جنس سیاست پیشنهادی است و نباید آن را نتیجه یک آزمایش معرفی کرد. ما با کاهش خطر</span> <span data-source="186">موافقیم، اما از ضرورت احتیاط، به تنهایی، نتیجه نمی‌گیریم که گزاره رسمی درباره اثر گسترده اثبات شده است.</span></p>
+<p><span data-source="187">اگر در یک درس حساس شواهد کافی از آسیب یک کاربرد وجود دارد، محدودیت هدفمند می‌تواند حتی پیش از حل همه پرسش‌های علمی موجه باشد. میزان و مدت محدودیت باید قابل بازبینی باشد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-28" data-number="28">
+  <summary><span class="q-num">۲۸</span><span data-source="188">با تفاوت نسخه‌های رایگان و پولی و دسترسی نابرابر، آیا پیشنهاد شما عملی است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="189"><strong>پاسخ:</strong> اگر یک دانشگاه برای اجرای برنامه‌ای نیازمند مدل خاص، زمان زیاد استاد یا دسترسی پولی باشد، نمی‌توان نتایج آن را بی‌قید به دانشگاه‌های دیگر انتقال داد. نوع ابزار، قابلیت‌ها، محدودیت دسترسی و زبان مورد استفاده می‌توانند بخشی از تفاوت شرایط باشند. در بانک فعلی، شواهد مستقلی که تفاوت نسخه‌های رایگان و پولی را به صورت علّی برای هر دو سازه گزاره تعیین کند، نداریم.</span></p>
+<p><span data-source="190">بنابراین موضع ما این نیست که خرید نسخه پیشرفته راه‌حل ضعف تفکر است. طراحی آموزشی باید تا حد امکان بر فعالیت‌هایی تکیه کند که مستقل از مدل خاص قابل ارزیابی باشند: تولید اولیه، نقد دلیل، بررسی منبع و دفاع شفاهی. اگر امکانات محدود باشد، دانشگاه می‌تواند مسیر جایگزین بدون AI فراهم کند و سنجش نهایی را بر مهارت دانشجو بنا کند. این پیشنهاد، مدعای اخلاقی درباره عدالت و مدعای اجرایی قابل آزمون است.</span></p>
+<p><span data-source="191">در ارزیابی چنین برنامه‌ای باید هزینه، دسترسی، کیفیت بازخورد و مشارکت واقعی دانشجویان ثبت شود. اگر برنامه تنها در شرایط پرهزینه یا خاص موفق باشد، دامنه توصیه ما نیز محدود خواهد شد. به این ترتیب، نقد درباره امکان اجرای طرح را به رسمیت می‌شناسیم، بدون اینکه از نابرابری دسترسی مستقیماً نتیجه بگیریم که اثر کلی فناوری بر تفکر حتماً منفی است.</span></p>
+<p><span data-source="192">نباید به دانشجو بابت نداشتن ابزار پولی امتیاز کمتر داد. در طرح پیشنهادی، معیار ارزیابی مهارت و استدلال باید برای همه گروه‌ها منصفانه باشد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-29" data-number="29">
+  <summary><span class="q-num">۲۹</span><span data-source="193">خود پرسا از AI برای تهیه پژوهش استفاده کرده؛ آیا همین نشان نمی‌دهد شما فکر کردن را واگذار کرده‌اید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="194"><strong>پاسخ:</strong> این سؤال را کاملاً مرتبط با اخلاق پژوهش می‌دانیم. استفاده از AI برای تنظیم متن یا استخراج اولیه ممکن است کمک‌کننده باشد، اما اگر اعضا مطالب را بدون فهم و بررسی بپذیرند، دقیقاً با همان خطری روبه‌رو می‌شوند که در این مناظره مطرح کرده‌ایم. بنابراین استانداردی که برای دیگران پیشنهاد می‌کنیم باید درباره خودمان نیز اجرا شود.</span></p>
+<p><span data-source="195">در پروژه پرسا، داده‌های اولیه، داوری‌ها و اصلاحیه‌ها از یکدیگر تفکیک شده‌اند و خطاهای استخراج یا اختلاف‌ها ثبت شده‌اند. با این حال، توافق چند ابزار و منظم بودن فایل‌ها به خودی خود صحت علمی را تضمین نمی‌کند. مسئولیت نهایی استدلال و صحت استناد بر عهده اعضای تیم است. باید بتوانیم بدون ابزار توضیح دهیم کدام پژوهش از کدام ادعا پشتیبانی می‌کند، چه محدودیتی دارد و کجا از شواهد فراتر می‌رویم.</span></p>
+<p><span data-source="196">اگر در جلسه مناظره نتوانیم این کار را انجام دهیم، استفاده ما از AI دلیلی برای سودمندی آن نخواهد بود. اگر بتوانیم نیز از تجربه شخصی خودمان نتیجه جمعیتی نمی‌گیریم. شفافیت در شیوه استفاده، رعایت مقررات مسابقه و پذیرش اصلاح در برابر شواهد معتبرتر، تعهد اخلاقی تیم است، نه ابزاری برای جایگزینی داده‌های علمی.</span></p>
+<p><span data-source="197">از همین رو، قبل از مسابقه هر عضو باید از بخش تخصصی خود دفاع مستقل کند و یک عضو دیگر منطق و مستندات او را به چالش بکشد.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-30" data-number="30">
+  <summary><span class="q-num">۳۰</span><span data-source="198">چرا ارزیابی رسمی GRADE یا خطر سوگیری کامل ندارید؟ چه چیزی نظرتان را عوض می‌کند؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="199"><strong>پاسخ:</strong> شفافیت درباره محدودیت منابع بخشی از اعتبار پژوهش است. بانک تحویل پرسا شامل بررسی‌های مستند محوری است، اما ارزیابی رسمی جامع خطر سوگیری و قطعیت مجموعه شواهد به پایان نرسیده است. بنابراین نمی‌توانیم عنوان یک ابزار روش‌شناختی را به عنوان گواه اجرای کامل آن ارائه کنیم. این محدودیت درباره نتیجه‌گیری‌های مطلوب و نامطلوب ما به یک اندازه اهمیت دارد.</span></p>
+<p><span data-source="200">با این حال، عدم تکمیل یک ارزیابی رسمی به معنای آن نیست که تمام یافته‌های موجود بی‌ارزش‌اند. می‌توان طرح‌ها، سازه‌ها، مقایسه‌گرها، ریزش، مستقیم بودن و عدم قطعیت را به صورت شفاف بررسی کرد و فقط در حد ادعاهای قابل دفاع از آنها استفاده کرد. در این مجموعه بهبود عملکرد برخی بسته‌های آموزشی و نگرانی درباره بعضی شیوه‌های وابسته هر دو گزارش شده‌اند. از این داده‌ها اثر خالص جمعیتی جدید محاسبه نکرده‌ایم.</span></p>
+<p><span data-source="201">چه شواهدی نظر ما را تغییر می‌دهد؟ پژوهش‌هایی که الگوهای معمول استفاده را به شکل معتبر ثبت کنند، توانایی و گرایش نقادانه و روحیه پرسشگری را جداگانه بسنجند و با مقایسه و ترتیب زمانی مناسب تبیین‌های رقیب را کاهش دهند. اگر مجموع چنین شواهدی به طور قابل اتکا اثر منفی کلی نشان دهد، باید نتیجه علمی خود را بازبینی کنیم. پیروزی مناظره نمی‌تواند دلیل نادیده گرفتن شاهد معتبر باشد.</span></p>
+<p><span data-source="202">شش شناسه فاقد PDF محلی، ضمیمه و انطباق پیش‌ثبت S006، استقلال بعضی اندازه‌های اثر و داوری رسمی خطر سوگیری همچنان از محدودیت‌های بسته‌اند. هیچیک را کامل‌شده معرفی نمی‌کنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-31" data-number="31">
+  <summary><span class="q-num">۳۱</span><span data-source="203">آیا DPCAM مدل جدید و اعتبارسنجی‌شده‌ای است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="204"><strong>پاسخ:</strong> خیر. برای دفاع علمی لازم نیست حتماً مدل تازه‌ای ابداع کرده باشیم. اهمیت یک چارچوب نظری این است که به ما کمک کند پرسش‌ها و شواهد را به شیوه‌ای منسجم سازمان دهیم و پیش‌بینی‌های قابل آزمون تولید کنیم. DPCAM برای تفکیک مسیر احتمالی جانشینی شناختی از مسیر احتمالی تقویت شناختی پیشنهاد شده است.</span></p>
+<p><span data-source="205">با این حال، در ادبیات موجود نیز مدل دو سازوکار تقویت و جانشینی مطرح شده است. مرور Alubthane در بانک پرسا به همین موضوع مربوط است و سنتز روایی دارد، نه اعتبارسنجی تجربی .DPCAM بنابراین نسبت دادن تازگی قطعی یا اثبات تجربی به چارچوب خودمان درست نیست. همچنین مطالعاتی که تفاوت چند بسته آموزشی را گزارش کرده‌اند، تمام میانجی‌ها و تعدیل‌کننده‌های پیشنهادی را آزمون نکرده‌اند.</span></p>
+<p><span data-source="206">اگر داور بپرسد چه استفاده‌ای از مدل می‌کنیم، پاسخ می‌دهیم که مدل برای ساختن فرضیه و تنظیم برنامه پژوهشی است: مثلاً آیا خودتولیدی و بازنگری، در شرایط همسان آموزشی، انتقال مستقل را تغییر می‌دهند؟ آیا دانش پیشین یا شیوه ارزشیابی در این رابطه نقش دارد؟ تا زمانی که این پیش‌بینی‌ها به صورت مستقیم آزموده نشده‌اند، آنها را یافته اثبات‌شده معرفی نمی‌کنیم. قدرت دفاعیه باید از شواهد و منطق آن ناشی شود، نه از نام مدل.</span></p>
+<p><span data-source="207">می‌توانیم در جلسه از اصطلاح «چارچوب دو مسیر تعامل» استفاده کنیم تا نام‌گذاری اختصاصی، ادعای ناخواسته درباره نوآوری ایجاد نکند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-32" data-number="32">
+  <summary><span class="q-num">۳۲</span><span data-source="208">آیا مقایسه هوش مصنوعی با ماشین حساب، اینترنت یا کتاب قیاس مع‌الفارق نیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="209"><strong>پاسخ:</strong> ماشین حساب می‌تواند بخشی از محاسبه را به ابزار منتقل کند. کتاب یا موتور جست‌وجو نیز منابعی بیرونی برای کسب اطلاعات‌اند. این مثال‌ها برای توضیح مفهوم برون‌سپاری شناختی مناسب‌اند، اما به تنهایی شاهدی درباره اثر هوش مصنوعی مولد بر مهارت نقد نیستند.</span></p>
+<p><span data-source="210">تفاوت مهم در دامنه کاری است که ممکن است به ابزار واگذار شود. در یک موقعیت آموزشی، مدل می‌تواند نه فقط محاسبه یا بازیابی اطلاعات، بلکه تولید یک استدلال یا توضیح و پاسخ به نقد را هم انجام دهد. به همین دلیل نمی‌توان از تجربه موفق یک ابزار دیگر، بی‌ضرری AI را نتیجه گرفت. در عین حال از تفاوت قابلیت‌ها هم نمی‌توان بدون شواهد تجربی، وقوع افت عمومی مهارت را نتیجه گرفت.</span></p>
+<p><span data-source="211">در پاسخ به تیم مقابل، از مثال ماشین حساب فقط برای روشن کردن پرسش استفاده می‌کنیم: کدام وظیفه شناختی هدف آموزش است و آیا واگذاری آن، فرصت یادگیری را کم می‌کند؟ سپس برای پاسخ به اثر واقعی از شواهد مربوط به خود AI و تکلیف مورد نظر استفاده می‌کنیم. برخی یافته‌های منفی</span> <span data-source="212">و مثبت بانک پرسا همین ضرورت را نشان می‌دهند. مقایسه ابزارها نباید جایگزین اندازه‌گیری رفتار و عملکرد مستقل شود.</span></p>
+<p><span data-source="213">مثال آموزشی ارزش توضیحی دارد، نه ارزش اثباتی مستقل درباره اثر جمعیتی. اگر تشبیهی نامتناسب بود، آن را کنار می‌گذاریم و اصل استدلال را مستقیماً بیان می‌کنیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-33" data-number="33">
+  <summary><span class="q-num">۳۳</span><span data-source="214">آیا ارزیابی بدون AI در عصر AI عادلانه و علمی است؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="215"><strong>پاسخ:</strong> اگر دانشگاه بخواهد بسنجد دانشجو چگونه از یک ابزار حرفه‌ای بهره می‌گیرد، ارزیابی با ابزار می‌تواند مناسب باشد. در چنین ارزیابی‌ای کیفیت تصمیم، اعتبارسنجی و نحوه تعامل اهمیت دارد. اما اگر سؤال ما این باشد که آیا توانایی خود دانشجو در استدلال یا حل مسئله تقویت یا تضعیف شده، باید بتوانیم سهم عملکرد مستقل را نیز بررسی کنیم.</span></p>
+<p><span data-source="216">شواهد پرسا نشان می‌دهند نتایج تمرینی در حضور AI و نتایج آزمون بدون ابزار ممکن است متفاوت باشند. برای همین، ارزیابی صرفاً محصول مشترک انسان و ابزار نمی‌تواند تمام پرسش گزاره را پاسخ دهد. در مقابل، عملکرد پایین در آزمون بدون ابزار نیز همه منافع کاربردی یک فناوری را نفی نمی‌کند. اینها دو هدف پژوهشی متفاوت‌اند و هر یک باید با ابزار مناسب خود سنجیده شوند.</span></p>
+<p><span data-source="217">در سیاست آموزشی پیشنهاد می‌کنیم ترکیبی از تکالیف با ابزار و بدون ابزار متناسب با هدف درس طراحی شود. مثلاً یک فعالیت می‌تواند بررسی کیفیت تعامل و منابع باشد و فعالیت دیگر توانایی نقد یک استدلال تازه را بدون کمک بسنجد. البته هزینه، دسترسی و روایی این ارزیابی‌ها باید بررسی شوند. ما نمی‌خواهیم حضور فناوری را به طور پیش‌فرض ممنوع کنیم یا تمام معیارهای یادگیری را به کارآمدی ابزار تقلیل دهیم.</span></p>
+<p><span data-source="218">سنجش انتقال مستقل نیز بسته به فاصله زمانی و شباهت تکلیف تازه، اطلاعات متفاوتی می‌دهد. یک انتقال نزدیک را نباید معادل توانایی عمومی و پایدار دانست.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-34" data-number="34">
+  <summary><span class="q-num">۳۴</span><span data-source="219">ممکن است هم تفکر نقادانه و هم پرسشگری تضعیف شوند؛ چرا جداگانه بررسی می‌کنید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="220"><strong>پاسخ:</strong> تفکر نقادانه با ارزیابی ادعاها، دلایل و شواهد ارتباط دارد. روحیه پرسشگری به تمایل برای طرح سؤال، پیگیری ابهام و بازبینی فهم مربوط است. دانشجویی ممکن است بتواند یک استدلال را به خوبی ارزیابی کند، اما در شرایطی انگیزه پیگیری سؤال جدید نداشته باشد. همچنین ممکن است فرد بسیار سؤال بپرسد، ولی در ارزیابی پاسخ‌ها دقت کافی نداشته باشد.</span></p>
+<p><span data-source="221">از این تفاوت نتیجه نمی‌گیریم که این دو سازه مستقل از یکدیگرند یا هیچ رابطه‌ای ندارند. برعکس، ممکن است یکدیگر را تقویت یا تحت شرایطی با هم تغییر کنند. اما برای استناد علمی باید نشان دهیم کدام سازه اندازه‌گیری شده است. در بانک موجود، شواهد درباره برخی پیامدهای تفکر نقادانه</span> <span data-source="222">و رفتار پرسشگری داریم، ولی شواهد مستقیم درباره تغییر گرایش پرسشگری در استفاده فراگیر محدودتر است.</span></p>
+<p><span data-source="223">بنابراین اگر حریف برای یکی از دو بخش گزاره شاهد معتبر ارائه دهد، آن را می‌پذیریم و وزن علمی‌اش را حفظ می‌کنیم. فقط از همان شاهد نتیجه قطعی درباره سازه دیگر نمی‌گیریم. این رویکرد به جای بازی لفظی با کلمات، از روایی سازه دفاع می‌کند؛ زیرا تصمیم آموزشی برای تقویت مهارت نقد ممکن است با تصمیمی برای تقویت انگیزه پرسیدن متفاوت باشد.</span></p>
+<p><span data-source="224">اگر گزاره به مجموعه‌ای از پیامدهای مرتبط اشاره دارد، باید روشن شود هر شاهد کدام بخش مجموعه را پشتیبانی می‌کند. لازم نیست حتماً هر دو پیامد در یک پژوهش اندازه‌گیری شده باشند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-35" data-number="35">
+  <summary><span class="q-num">۳۵</span><span data-source="225">اگر تقریباً همه دانشجویان از AI استفاده می‌کنند، چرا خطر فراگیر را نمی‌پذیرید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="226"><strong>پاسخ:</strong> این استدلال از یک مشاهده مهم آغاز می‌شود: فناوری در دانشگاه‌ها حضور وسیعی پیدا کرده است. گزارش HEPI در سال ۲۰۲۵ درباره ۱۰۴۱ دانشجوی کارشناسی تمام‌وقت بریتانیا، استفاده از AI به هر شکلی را ۹۲ درصد و استفاده از هوش مصنوعی مولد برای تکالیف ارزشیابی‌شده را ۸۸ درصد گزارش می‌کند. ۱۸ درصد نیز گفته‌اند متن تولیدشده را مستقیماً در کار خود وارد کرده‌اند. پس گستردگی استفاده و نگرانی درباره پذیرش مستقیم را نمی‌توان نادیده گرفت.</span></p>
+<p><span data-source="227">اما این دسته‌ها معادل یکدیگر یا لزوماً مانعةالجمع نیستند. دانشجویی که برای توضیح یک مفهوم از ابزار استفاده می‌کند ممکن است در تکلیفی دیگر متن آماده نیز وارد کند. از رقم ۱۸ درصد نمی‌توان نتیجه گرفت بقیه دانشجویان همیشه فعالانه فکر می‌کنند؛ همان‌طور که از رقم ۹۲ درصد نمی‌توان نتیجه گرفت ۹۲ درصد دچار افت مهارت شده‌اند. پیمایش درباره رفتارهای گزارش‌شده در جامعه و زمان مشخص است، نه آزمون مستقل تغییر مهارت.</span></p>
+<p><span data-source="228">این داده در واقع دلیل خوبی برای پژوهش مستقیم درباره مواجهه طبیعی و سیاست آموزشی است. برای حکم کلی درباره اثر شناختی، باید پیامدهای واقعی الگوهای استفاده را با مقایسه مناسب بسنجیم. مطالعه‌ای مربوط به بریتانیا در ۲۰۲۵ را هم نباید نرخ امروز ایران یا جهان معرفی کرد.</span></p>
+<p><span data-source="229">گزارش همچنین تنها ۳۶ درصد را دریافت‌کننده حمایت مؤسسه برای رشد مهارت AI معرفی می‌کند. این عدد ضرورت بررسی شکاف آموزش را برجسته می‌کند، نه اثبات اثر یک برنامه آموزشی خاص.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-36" data-number="36">
+  <summary><span class="q-num">۳۶</span><span data-source="230">مطالعه Gerlich همبستگی منفی قوی گزارش کرده؛ آیا این شاهد مستقیم فرسایش تفکر نیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="231"><strong>پاسخ:</strong> مطالعه Gerlich در سال ۲۰۲۵ با پیمایش و مصاحبه، رابطه استفاده از ابزارهای AI، برون‌سپاری شناختی و تفکر نقادانه را در ۶۶۶ شرکت‌کننده با سن و زمینه آموزشی متفاوت بررسی کرده است. جهت منفی رابطه گزارش‌شده از منظر هشدار درباره وابستگی شناختی مهم است و باید در بحث ما حضور داشته باشد.</span></p>
+<p><span data-source="232">با این حال، رابطه منفی مشاهده‌شده با اثبات کاهش مهارت در اثر مواجهه یکسان نیست. ممکن است استفاده بیشتر موجب کاهش برخی تمرین‌ها شود؛ ممکن است تفاوت اولیه در مهارت یا انگیزه، انتخاب نوع استفاده را توضیح دهد؛ و ممکن است عوامل دیگری هر دو را تحت تأثیر قرار دهند. برای تعیین این روابط به شواهد مناسب‌تر درباره ترتیب زمانی و مقایسه نیاز داریم. تحلیل میانجی مقطعی نیز به تنهایی این مسئله را حل نمی‌کند.</span></p>
+<p><span data-source="233">از نظر دقت استناد، در نسخه اصلاح‌شده مقاله ارقام جدول ۵ و جدول ۶ برای سه رابطه هم‌نام متفاوت‌اند. تا زمانی که منشأ تفاوت روشن نشده، بیان یک ضریب قطعی به‌عنوان نتیجه نهایی درست نیست. وجود این مسئله نیز به معنی بی‌ارزش بودن تمام پژوهش نیست. نتیجه محتاطانه آن است که رابطه منفی گزارش شده و برای آزمون سازوکار احتمالی اهمیت دارد؛ ولی تغییر علّی تفکر نقادانه یا روحیه پرسشگری در کل دانشجویان از این مطالعه به تنهایی احراز نمی‌شود.</span></p>
+<p><span data-source="234">در ارزیابی تیم مقابل نیز از برجسته کردن بزرگترین ضریب و در ارزیابی تیم خودمان از انتخاب کوچک‌ترین ضریب پرهیز می‌کنیم. اختلاف را به صورت شفاف گزارش می‌دهیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-37" data-number="37">
+  <summary><span class="q-num">۳۷</span><span data-source="235">پژوهش MIT نشان داد مغز کاربران ChatGPT کمتر فعال می‌شود؛ دیگر چه شاهدی لازم دارید؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="236"><strong>پاسخ:</strong> این پژوهش ارزش بررسی دارد، زیرا فقط به گزارش ذهنی کاربران بسنده نکرده و در کنار داده‌های نوشتاری و مصاحبه، از الکتروانسفالوگرافی استفاده کرده است. در نسخه v2 موجود پرسا، گروه‌های نوشتن با مدل زبانی، موتور جست‌وجو و بدون ابزار در چند جلسه بررسی شده‌اند. الگوهای متفاوت اتصال شبکه‌های عصبی و ضعف یادآوری برخی مطالب نوشته‌شده در گروه مدل زبانی گزارش شده است.</span></p>
+<p><span data-source="237">با این حال، سیگنال EEG یا برآورد اتصال شبکه‌ها خودِ مهارت تفکر نقادانه نیست. تغییر الگوی اتصال ممکن است با نوع راهبرد شناختی، وظیفه و میزان پردازش مرتبط باشد؛ جهت مطلوب یا نامطلوب آن را باید با پیامد رفتاری مناسب و زمینه تکلیف تفسیر کرد. بنابراین نه می‌توان نتیجه را بی‌اهمیت دانست و نه تعبیر «مغز دیگر کار نمی‌کند» را به عنوان نتیجه مقاله پذیرفت.</span></p>
+<p><span data-source="238">در چکیده نسخه موجود، تعداد شرکت‌کنندگان در سه جلسه نخست ۵۴ نفر و در جلسه چهارم ۱۸ نفر گزارش شده است. این کاهش تعداد برای تعمیم نتایج جلسه چهارم اهمیت دارد. سند موجود نیز پیش‌چاپ است؛ وضعیت انتشار بعدی در این تدوین مستقلاً بررسی نشده است. پس از این مطالعه برای هشدار درباره درگیری شناختی در تکلیف خاص استفاده می‌کنیم، نه اثبات قطعی فرسایش عمومی و بلندمدت توانایی دانشجویان.</span></p>
+<p><span data-source="239">معیار ما ترکیب شواهد رفتاری و شناختی متناسب با ادعاست؛ نه اینکه یک سنجه عصبی را ذاتاً قوی‌تر از همه سنجه‌های رفتاری بدانیم.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-38" data-number="38">
+  <summary><span class="q-num">۳۸</span><span data-source="240">دانشجوی تازه‌کار اصلاً دانش کافی برای ارزیابی پاسخ AI ندارد؛ چگونه راهکار شما جواب می‌دهد؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="241"><strong>پاسخ:</strong> تفاوت مهم میان کاربر تازه‌کار و متخصص این است که ارزیابی یک استدلال به دانشی درباره موضوع، معیارهای اعتبار و توانایی تشخیص خطا نیاز دارد. به همین دلیل، توصیه ساده «خودت پاسخ AI را نقد کن» ممکن است برای دانشجویی که هنوز مفاهیم پایه را یاد نگرفته ناکافی باشد. حتی بازخورد تأملی اگر نامتناسب با سطح فرد طراحی شود، می‌تواند دشواری بی‌فایده ایجاد کند یا او را به پذیرش نقد آماده سوق دهد.</span></p>
+<p><span data-source="242">از این منظر، طرح آموزشی باید با هدف درس و سطح دانش پیشین هماهنگ شود. در آموزش اولیه می‌توان منابع مرجع محدود، مثال‌های حل‌شده و بازخورد مدرس را فراهم کرد؛ سپس به تدریج از دانشجو خواست توضیح خود را بسازد، پاسخ ابزار را با معیارهای مشخص بسنجد و در تکلیف مستقل توانایی خود را نشان دهد. اینها پیشنهاد طراحی بر پایه مبانی آموزشی‌اند، نه اثبات اینکه هر دانشجوی ضعیف‌تر الزاماً از AI سود می‌برد.</span></p>
+<p><span data-source="243">در بانک پرسا، تفاوت پیامدهای بعضی بسته‌های آموزشی نشان می‌دهد طراحی تعامل ارزش بررسی دارد، ولی برای تعیین اینکه کدام دانشجویان بیشتر آسیب می‌بینند یا سود می‌برند به شواهد اختصاصی درباره تعدیل اثر نیاز داریم. بنابراین عدم آمادگی برخی دانشجویان دلیل جدی برای حفاظت از مهارت‌های پایه است؛ اما نمی‌توان بدون برآورد مناسب، جهت و اندازه اثر را برای همه دانشجویان تعیین کرد.</span></p>
+<p><span data-source="244">مقایسه عادلانه طراحی‌ها باید سطح دانش پایه، زمان آموزش و حمایت واقعی مدرس را لحاظ کند. پیشنهاد ما برای تازه‌کاران، استفاده مشروط و متناسب با هدف یادگیری است.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-39" data-number="39">
+  <summary><span class="q-num">۳۹</span><span data-source="245">آیا افزایش تقلب دانشگاهی خودش اثبات تضعیف تفکر نقادانه نیست؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="246"><strong>پاسخ:</strong> وقتی دانشجو محصول تولیدشده توسط ابزار را به عنوان کار مستقل خود ارائه کند، ممکن است هم مقررات آموزشی را نقض کند و هم فرصت تمرین را از دست بدهد. این دو پیامد ارزش بررسی مستقل دارند. از نظر اخلاقی، حتی اگر در یک مورد افت شناختی قابل اندازه‌گیری نباشد، ارائه کار دیگران یا ابزار به نام خود می‌تواند خلاف قواعد باشد. بنابراین تیم پرسا از تخلف دفاع نمی‌کند.</span></p>
+<p><span data-source="247">اما برای اثبات گزاره شناختی باید یک حلقه دیگر را بررسی کنیم: آیا رفتار واگذاری تکلیف موجب تغییر توانایی یا گرایش نقادانه شده و این تغییر در چه دامنه‌ای رخ داده است؟ مطالعه شیوع استفاده یا گزارش موارد تخلف به خودی خود این تغییر را اندازه نمی‌گیرد. شواهد آزمایش‌های عملکرد مستقل می‌توانند بخش دیگری از مسئله را روشن کنند، ولی معادل نرخ تقلب نیستند.</span></p>
+<p><span data-source="248">راهکار ما تفکیک تکالیف مجاز با ابزار، تکالیف مستقل و الزام به افشای نحوه استفاده متناسب با مقررات دانشگاه است. همچنین سنجش فرایند استدلال و دفاع از نتیجه می‌تواند در کنار ارزشیابی</span> <span data-source="249">محصول قرار گیرد. این یک پیشنهاد اجرایی است که باید از نظر اثربخشی، انصاف و هزینه ارزیابی شود. حتی اگر برای جلوگیری از تقلب محدودیتی وضع کنیم، هنوز باید از شواهد جداگانه برای حکم درباره اثر کلی فناوری بر روحیه پرسشگری استفاده کنیم.</span></p>
+<p><span data-source="250">نباید هر استفاده از AI را تقلب معرفی کرد؛ وضعیت مجاز یا غیرمجاز تابع هدف تکلیف و مقررات اعلام‌شده است. افشای استفاده نیز به تنهایی صحت یادگیری را تضمین نمی‌کند.</span></p>
+  </div>
+</details>
+<details class="qa" id="q-40" data-number="40">
+  <summary><span class="q-num">۴۰</span><span data-source="251">اگر تیم مقابل هیچ مقاله‌ای ذکر نکند و فقط یک استدلال عقلانی یا مطالعه تازه مطرح کند، چه کنیم؟</span></summary>
+  <div class="qa-body">
+<p><span data-source="252"><strong>پاسخ:</strong> در یک مناظره علمی، استدلال منطقی ارزش مستقل دارد. اگر تیم مقابل بگوید با حذف تمرین، مهارت ممکن است ضعیف شود، این سازوکار را به دلیل نداشتن نام مقاله کنار نمی‌گذاریم. ابتدا می‌پرسیم آیا مقدمه واقعاً درباره استفاده گسترده برقرار است: آیا دانشجویان در الگوی مورد بحث تمرین استدلال را حذف می‌کنند؟ سپس می‌پرسیم نتیجه درباره احتمال آسیب است یا تغییر مشاهده‌شده در جمعیت دانشگاهی. تفاوت این دو اهمیت تعیین‌کننده دارد.</span></p>
+<p><span data-source="253">اگر تیم مقابل پژوهش تازه‌ای مطرح کرد که نمی‌شناسیم، به جای رد فوری یا ساختن اطلاعات، پرسش‌های دقیق می‌پرسیم: جامعه، شیوه استفاده، گروه مقایسه، پیامد، زمان آزمون و اندازه اثر چیست؟ پاسخ ما را می‌توانیم مشروط کنیم: اگر پژوهش معتبر و مستقیماً مرتبط باشد، وزن آن را می‌پذیریم؛ اگر تنها یکی از سازه‌ها یا یک شیوه خاص را سنجیده باشد، نتیجه در همان دامنه قابل استفاده است.</span></p>
+<p><span data-source="254">سپس به استدلال مستقل خودمان برمی‌گردیم: اهمیت تفاوت رفتار شناختی، شواهد پیامدهای متفاوت و ضرورت تناسب نتیجه با شاهد. اگر داور مستند خواست، کارت منبع را ارائه می‌کنیم. هدف این نیست که هر سخن تیم مقابل را با یک مقاله رد کنیم؛ هدف این است که نشان دهیم کدام مقدمه پشتیبانی دارد، کدام نتیجه از آن پیروی می‌کند و چه عدم قطعیتی باقی می‌ماند.</span></p>
+<p class="phrase"><span data-source="255">عبارت مناسب در برابر منبع ناشناخته: «درباره این مطالعه خاص بدون مشاهده روش و نتایج حکم نمی‌دهم؛ اگر اطلاعاتی که می‌فرمایید درست باشد، آن را در دامنه همان نتیجه لحاظ می‌کنیم.»</span></p>
+  </div>
+</details>
+</section>
+    </div>
+  </div>
+  <footer><span>پرسا · پرسش و پاسخ مناظرهٔ گزارهٔ اول</span><a href="#top">بازگشت به ابتدا</a></footer>
+</main>
+<script>
+(() => {
+  const searchable = document.getElementById('qa-search');
+  const input = document.getElementById('find-question');
+  const clear = document.getElementById('clear-query');
+  const status = document.getElementById('search-status');
+  const empty = document.getElementById('empty');
+  const groups = [...document.querySelectorAll('.qa-section')];
+  const indexGroups = [...document.querySelectorAll('.index details')];
+  const openButton = document.getElementById('open-answers');
+  const closeButton = document.getElementById('close-answers');
+  const mobile = matchMedia('(max-width:780px)');
+  const fa = new Intl.NumberFormat('fa-IR', {useGrouping:false});
+  const total = document.querySelectorAll('.qa').length;
+  let printState;
+
+  const fold = value => value.toLocaleLowerCase('fa')
+    .replace(/[۰-۹٠-٩]/g, c => String(c.charCodeAt(0) & 15))
+    .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/٫/g,'.')
+    .replace(/[\u064B-\u065F\u0670\u200c\u200d]/g,'')
+    .replace(/\s+/g,' ').trim();
+  const records = [...document.querySelectorAll('.qa')].map(card => {
+    const value = fold(card.textContent);
+    return {
+      card,
+      n: Number(card.dataset.number),
+      text: value.replace(/\s+/g,''),
+      latin: value.match(/[a-z0-9]+/g) || [],
+    };
+  });
+
+  function matchRecord(record, terms, exact) {
+    if (exact) return record.n === exact;
+    return terms.every(term => /^[a-z][a-z0-9]*$/.test(term)
+      ? record.latin.some(word => word.startsWith(term))
+      : record.text.includes(term));
+  }
+
+  function showResults() {
+    const query = fold(input.value);
+    const terms = query.split(' ').filter(Boolean);
+    const n = /^\d{1,2}$/.test(query) ? Number(query) : 0;
+    const exact = n > 0 && n <= total ? n : 0;
+    let shown = 0;
+    for (const record of records) {
+      const match = matchRecord(record, terms, exact);
+      record.card.hidden = !match;
+      if (match) shown++;
+    }
+    for (const group of groups) group.hidden = !group.querySelector('.qa:not([hidden])');
+    openButton.disabled = closeButton.disabled = shown === 0;
+    clear.disabled = !input.value;
+    empty.hidden = shown !== 0;
+    status.textContent = shown === total ? fa.format(total) + ' پرسش و پاسخ' :
+      fa.format(shown) + ' از ' + fa.format(total) + ' پرسش';
+  }
+
+  function followQuestion(scroll) {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target?.matches('.qa')) return;
+    if (target.hidden) {
+      input.value = '';
+      showResults();
+    }
+    target.open = true;
+    for (const link of document.querySelectorAll('.index a')) {
+      if (link.hash === location.hash) {
+        link.setAttribute('aria-current','location');
+        if (!mobile.matches) link.closest('details').open = true;
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    }
+    if (scroll) requestAnimationFrame(() => {
+      target.scrollIntoView({block:'start'});
+      target.querySelector('summary').focus({preventScroll:true});
+    });
+  }
+
+  searchable.hidden = false;
+  document.querySelector('.actions').hidden = false;
+  if (mobile.matches) for (const group of indexGroups) group.open = false;
+  input.addEventListener('input', showResults);
+  searchable.addEventListener('submit', event => {
+    event.preventDefault();
+    const first = records.find(({card}) => !card.hidden);
+    if (!first) return;
+    if (location.hash === '#' + first.card.id) followQuestion(true);
+    else location.hash = first.card.id;
+  });
+  clear.addEventListener('click', () => {
+    input.value = '';
+    showResults();
+    input.focus();
+  });
+  for (const button of [openButton, closeButton]) button.addEventListener('click', () => {
+    const open = button === openButton;
+    for (const {card} of records) if (!card.hidden) card.open = open;
+  });
+  document.getElementById('index').addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#q-"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (mobile.matches) link.closest('details').open = false;
+    if (link.hash === location.hash) {
+      event.preventDefault();
+      followQuestion(true);
+    }
+  });
+  window.addEventListener('hashchange', () => followQuestion(true));
+  window.addEventListener('beforeprint', () => {
+    printState = records.map(({card}) => card.open);
+    for (const {card} of records) {
+      card.hidden = false;
+      card.open = true;
+    }
+    for (const group of groups) group.hidden = false;
+  });
+  window.addEventListener('afterprint', () => {
+    if (!printState) return;
+    records.forEach(({card}, i) => { card.open = printState[i]; });
+    printState = undefined;
+    showResults();
+  });
+  showResults();
+  followQuestion(true);
+})();
+
+</script>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>برای ورود، رمز عبور را وارد کنید.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز عبور" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
+<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز نادرست است.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script><script>(()=>{const h=document.documentElement,b=document.getElementById("theme-toggle"),k="persa-theme";let t=null;try{t=localStorage.getItem(k)}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";const set=v=>{h.dataset.theme=v;if(b){b.textContent=v==="dark"?"☀":"☾";b.setAttribute("aria-pressed",v==="dark")}};set(t);b&&b.addEventListener("click",()=>{t=h.dataset.theme==="dark"?"light":"dark";set(t);try{localStorage.setItem(k,t)}catch(e){}})})();</script></body>
+</html>
