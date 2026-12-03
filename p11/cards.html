@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>۱۴ کارت استدلالی مناظره | پرسا</title>
+<style>
+@font-face{font-family:"Vazirmatn Embedded";src:url(vazirmatn.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad Embedded";src:url(estedad.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+:root {
+  color-scheme:light;
+  --paper:#f4f3eb;
+  --surface:#fffdf7;
+  --ink:#15352e;
+  --text:#283d36;
+  --muted:#526963;
+  --accent:#225c4c;
+  --line:#d5dfd3;
+  --light:#ebf3eb;
+  --display:'Estedad Embedded',Tahoma,sans-serif;
+  scroll-padding-top:5.25rem;
+}
+*,*::before,*::after { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; color:var(--ink); background:var(--paper); font-family:'Vazirmatn Embedded',Tahoma,sans-serif; }
+body[data-doc=sim] { --accent:#355378; --light:#ecf0f7; }
+body[data-doc=questions] { --accent:#814740; --light:#f8eee6; }
+button,input { font:inherit; }
+a { color:inherit; }
+:focus-visible { outline:2px solid #337c67; outline-offset:3px; }
+.frame { width:min(73rem,100% - 2.4rem); margin-inline:auto; }
+.skip { position:fixed; z-index:8; top:.4rem; right:.6rem; padding:.65rem; background:var(--surface); transform:translateY(-180%); }
+.skip:focus { transform:none; }
+.topbar { position:sticky; top:0; z-index:4; background:#fffdf8f7; border-block-end:1px solid var(--line); }
+.topbar .frame { display:flex; align-items:center; justify-content:space-between; gap:.6rem; min-height:3.85rem; }
+.topbar nav { display:flex; gap:.28rem; flex-wrap:wrap; }
+.topbar nav a { font-size:.86rem; font-weight:690; padding:.4rem .55rem; text-decoration:none; border-radius:.4rem; }
+.topbar nav a:hover { background:var(--light); }
+.brand { display:inline-flex; align-items:center; gap:.47rem; font-weight:800; text-decoration:none; white-space:nowrap; }
+.glyph { display:grid; place-items:center; width:2.05rem; height:2.05rem; border-radius:.58rem; background:#1b4539; color:#fff9dd; font-family:var(--display); }
+.hero { margin-block:1.55rem 1rem; padding:clamp(1.15rem,4vw,2.7rem); border-radius:1rem; color:#fffef4; background:linear-gradient(111deg,#122e28,#215648); }
+[data-doc=sim] .hero { background:linear-gradient(111deg,#162d39,#294f62); }
+[data-doc=questions] .hero { background:linear-gradient(111deg,#3b2b29,#69403a); }
+.hero h1 { margin:.22rem 0 .58rem; font:800 clamp(1.55rem,4vw,2.75rem)/1.58 var(--display); }
+.hero p { margin:.38rem 0; color:#fbfae9; line-height:1.9; }
+.hero .hero-brand { color:#eee2b2; font-size:.86rem; font-weight:740; }
+.hero .hero-sub { font-family:var(--display); font-weight:680; }
+.hero .hero-meta { font-size:.83rem; color:#e4e9d8; }
+.hero blockquote { margin:.75rem 0 .6rem; padding:.68rem .85rem; border-inline-start:3px solid #d5ca98; background:#ffffff10; border-radius:.5rem; line-height:1.9; }
+.search { padding:.85rem 1rem; margin-block:1rem; background:var(--surface); border-radius:.8rem; border:1px solid var(--line); }
+.search label { display:block; font-size:.89rem; font-weight:730; margin-block-end:.34rem; }
+.search-row { display:flex; gap:.46rem; }
+.search input { flex:1; min-width:0; min-height:2.7rem; border:1px solid #afc0b5; border-radius:.45rem; color:var(--ink); background:white; padding:.45rem .68rem; }
+.search input::placeholder { color:#536b62; }
+.button { cursor:pointer; padding:.36rem .62rem; border:1px solid #c5d5c9; border-radius:.45rem; background:var(--light); color:var(--accent); min-height:2.45rem; font-weight:710; font-size:.84rem; }
+.button:hover:enabled { filter:brightness(.96); }
+.button:disabled { cursor:default; opacity:.58; }
+.result-status { font-size:.88rem; font-weight:660; color:var(--muted); margin:.6rem 0 0; }
+.result-list { margin:.4rem 0 .5rem; padding-inline-start:1.2rem; }
+.result-list li { padding:.3rem .1rem; overflow-wrap:anywhere; }
+.result-list a { font-weight:740; color:var(--accent); font-size:.9rem; }
+.result-list span { display:block; font-size:.84rem; color:var(--muted); line-height:1.55; }
+.layout { display:grid; grid-template-columns:minmax(14rem,18.3rem) minmax(0,1fr); align-items:start; gap:1rem; }
+.index { position:sticky; top:4.7rem; max-height:calc(100vh - 5.55rem); overflow:auto; background:var(--surface); border:1px solid var(--line); border-radius:.76rem; padding:.73rem .85rem; }
+.index summary { cursor:pointer; padding:.27rem .06rem; font:760 .91rem/1.6 var(--display); }
+.index ol { list-style:none; padding:0; margin:.42rem 0 0; display:grid; gap:.14rem; }
+.index a { display:flex; gap:.4rem; align-items:flex-start; text-decoration:none; font-size:.83rem; line-height:1.65; border-radius:.38rem; padding:.34rem .43rem; }
+.index a:hover,.index a[aria-current=location] { background:var(--light); }
+.index .number { color:var(--accent); font-weight:760; }
+.reader { min-width:0; }
+.section,.drill { margin:0 0 .9rem; background:var(--surface); border:1px solid var(--line); border-radius:.86rem; }
+.section { padding:.95rem clamp(.8rem,2.7vw,1.42rem) 1.15rem; }
+.section > header { display:flex; align-items:center; gap:.63rem; padding-block-end:.65rem; border-block-end:1px solid var(--line); margin-block-end:.76rem; }
+.section h2 { font:790 clamp(1.03rem,2vw,1.35rem)/1.66 var(--display); margin:0; }
+.badge { display:inline-grid; place-items:center; min-width:2.15rem; min-height:1.95rem; padding:.1rem .3rem; background:var(--light); color:var(--accent); border-radius:.38rem; font-weight:780; font-size:.83rem; }
+.section p,.drill p { color:var(--text); font-size:.985rem; line-height:1.99; margin:.59rem 0; overflow-wrap:anywhere; }
+.section h3 { font:750 1rem/1.72 var(--display); color:var(--accent); margin:1.07rem 0 .35rem; }
+.study-map { list-style:none; padding:0; margin:.45rem 0 .8rem; display:grid; gap:.29rem; }
+.study-map a { display:block; padding:.32rem .48rem; background:var(--light); border-radius:.4rem; font-size:.92rem; font-weight:660; text-decoration:none; }
+.study-map a:hover { text-decoration:underline; }
+.callout { background:var(--light); border-inline-start:3px solid var(--accent); border-radius:.45rem; padding:.45rem .67rem; margin:.68rem 0; }
+.callout p { margin:.16rem 0; }
+blockquote.callout { margin-inline:0; }
+.rows { border-collapse:separate; border-spacing:0; width:100%; table-layout:fixed; margin-block:.68rem .76rem; border:1px solid var(--line); border-radius:.5rem; overflow:hidden; }
+.rows th,.rows td { border-block-end:1px solid var(--line); padding:.48rem .6rem; text-align:start; vertical-align:top; }
+.rows tr:last-child > * { border-block-end:0; }
+.rows th { width:21%; background:var(--light); color:var(--accent); }
+.rows td p,.rows th p { margin:0; }
+.rows th p { color:var(--accent); font-weight:760; font-size:.87rem; }
+.rows .full { background:var(--light); }
+.ref { padding:.61rem .8rem; border:1px solid var(--line); border-radius:.52rem; margin:.52rem 0; }
+.ref h3 { margin:.17rem 0; overflow-wrap:anywhere; }
+.ref p { margin:.22rem 0; }
+.ref .doi { font-size:.86rem; }
+.ref h3,.ref .doi { direction:ltr; text-align:left; font-family:'Vazirmatn Embedded',Tahoma,sans-serif; }
+.study-token { color:var(--accent); font-weight:700; white-space:nowrap; }
+.math { display:inline; white-space:normal; font-variant-numeric:tabular-nums; }
+.drill { border-inline-start:.26rem solid var(--accent); }
+.drill summary { display:grid; grid-template-columns:2.25rem minmax(0,1fr) 1.1rem; gap:.55rem; align-items:start; list-style:none; padding:.76rem .86rem; cursor:pointer; }
+.drill summary::-webkit-details-marker { display:none; }
+.drill summary::after { content:'+'; color:var(--accent); font-size:1.16rem; }
+.drill[open] summary::after { content:'−'; }
+.drill summary:hover { background:#f7f5ed; border-radius:.75rem; }
+.drill .title { display:block; font:740 .85rem/1.65 var(--display); color:var(--accent); }
+.drill .prompt { display:block; line-height:1.72; font-weight:700; margin-block-start:.27rem; }
+.drill-body { padding:.58rem .85rem .81rem; border-block-start:1px solid var(--line); }
+.drill-body .rows { margin:0; }
+.tools { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem; margin:0 0 .68rem; }
+.tools h2 { font:760 1.19rem/1.7 var(--display); margin:0; }
+.tools div { display:flex; gap:.35rem; }
+.section:target,.drill:target,.ref:target,[data-source]:target { outline:2px solid #a4cbb7; outline-offset:3px; }
+.footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; margin-block:1.35rem 1rem; padding-block:.8rem .35rem; border-block-start:1px solid var(--line); color:var(--muted); font-size:.82rem; }
+@media (max-width:780px) {
+  .frame { width:calc(100% - 1.5rem); }
+  .layout { grid-template-columns:minmax(0,1fr); gap:.72rem; }
+  .index { position:static; max-height:none; }
+  .index ol { max-height:14rem; overflow:auto; }
+  .hero { margin-block-start:.84rem; }
+}
+@media (max-width:470px) {
+  .topbar nav a { font-size:.79rem; padding-inline:.36rem; }
+  .section p,.drill p { font-size:.93rem; }
+  .rows th,.rows td { display:block; width:100%; }
+  .rows tr { display:block; }
+  .rows tr:last-child > th { border-block-end:1px solid var(--line); }
+  .drill summary { padding-inline:.56rem; gap:.31rem; }
+}
+@media print {
+  .frame { width:100%; }
+  .topbar,.index,.search,.tools,.footer,.skip { display:none !important; }
+  .layout { display:block; }
+  body,.hero,.section,.drill,.ref { background:white !important; color:black; }
+  .hero p,.hero .hero-meta,.hero .hero-brand { color:black; }
+  .section,.drill { border:0; padding-inline:0; }
+  .section h2,.section h3,.drill summary { break-after:avoid; }
+  .rows tr,.ref { break-inside:avoid; }
+}
+
+</style>
+<style>.workshop{border-block-start:4px solid var(--accent);scroll-margin-top:5rem}.workshop .guidegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.guidecard,.practice,.counterline{padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.9rem;background:var(--light)}.guidecard h3{margin:0;color:var(--accent);font-family:var(--display)}.guidecard p,.counterline{line-height:1.95}.guidecard footer{font-size:.87rem;color:var(--accent)}.guidecard footer a{text-underline-offset:.25em}.practice{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-block:1rem}.practice select{font:inherit;color:inherit;padding:.25rem}.practice output{font-size:1.45rem;font-variant-numeric:tabular-nums}.counterline strong{display:block;color:var(--accent)}@media print{.practice{display:none}.guidecard{break-inside:avoid}.workshop .guidegrid{display:block}}</style><style>.talk{background:var(--light);border-inline-start:4px solid var(--accent);border-radius:.7rem;padding:.85rem 1.1rem;margin:1rem 0}.talk strong{color:var(--accent)}.talk p{margin:.4rem 0 0;line-height:2}.original-q{color:var(--muted);font-size:.92em}</style><style>.drill .prompt{font-size:.94rem;font-weight:400;line-height:1.9;color:var(--text);margin-top:.45rem}.drill .title{font-weight:750}.drill-body p{line-height:2}.drill bdi{overflow-wrap:anywhere}.drill .badge{min-width:2.4em}details{scroll-margin-top:5rem}</style><style id="reading-edition">
+:root{--paper:#f8f9f6;--surface:#fff;--line:#dce1da;--ink:#1d302d;--text:#293935;--muted:#52635d}
+body[data-edition=cards]{--accent:#715026;--light:#f5f0e7}body[data-edition=answers]{--accent:#3f506f;--light:#eff2f8}
+.topbar{background:#fffffff5}.topbar .frame{min-height:3.25rem}.glyph{background:var(--accent);border-radius:50%;width:1.75rem;height:1.75rem}
+.docnav{position:relative}.docnav summary{font-size:.86rem;font-weight:650;cursor:pointer;padding:.4rem}.docnav>div{position:absolute;inset-inline-end:0;top:100%;width:13rem;background:white;border:1px solid var(--line);border-radius:.65rem;padding:.3rem;box-shadow:0 10px 24px #172a2114}.topbar .docnav a{display:block;padding:.52rem}.docnav a[aria-current=page]{background:var(--light);color:var(--accent)}
+body[data-edition] .hero{background:transparent;color:var(--ink);border-radius:0;padding:1.1rem 0 .9rem;border-bottom:1px solid var(--line);margin:.5rem 0}.hero h1{font-size:clamp(1.55rem,3vw,2.4rem);line-height:1.55}.hero .hero-brand,.hero p,.hero .hero-meta{color:var(--muted)}.hero blockquote{padding:0;border:0;background:transparent;margin:.3rem 0;color:var(--muted)}.docnote summary{width:fit-content;font-size:.81rem;cursor:pointer;color:var(--accent)}.hero .docnote p{max-width:76ch}
+.shortcuts{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin:.65rem 0}.shortcuts a{color:var(--accent);font-size:.87rem;font-weight:650;text-underline-offset:.25rem}.shortcuts select{font:inherit;font-size:.86rem;background:white;border:1px solid var(--line);border-radius:.4rem;padding:.3rem .6rem;color:var(--ink);max-width:100%}
+.search{padding:.45rem 0 .7rem;border:0;background:transparent;margin:.35rem 0 .75rem}.search label{font-size:.8rem;color:var(--muted)}.layout{gap:clamp(.75rem,2.4vw,2rem)}.index{top:4rem;border:0;border-inline-end:1px solid var(--line);border-radius:0;background:transparent}.section{border:0;border-radius:.65rem;padding:clamp(1rem,2.5vw,1.9rem)}.section>header{border:0}.section p{line-height:2.05}.drill{border:1px solid var(--line);border-radius:.6rem;margin-bottom:.5rem}.drill[open]{border-color:var(--accent)}.drill summary{padding:1rem}.drill .title{font-size:.98rem;color:var(--ink)}.badge{background:transparent;color:var(--accent)}.guidecard,.talk,.counterline{border-radius:.4rem}.guidecard{background:transparent;border:0;border-block-start:1px solid var(--line);padding:.7rem .15rem}.workshop .guidegrid{gap:.65rem 1.4rem}.workshop{border-block-start:2px solid var(--accent)}.study-source{color:var(--accent);text-decoration:underline;text-decoration-color:#a6b1a9;text-underline-offset:.19em}.decision{border-inline-start:2px solid var(--accent);padding-inline-start:.85rem}.decision strong{color:var(--accent)}
+@media(max-width:780px){.hero h1{margin-top:0}.index{padding:.35rem 0;border:0;border-block:1px solid var(--line)}.section{padding:1rem}.drill summary{padding:.75rem .45rem}.topbar nav{align-items:center}.topbar .frame{gap:.2rem}.shortcuts{gap:.4rem .8rem}}
+@media print{.shortcuts,.docnav{display:none!important}.section,.drill{border:0}.docnote summary{display:none}}
+</style><style id="debate-layout">
+:root{--paper:#f5f6f2;--ink:#172e29;--line:#dce1db}
+body[data-edition=book]{--accent:#245d4b;--light:#eaf2eb}
+body[data-edition=sim]{--accent:#315879;--light:#ecf2f7}
+body[data-edition=cross]{--accent:#874a43;--light:#f8efec}
+body[data-edition=answers]{--accent:#51527b;--light:#f0eff7}
+body[data-edition=cards]{--accent:#78552d;--light:#f6f0e5}
+@media screen{
+.topbar{border-block-start:3px solid var(--accent)}
+body[data-edition] .hero{position:relative;background:var(--surface);border:1px solid var(--line);border-inline-start:5px solid var(--accent);border-radius:.8rem;margin-block:1.15rem .65rem;padding:clamp(1rem,2.4vw,1.9rem);overflow:hidden}
+.hero h1{font-size:clamp(1.48rem,3vw,2.5rem);line-height:1.5;margin:0 0 .45rem}.hero blockquote{max-width:70ch;line-height:1.85;color:var(--text)}.docnote{margin-top:.55rem}.docnote summary{padding-block:.25rem}
+.shortcuts{gap:.4rem;margin-block:.6rem 1rem}.shortcuts a{display:inline-flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:1.5rem;padding:.28rem .8rem;font-weight:600;text-decoration:none}.shortcuts a:hover,.shortcuts a:focus-visible{background:var(--light);border-color:var(--accent)}
+.search-row input{border-color:var(--line);border-radius:.65rem;min-height:2.8rem}.search input:focus-visible{outline-color:var(--accent)}.search .button{border-radius:.6rem}.result-list{max-height:min(37vh,19rem);overflow-y:auto;overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:.3rem 1.8rem .35rem .7rem}.result-list li+li{border-top:1px solid var(--line)}
+.index a{padding:.44rem .6rem}.index a[aria-current=location]{box-shadow:inset -3px 0 var(--accent)}.index summary,.tools h2{color:var(--ink)}.section{border:1px solid var(--line)}.section h2{font-size:clamp(1.1rem,1.8vw,1.45rem)}.section p,.drill-body p{line-height:1.94}
+.drill summary{align-items:baseline}.drill .badge{background:var(--light);color:var(--accent);border-radius:.45rem;min-width:0;width:100%;font-variant-numeric:tabular-nums}.drill summary::after{align-self:start;text-align:center}.drill summary:hover,.drill[open] summary{background:var(--light);border-radius:.55rem}.drill[open] summary{border-end-end-radius:0;border-end-start-radius:0}
+.drill .title{font-size:1rem;line-height:1.8}.drill .prompt{margin-top:.38rem}.drill-body{padding:clamp(.65rem,2vw,1.2rem)}.guidecard h3{line-height:1.8}.study-source:hover{text-decoration-color:var(--accent)}.rows th{font-weight:690}.docnav summary,.topbar nav>a{min-height:2.4rem;align-content:center}
+@media(min-width:781px){.hero .docnote{max-width:76ch}.index{padding-inline-start:0}.index ol{margin-top:.7rem}.section+.section{margin-top:1rem}}
+@media(max-width:470px){body[data-edition] .hero{margin-block-start:.7rem}.shortcuts a{padding:.3rem .6rem;font-size:.81rem}.brand{gap:.3rem;font-size:.84rem}.topbar .docnav summary{font-size:.77rem;padding-inline:.15rem}.topbar nav>a{padding-inline:.25rem}.index summary{padding:.6rem .1rem}.rows tr:not(:last-child)>td{padding-bottom:.8rem}}
+}
+@media print{.drill summary::after{display:none}.docnote{display:block}.talk,.guidecard{break-inside:avoid}}
+</style><style id="reader-motion">
+@media screen {
+body[data-edition] .hero{background:linear-gradient(115deg,var(--light) 0%,var(--surface) 44%);box-shadow:0 2px 6px #18372a07}
+.hero h1{letter-spacing:normal}.drill[open]{box-shadow:0 3px 12px #20352d09}
+.result-list mark{background:var(--light);color:var(--accent);border-radius:.23em;font-weight:750;padding-inline:.1em}
+.result-list a:focus-visible,.docnav a:focus-visible,.drill summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.docnav>div{max-height:min(65vh,23rem);overflow:auto}.drill-body:focus,.reader :is(p,span,article):focus[tabindex="-1"]{outline-offset:3px}
+}
+@keyframes reveal-reader{from{opacity:.35;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@keyframes enter-heading{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+.hero{animation:enter-heading .25s ease-out both}
+.docnav[open]>div,.docnote[open]>p,.index details[open]>ol,.drill[open]>.drill-body,#hits:not([hidden]){animation:reveal-reader .17s ease-out}
+.drill summary::after{transition:transform .16s ease,color .16s ease;content:'+'}
+.drill[open] summary::after{content:'+';transform:rotate(45deg)}
+.shortcuts a,.button,.index a,.docnav a,.drill summary{transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+}
+@media print{.hero,.docnav,.drill-body,.index ol{animation:none!important}}
+</style><style id="reading-palettes">
+@media screen{
+body[data-palette="jade"]{--paper:#edf4ef;--surface:#fbfdf9;--ink:#163c34;--text:#263f36;--muted:#476353;--accent:#176353;--light:#deeee3;--line:#c5dace}
+body[data-palette="honey"]{--paper:#f6f0e5;--surface:#fffdf6;--ink:#422e22;--text:#473b30;--muted:#6d5943;--accent:#804518;--light:#f5e6cf;--line:#dfd1bd}
+body[data-palette="indigo"]{--paper:#eef0f8;--surface:#fdfdff;--ink:#272d4d;--text:#363d51;--muted:#555c77;--accent:#4b4d86;--light:#e6e8f6;--line:#cdd2e4}
+body[data-palette] .topbar,body[data-palette] .docnav>div,body[data-palette] .search input,body[data-palette] .shortcuts select{background:var(--surface);color:var(--ink)}
+.search-heading{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap;margin-bottom:.3rem}
+.palette-control{display:flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.8rem}
+.search .palette-control label{margin:0;font:inherit}.palette-control select{font:inherit;border:1px solid var(--line);border-radius:.5rem;padding:.3rem;color:var(--ink);background:var(--surface)}
+}
+</style><style id="document-rail-style">
+@media screen{
+.topbar .frame{display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;min-height:3.55rem;gap:.65rem}
+.topbar .brand{flex:none;padding-inline-end:.65rem;border-inline-end:1px solid var(--line);font-size:.9rem;white-space:nowrap}
+.topbar .brand .glyph{background:var(--accent);color:white;border-radius:.58rem;width:2rem;height:2rem}
+.topbar nav.docrail{display:flex;flex:1 1 0;min-width:0;gap:.18rem;align-items:center;flex-wrap:nowrap;justify-content:flex-start}
+.docrail .rail-track{display:flex;min-width:0;max-width:100%;align-items:center;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;gap:.15rem;padding:.18rem;scroll-padding-inline:.2rem}
+.rail-track::-webkit-scrollbar{display:none}
+.topbar .rail-track a,.rail-arrow{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:.32rem;white-space:nowrap;min-height:2.55rem;padding:.32rem .55rem;border-radius:.58rem;font-weight:650;font-size:.83rem;color:var(--muted)}
+.topbar .rail-track a[aria-current=page]{background:var(--light);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.rail-track a:nth-last-child(2){margin-inline-start:.35rem;border-inline-start:1px solid var(--line)}
+.rail-arrow{background:transparent;border:1px solid var(--line);color:var(--accent);width:2.3rem;cursor:pointer}
+.rail-arrow:disabled{opacity:.35;cursor:default}.docrail svg{display:block;width:1.13rem;height:1.13rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.docrail :focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(max-width:780px){.topbar .frame{width:calc(100% - .8rem);min-height:3.3rem;gap:.3rem}.topbar .brand{padding-inline-end:.35rem}.topbar .brand .brand-name{display:none}.topbar .rail-track a{padding:.32rem .48rem}.rail-arrow{width:2rem}}
+}
+</style><style id="palette-studio">@media screen{
+body[data-palette="sea"]{--paper:#edf6f6;--surface:#fcffff;--ink:#123a43;--text:#24414a;--muted:#47646c;--accent:#006576;--light:#dff0ef;--line:#bddadd}
+body[data-palette="rose"]{--paper:#faf0f3;--surface:#fffcfd;--ink:#492838;--text:#523845;--muted:#755464;--accent:#933953;--light:#f4e3e9;--line:#e6cbd5}
+body[data-palette="lilac"]{--paper:#f5f1f8;--surface:#fffdfd;--ink:#392d46;--text:#493c51;--muted:#695874;--accent:#70518a;--light:#eee4f6;--line:#dbcce6}
+body[data-palette="night"]{--paper:#111c28;--surface:#192837;--ink:#edf6ff;--text:#d8e5ef;--muted:#aebfce;--accent:#92cbe6;--light:#253c50;--line:#405468}
+body[data-palette="forest"]{--paper:#101e19;--surface:#192b23;--ink:#edf7ec;--text:#dae8de;--muted:#aec4b4;--accent:#8ed2ad;--light:#283f32;--line:#405b4b}
+body[data-palette="original"]{--companion:#b3aa80}
+body[data-palette="jade"]{--companion:#d5a45b}
+body[data-palette="honey"]{--companion:#8c9e79}
+body[data-palette="indigo"]{--companion:#ba8ca5}
+body[data-palette="sea"]{--companion:#ca995e}
+body[data-palette="rose"]{--companion:#949567}
+body[data-palette="lilac"]{--companion:#9aa96d}
+body[data-palette="night"]{--companion:#dea57e}
+body[data-palette="forest"]{--companion:#d9b776}
+body:is([data-palette=night],[data-palette=forest]){color-scheme:dark}
+body:is([data-palette=night],[data-palette=forest]) .glyph{color:var(--paper)}
+.search input::placeholder{color:var(--muted)}.button,.practice select{border-color:var(--line)}.practice select{background:var(--surface);color:var(--text)}
+body[data-edition] .hero{background:radial-gradient(ellipse at 0% 100%,color-mix(in srgb,var(--companion) 15%,transparent),transparent 58%),linear-gradient(110deg,var(--light),var(--surface) 75%);isolation:isolate}
+.hero::after{content:"";position:absolute;inset-inline-end:0;inset-block:0;width:clamp(3rem,12%,9rem);pointer-events:none;z-index:-1;opacity:.33;background:repeating-linear-gradient(55deg,transparent 0 10px,color-mix(in srgb,var(--companion) 30%,transparent) 10px 11px);mask-image:linear-gradient(90deg,black,transparent)}
+.palette-picker{position:relative;color:var(--ink)}.palette-picker summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:2rem;background:var(--surface);padding:.35rem .7rem;font-size:.81rem;color:var(--text)}.palette-picker summary::-webkit-details-marker{display:none}.palette-picker summary::after{content:"⌄";color:var(--muted)}
+.palette-sheet{position:absolute;inset-inline-end:0;top:calc(100% + .35rem);z-index:3;width:min(19.5rem,calc(100vw - 2.2rem));background:var(--surface);border:1px solid var(--line);border-radius:.8rem;box-shadow:0 .5rem 1.8rem #12221f22;padding:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.2rem}
+.search .palette-choice{display:flex;align-items:center;gap:.45rem;position:relative;padding:.52rem .48rem;border-radius:.45rem;font-size:.82rem;color:var(--text);margin:0;cursor:pointer;font-weight:500}
+.palette-choice input{position:absolute;width:1px;height:1px;min-height:0;opacity:0;pointer-events:none}.palette-choice:has(:checked){background:var(--light);font-weight:760;color:var(--accent)}.palette-choice:has(:checked)::after{content:"✓";margin-inline-start:auto}.palette-choice:focus-within{outline:2px solid var(--accent);outline-offset:-2px}.palette-choice:hover{background:var(--light)}
+.tones{display:inline-flex;direction:ltr;gap:2px;flex:none}.tones i{width:.55rem;height:.85rem;border-radius:3px;background:var(--spot,var(--accent));border:1px solid #7774}.tones i+i{background:var(--trim,var(--companion))}
+}</style><script>try{if(!(+localStorage.getItem('persa-auth-until')>Date.now()))document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script><style id="gate-css">
+html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
+#gate{display:none}html.locked #gate{display:grid}
+#gate{position:fixed;inset:0;z-index:100;place-items:center;padding:1rem;background:radial-gradient(ellipse at 20% 110%,#1f5e4f,transparent 55%),#0a2420;font-family:Vazirmatn,Tahoma,sans-serif}
+#gate form{width:min(23rem,100%);background:#f8fbf7;border-radius:1.2rem;padding:1.8rem 1.5rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#142e2a}
+#gate .g-logo{display:grid;place-items:center;width:3.4rem;height:3.4rem;margin:0 auto .7rem;border-radius:1rem;background:linear-gradient(145deg,#157a63,#0c4034);color:#fff;font-size:1.9rem;font-weight:800;padding-bottom:.4rem}
+#gate h1{font-size:1.25rem;margin:.1rem 0 .2rem;color:#142e2a}#gate p{margin:.1rem 0 1rem;color:#4b625b;font-size:.9rem}
+#gate input{width:100%;text-align:center;letter-spacing:.5em;font-size:1.4rem;padding:.6rem;border:1px solid #aebfb7;border-radius:.7rem;background:#fff;color:#142e2a}
+#gate input:focus{outline:3px solid #c98a2b;outline-offset:2px}
+#gate button{margin-top:.8rem;width:100%;padding:.65rem;border:0;border-radius:.7rem;background:#0f5245;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+#gate .g-err{min-height:1.4rem;margin:.5rem 0 0;color:#b3402a;font-size:.85rem}
+#gate form.shake{animation:sh .35s}@keyframes sh{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style><link rel="stylesheet" href="p11.css"></head>
+<body id="top" data-doc="questions" data-edition="cards"><div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>رمز را بنویس تا وارد شوی.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز ورود" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
+<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز درست نیست؛ یک بار دیگر امتحان کن.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script>
+<a href="#content" class="skip">رفتن به متن</a>
+<header class="topbar"><div class="frame"><a class="brand" href="#top" aria-label="پرسا، ابتدای صفحه"><span class="glyph" aria-hidden="true">پ</span><span class="brand-name">پرسا · گزارهٔ ۱۱</span></a><nav class="docrail" aria-label="پروندهٔ مناظره"><button type="button" class="rail-arrow" aria-controls="document-strip" aria-label="حرکت به راست" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button><div class="rail-track" id="document-strip"><a href="guide.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1z M12 6v14"/></svg><span>کتابچه</span></a><a href="scenario.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h13v9H8l-4 3v-3H3z M9 16v2h7l4 3v-3h1V9h-2"/></svg><span>سناریوی تمرین</span></a><a href="cards.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h13v13H6z M3 8v12h12 M9 8h7 M9 11h5"/></svg><span>۱۴ کارت استدلال</span></a><a href="cross.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h15v11h-7l-4 4v-4H3z M8 9h5 M8 12h3"/></svg><span>۲۲ پرسش متقابل</span></a><a href="qa.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h17v16H3z M7 8h1 M11 8h5 M7 12h1 M11 12h5 M7 16h1 M11 16h5"/></svg><span>۱۲۰ پرسش و پاسخ</span></a><a href="#index"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2 M9 6h11 M4 12h2 M9 12h11 M4 18h2 M9 18h11"/></svg><span>فهرست</span></a><a href="#content"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h6"/></svg><span>متن کامل</span></a></div><button type="button" class="rail-arrow" aria-controls="document-strip" aria-label="حرکت به چپ" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button></nav><div class="px-tools"><button type="button" class="px-btn" data-search-open aria-label="جست‌وجو در همهٔ گزاره‌ها" title="جست‌وجو در همه‌جا (Ctrl+K)">⌕</button><a class="px-btn" href="../" aria-label="فهرست گزاره‌ها" title="برگشت به فهرست گزاره‌ها">⌂</a></div></div></header>
+<main class="frame">
+<header class="hero"><h1 class="" id="item-2" data-source="item-2">۱۴ کارت استدلالی مناظره</h1><blockquote class="" id="item-3" data-source="item-3">«پیشرفت سریع فناوری، خانواده‌های امروزی را با بحران جدایی عاطفی مواجه کرده است.»</blockquote><details class="docnote"><summary>دربارهٔ این سند</summary><p class="hero-brand" id="item-1" data-source="item-1">پرسا | PORSA</p><p class="hero-meta" id="item-4" data-source="item-4">کارت‌ها برای یادگیری مشترک‌اند، نه متن حفظی. در هر کارت شاهد و حد استنباط را با هم بیان کنید؛ نتیجه نهایی محدود به بانک موجود است.</p></details></header>
+<nav class="shortcuts" aria-label="دسترسی سریع"><a href="#entry-2">شواهد زوجین</a><a href="#entry-5">شواهد کودک</a><a href="#entry-13">شواهد ایران</a><a href="#entry-14">راهکار</a></nav><form id="search" class="search" role="search" aria-label="جست‌وجوی متن" hidden>
+<div class="search-heading"><label for="query">جست‌وجو در متن</label><details class="palette-picker"><summary aria-label="انتخاب رنگ‌بندی"><span class="tones" aria-hidden="true"><i></i><i></i></span><span id="palette-name">رنگ سند</span></summary><div class="palette-sheet" role="radiogroup" aria-label="رنگ‌بندی صفحه"><label class="palette-choice" style="--spot:var(--edition-accent);--trim:#b3aa80"><input type="radio" name="palette" value="original" checked><span class="tones" aria-hidden="true"><i></i><i></i></span><span>رنگ سند</span></label><label class="palette-choice" style="--spot:#176353;--trim:#d5a45b"><input type="radio" name="palette" value="jade"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>سبز یشمی</span></label><label class="palette-choice" style="--spot:#804518;--trim:#8c9e79"><input type="radio" name="palette" value="honey"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>کهربایی</span></label><label class="palette-choice" style="--spot:#4b4d86;--trim:#ba8ca5"><input type="radio" name="palette" value="indigo"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>نیلی</span></label><label class="palette-choice" style="--spot:#006576;--trim:#ca995e"><input type="radio" name="palette" value="sea"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>فیروزه‌ای</span></label><label class="palette-choice" style="--spot:#933953;--trim:#949567"><input type="radio" name="palette" value="rose"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>اناری</span></label><label class="palette-choice" style="--spot:#70518a;--trim:#9aa96d"><input type="radio" name="palette" value="lilac"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>یاسی</span></label><label class="palette-choice" style="--spot:#92cbe6;--trim:#dea57e"><input type="radio" name="palette" value="night"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>آبی شب</span></label><label class="palette-choice" style="--spot:#8ed2ad;--trim:#d9b776"><input type="radio" name="palette" value="forest"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>جنگل شب</span></label></div></details></div>
+<div class="search-row"><input id="query" type="search" placeholder="مثلاً منبع ۲ یا «جدایی عاطفی»" autocomplete="off">
+<button class="button" type="button" id="clear" disabled>پاک کردن</button></div>
+<p class="result-status" id="status" role="status" hidden></p>
+<ol id="hits" class="result-list" hidden></ol><button class="button" type="button" id="more" hidden>نتیجه‌های بیشتر</button>
+</form>
+<div class="layout"><nav class="index" id="index" aria-label="فهرست"><details open><summary>فهرست مطالب</summary><ol><li><a href="#entry-1"><span class="number">۱</span>دامنه ادعا و بار اثبات</a></li><li><a href="#entry-2"><span class="number">۲</span>شواهد منفی زوجین را بپذیریم</a></li><li><a href="#entry-3"><span class="number">۳</span>فراتحلیل، مصون از خطا نیست</a></li><li><a href="#entry-4"><span class="number">۴</span>تکرارپذیری حضور صرف گوشی</a></li><li><a href="#entry-5"><span class="number">۵</span>کودک خردسال؛ خطر واقعی با دامنه مشخص</a></li><li><a href="#entry-6"><span class="number">۶</span>چرخه خانوادگی و رسانه</a></li><li><a href="#entry-7"><span class="number">۷</span>آزمون طولی درون‌خانواده</a></li><li><a href="#entry-8"><span class="number">۸</span>زمینه و تجربه رویداد</a></li><li><a href="#entry-9"><span class="number">۹</span>پیوند دیجیتال در روابط دور و نزدیک</a></li><li><a href="#entry-10"><span class="number">۱۰</span>زمان خانوادگی در گذر تاریخ</a></li><li><a href="#entry-11"><span class="number">۱۱</span>روندهای جمعیتی ناهمسو</a></li><li><a href="#entry-12"><span class="number">۱۲</span>روابط بین‌نسلی؛ فاصله مکانی با عاطفی فرق دارد</a></li><li><a href="#entry-13"><span class="number">۱۳</span>ایران؛ نزدیک‌ترین شاهد به سازه</a></li><li><a href="#entry-14"><span class="number">۱۴</span>راهکار متناسب با شواهد</a></li></ol></details></nav><div class="reader" id="content"><div class="tools"><h2>کارت‌های تیم مخالف</h2><div id="drill-tools" hidden>
+<button class="button" type="button" id="open-all">باز کردن کارت‌ها</button><button class="button" type="button" id="close-all">بستن کارت‌ها</button></div></div>
+<details class="drill" id="entry-1"><summary><span class="badge" id="item-5" data-source="item-5">۱</span><span><span class="title" id="item-6" data-source="item-6">دامنه ادعا و بار اثبات</span><span class="prompt" id="item-7" data-source="item-7">آسیب رفتار مشخص با بحران ناشی از پیشرفت سریع یکی نیست.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-8" data-source="item-8">شاهد</p></th><td><p class="" id="item-9" data-source="item-9">سه پیوند لازم: تغییر فناوری ← تغییر رفتار ← جدایی عاطفی پایدار و گسترده. اثبات می‌تواند حاصل چند مطالعه مکمل باشد.</p></td></tr><tr><th scope="row"><p class="" id="item-10" data-source="item-10">اعتراض و پاسخ</p></th><td><p class="" id="item-11" data-source="item-11">حریف: ما نگفتیم همه خانواده‌ها. پاسخ: درست؛ برای بحران، همه لازم نیستند، اما گستره، شدت، تداوم و نقش علّی باید پشتیبانی شوند.</p></td></tr><tr><th scope="row"><p class="" id="item-12" data-source="item-12">پرسش متقابل</p></th><td><p class="" id="item-13" data-source="item-13">شاهد شما کدام حلقه را مستقیماً اندازه گرفته است؟</p></td></tr><tr><th scope="row"><p class="" id="item-14" data-source="item-14">مرجع و حد استناد</p></th><td><p class="" id="item-15" data-source="item-15">چارچوب تحلیلی پرسا؛ <a href="guide.html#ref-R016" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R016</bdi></a>، <a href="guide.html#ref-R017" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R017</bdi></a>، <a href="guide.html#ref-R021" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R021</bdi></a>، <a href="guide.html#ref-R026" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R026</bdi></a>.</p></td></tr></tbody></table><p class="decision" id="use-1" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>از حریف بپرسید کدام حلقه را مستقیم سنجیده است. اگر چند مطالعه را کنار هم گذاشت، بگذارید ارتباطشان را توضیح دهد.</p></div></details><details class="drill" id="entry-2"><summary><span class="badge" id="item-16" data-source="item-16">۲</span><span><span class="title" id="item-17" data-source="item-17">شواهد منفی زوجین را بپذیریم</span><span class="prompt" id="item-18" data-source="item-18">فابینگ با کیفیت پایین‌تر رابطه همراه است؛ علیت و بحران هنوز مسئله جداگانه‌اند.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-19" data-source="item-19">شاهد</p></th><td><p class="" id="item-20" data-source="item-20"><a href="guide.html#ref-R002" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R002</bdi></a>: رضایت رابطه <bdi dir="ltr">r_z=−0.219</bdi>؛ <bdi dir="ltr">k=30</bdi>، <bdi dir="ltr">N=9040</bdi>، <bdi dir="ltr">I²=75.6%.</bdi> <a href="guide.html#ref-R004" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R004</bdi></a>: ۱۷۳ رابطه و ۱۴ روز؛ وقفه بیشتر از معمول فرد با ارزیابی روزانه بدتر رابطه همراه بود.</p></td></tr><tr><th scope="row"><p class="" id="item-21" data-source="item-21">اعتراض و پاسخ</p></th><td><p class="" id="item-22" data-source="item-22">حریف: شواهد هم درون‌فردی‌اند. پاسخ: درست؛ ولی هم‌زمانی ادراک وقفه و نارضایتی همان روز جهت علت را روشن نمی‌کند.</p></td></tr><tr><th scope="row"><p class="" id="item-23" data-source="item-23">پرسش متقابل</p></th><td><p class="" id="item-24" data-source="item-24">در کدام مطالعه نارضایتی قبلی و مخدوش‌کننده‌های زمان‌متغیر کنترل شده‌اند؟</p></td></tr><tr><th scope="row"><p class="" id="item-25" data-source="item-25">مرجع و حد استناد</p></th><td><p class="" id="item-26" data-source="item-26"><a href="guide.html#ref-R002" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R002</bdi></a>، PDF ص. ۱۰ جدول ۴؛ <a href="guide.html#ref-R004" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R004</bdi></a>، صص. ۱، ۸–۹، جدول ۲.</p></td></tr></tbody></table><p class="decision" id="use-2" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>«در تحلیل رضایت از رابطه، ۳۰ نمونه و مجموعاً ۹٬۰۴۰ نفر بررسی شدند. کسانی که از بی‌توجهی شریکشان هنگام کار با گوشی بیشتر گفته‌اند، معمولاً رضایت کمتری هم گزارش کرده‌اند.» اگر حریف از بحران گفت، بپرسید چند نفر از این افراد دچار فاصلهٔ عاطفیِ ماندگار شده‌اند.</p></div></details><details class="drill" id="entry-3"><summary><span class="badge" id="item-27" data-source="item-27">۳</span><span><span class="title" id="item-28" data-source="item-28">فراتحلیل، مصون از خطا نیست</span><span class="prompt" id="item-29" data-source="item-29">تجمیع شواهد منفی مهم است اما عدد دقیق نیازمند کنترل مقیاس و کیفیت است.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-30" data-source="item-30">شاهد</p></th><td><p class="" id="item-31" data-source="item-31"><a href="guide.html#ref-R002" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R002</bdi></a> جدول ۵ برآورد ۰٫۵۰۳ را خارج از بازه ۰٫۲۰۴ تا ۰٫۴۳۷ چاپ کرده؛ مقیاس r_z روشن نیست. <a href="guide.html#ref-R003" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R003</bdi></a> ۵۵ انتشار و محدودیت تعریف/سنجش را گزارش می‌کند.</p></td></tr><tr><th scope="row"><p class="" id="item-32" data-source="item-32">اعتراض و پاسخ</p></th><td><p class="" id="item-33" data-source="item-33">حریف: یک خطای چاپی کل نتایج را باطل نمی‌کند. پاسخ: موافقیم؛ جهت کلی را کنار نمی‌گذاریم، اما اعداد متعارض را بدون تصحیح مبنای دفاع نمی‌گیریم.</p></td></tr><tr><th scope="row"><p class="" id="item-34" data-source="item-34">پرسش متقابل</p></th><td><p class="" id="item-35" data-source="item-35">برآورد و فاصله اطمینان را از کدام جدول و روی کدام مقیاس می‌خوانید؟</p></td></tr><tr><th scope="row"><p class="" id="item-36" data-source="item-36">مرجع و حد استناد</p></th><td><p class="" id="item-37" data-source="item-37"><a href="guide.html#ref-R002" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R002</bdi></a>، PDF ص. ۱۰ جدول ۵؛ گزارش تطبیقی <bdi dir="ltr">R002/R003</bdi>.</p></td></tr></tbody></table><p class="decision" id="use-3" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>اگر حریف ردیف ناسازگار جدول را کنار گذاشت، به نتیجه‌هایی برگردید که هر دو طرف درباره‌شان توافق دارند.</p></div></details><details class="drill" id="entry-4"><summary><span class="badge" id="item-38" data-source="item-38">۴</span><span><span class="title" id="item-39" data-source="item-39">تکرارپذیری حضور صرف گوشی</span><span class="prompt" id="item-40" data-source="item-40">حضور دستگاه لزوماً همان فابینگ فعال نیست؛ آزمایش اولیه به تنهایی کافی نیست.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-41" data-source="item-41">شاهد</p></th><td><p class="" id="item-42" data-source="item-42"><a href="guide.html#ref-R005" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R005</bdi></a> دو آزمایش کوچک با غریبه‌ها؛ <a href="guide.html#ref-R006" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R006</bdi></a> تکرار جزئی و <a href="guide.html#ref-R007" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R007</bdi></a> دو تلاش تکرار اثر اصلی را نیافتند.</p></td></tr><tr><th scope="row"><p class="" id="item-43" data-source="item-43">اعتراض و پاسخ</p></th><td><p class="" id="item-44" data-source="item-44">حریف: تکرارها شرایط متفاوت داشتند. پاسخ: تفاوت شرایط ممکن است مهم باشد؛ پس ادعای اثر عام حضور دستگاه ضعیف‌تر می‌شود، نه اینکه صفر بودن اثر ثابت شود.</p></td></tr><tr><th scope="row"><p class="" id="item-45" data-source="item-45">پرسش متقابل</p></th><td><p class="" id="item-46" data-source="item-46">کدام طرح مستقیماً کاهش صمیمیت بلندمدت در خانواده را آزموده است؟</p></td></tr><tr><th scope="row"><p class="" id="item-47" data-source="item-47">مرجع و حد استناد</p></th><td><p class="" id="item-48" data-source="item-48"><a href="guide.html#ref-R005" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R005</bdi></a>، <a href="guide.html#ref-R007" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R007</bdi></a>؛ <a href="guide.html#ref-R006" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R006</bdi></a>، صص. ۲ و ۵–۷؛ داوری مستقل ص. ۷.</p></td></tr></tbody></table><p class="decision" id="use-4" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>پیش از نقل آزمایش بپرسید چه کسانی گفت‌وگو کردند و گوشی چه نقشی داشت. فاصلهٔ عاطفیِ پایدار در خانواده، سؤال دیگری است.</p></div></details><details class="drill" id="entry-5"><summary><span class="badge" id="item-49" data-source="item-49">۵</span><span><span class="title" id="item-50" data-source="item-50">کودک خردسال؛ خطر واقعی با دامنه مشخص</span><span class="prompt" id="item-51" data-source="item-51">اختلال توجه والدین می‌تواند مسئله مهم رشد باشد.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-52" data-source="item-52">شاهد</p></th><td><p class="" id="item-53" data-source="item-53"><a href="guide.html#ref-R009" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R009</bdi></a>: دلبستگی <bdi dir="ltr">r=−0.10</bdi>، سه مطالعه، CI [−0.19,−0.01]، <bdi dir="ltr">I²=82.7%.</bdi> <a href="guide.html#ref-R020" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R020</bdi></a>: ارتباط اختلال با مشکلات رفتاری در ۱۷۰ خانواده.</p></td></tr><tr><th scope="row"><p class="" id="item-54" data-source="item-54">اعتراض و پاسخ</p></th><td><p class="" id="item-55" data-source="item-55">حریف: دلبستگی پایه رابطه عاطفی است. پاسخ: بله؛ اما سنجه دلبستگی کودک و مشکلات رفتاری، برآورد بحران کل خانواده نیستند.</p></td></tr><tr><th scope="row"><p class="" id="item-56" data-source="item-56">پرسش متقابل</p></th><td><p class="" id="item-57" data-source="item-57">آیا شدت و پایداری جدایی عاطفی در همان داده سنجیده شده است؟</p></td></tr><tr><th scope="row"><p class="" id="item-58" data-source="item-58">مرجع و حد استناد</p></th><td><p class="" id="item-59" data-source="item-59"><a href="guide.html#ref-R009" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R009</bdi></a>، PDF صص. ۲، ۱۰؛ <a href="guide.html#ref-R020" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R020</bdi></a>، ص. ۱؛ <bdi dir="ltr">R019/R020</bdi> داده مشترک.</p></td></tr></tbody></table><p class="decision" id="use-5" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>دربارهٔ کودک همان پیامدی را نام ببرید که اندازه گرفته‌اند. برای مثال، دلبستگی با میزان استفادهٔ کودک از رسانه فرق دارد.</p></div></details><details class="drill" id="entry-6"><summary><span class="badge" id="item-60" data-source="item-60">۶</span><span><span class="title" id="item-61" data-source="item-61">چرخه خانوادگی و رسانه</span><span class="prompt" id="item-62" data-source="item-62">فشار و اختلال می‌توانند دوسویه باشند؛ کاهش وقفه ارزش دارد حتی بدون ادعای بحران.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-63" data-source="item-63">شاهد</p></th><td><p class="" id="item-64" data-source="item-64"><a href="guide.html#ref-R019" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R019</bdi></a>: چهار موج، ۳۳۷ والد؛ مسیرهای کوچک میان رفتار کودک، استرس و وقفه فناوری. <a href="guide.html#ref-R010" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R010</bdi></a>: ۵۳ مطالعه، <bdi dir="ltr">r=0.296</bdi>؛ مقطعی ۰٫۳۰۶ و طولی ۰٫۲۲۳.</p></td></tr><tr><th scope="row"><p class="" id="item-65" data-source="item-65">اعتراض و پاسخ</p></th><td><p class="" id="item-66" data-source="item-66">حریف: طولی هم معنادار است. پاسخ: قبول؛ ولی طولی به تنهایی مخدوش‌کنندگی و علیت معکوس را حل نمی‌کند؛ پیامد <a href="guide.html#ref-R010" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R010</bdi></a> استفاده مسئله‌ساز فرزند است.</p></td></tr><tr><th scope="row"><p class="" id="item-67" data-source="item-67">پرسش متقابل</p></th><td><p class="" id="item-68" data-source="item-68">آیا مطالعه سهم علّی فناوری در جدایی عاطفی را برآورد می‌کند؟</p></td></tr><tr><th scope="row"><p class="" id="item-69" data-source="item-69">مرجع و حد استناد</p></th><td><p class="" id="item-70" data-source="item-70"><a href="guide.html#ref-R019" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R019</bdi></a>، PDF صص. ۳–۹؛ <a href="guide.html#ref-R010" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R010</bdi></a>، صص. ۹–۱۰، جدول ۲.</p></td></tr></tbody></table><p class="decision" id="use-6" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>دو زمان را مشخص کنید. اول تنش یا وقفه چه زمانی ثبت شد؟ بعد، رفتار کدام عضو خانواده تغییر کرد؟</p></div></details><details class="drill" id="entry-7"><summary><span class="badge" id="item-71" data-source="item-71">۷</span><span><span class="title" id="item-72" data-source="item-72">آزمون طولی درون‌خانواده</span><span class="prompt" id="item-73" data-source="item-73">مقدار شبکه اجتماعی و کیفیت رابطه مسیر ساده و قطعی نشان ندادند.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-74" data-source="item-74">شاهد</p></th><td><p class="" id="item-75" data-source="item-75"><a href="guide.html#ref-R021" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R021</bdi></a>: ۹۷۹ نوجوان، شش موج، ۱۰ تا ۲۰ سال؛ چهار مسیر خام، صفر مسیر پس از FDR. دو همبستگی مقطعی و یک پیوند مثبت بین‌خانوادگی نیز باقی ماند.</p></td></tr><tr><th scope="row"><p class="" id="item-76" data-source="item-76">اعتراض و پاسخ</p></th><td><p class="" id="item-77" data-source="item-77">حریف: این مطالعه وقفه لحظه‌ای را نسنجیده. پاسخ: درست؛ استناد ما علیه تعمیم از مقدار استفاده به افت بلندمدت است، نه علیه هر آسیب فابینگ.</p></td></tr><tr><th scope="row"><p class="" id="item-78" data-source="item-78">پرسش متقابل</p></th><td><p class="" id="item-79" data-source="item-79">مواجهه شما مدت کلی است یا مزاحمت در زمان تعامل؟</p></td></tr><tr><th scope="row"><p class="" id="item-80" data-source="item-80">مرجع و حد استناد</p></th><td><p class="" id="item-81" data-source="item-81"><a href="guide.html#ref-R021" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R021</bdi></a>، PDF صص. ۶–۹، جداول ۲–۴؛ آزمون هم‌ارزی انجام نشده.</p></td></tr></tbody></table><p class="decision" id="use-7" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>اگر نتیجه‌ای پس از اصلاح آزمون‌ها معنادار نماند، از عدم قطعیت حرف بزنید. ممکن است اندازهٔ اثر با داده‌های فعلی روشن نشود.</p></div></details><details class="drill" id="entry-8"><summary><span class="badge" id="item-82" data-source="item-82">۸</span><span><span class="title" id="item-83" data-source="item-83">زمینه و تجربه رویداد</span><span class="prompt" id="item-84" data-source="item-84">زمان، هدف و معنای استفاده اهمیت دارند.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-85" data-source="item-85">شاهد</p></th><td><p class="" id="item-86" data-source="item-86"><a href="guide.html#ref-R022" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R022</bdi></a>: ۵۰ منفی، ۲۱۷ مثبت و ۳۲۲ خنثی در ۵۸۹ ردیف زمینه؛ درصدهای H1 جمعاً ۱۰۲ .٪<a href="guide.html#ref-R024" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R024</bdi></a>: رضایت در پایه، سپس ثبت عینی گوشی.</p></td></tr><tr><th scope="row"><p class="" id="item-87" data-source="item-87">اعتراض و پاسخ</p></th><td><p class="" id="item-88" data-source="item-88">حریف: رویدادهای کم‌تعداد ممکن است شدید باشند. پاسخ: درست؛ تعداد رویدادها وزن بلندمدت رابطه نیست. جهت زمانی <a href="guide.html#ref-R024" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R024</bdi></a> هم مانع استنباط علّی ساده است.</p></td></tr><tr><th scope="row"><p class="" id="item-89" data-source="item-89">پرسش متقابل</p></th><td><p class="" id="item-90" data-source="item-90">واحد تحلیل شما فرد، زوج، رویداد یا ردیف زمینه است؟</p></td></tr><tr><th scope="row"><p class="" id="item-91" data-source="item-91">مرجع و حد استناد</p></th><td><p class="" id="item-92" data-source="item-92"><a href="guide.html#ref-R022" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R022</bdi></a>، PDF صص. ۸–۱۲ جدول ۳؛ <a href="guide.html#ref-R024" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R024</bdi></a>، صص. ۳، ۵–۷.</p></td></tr></tbody></table><p class="decision" id="use-8" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>از ۵۸۹ موقعیت ثبت‌شده، ۵۰ موقعیت منفی کدگذاری شد. هر فرد می‌تواند چند موقعیت ثبت کند. پرسش دربارهٔ شمار خانواده‌ها به دادهٔ دیگری نیاز دارد.</p></div></details><details class="drill" id="entry-9"><summary><span class="badge" id="item-93" data-source="item-93">۹</span><span><span class="title" id="item-94" data-source="item-94">پیوند دیجیتال در روابط دور و نزدیک</span><span class="prompt" id="item-95" data-source="item-95">ارتباط مستقیم حمایتی و مزاحمت هم‌حضور یک مواجهه نیستند.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-96" data-source="item-96">شاهد</p></th><td><p class="" id="item-97" data-source="item-97"><a href="guide.html#ref-R011" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R011</bdi></a>: ۱۴ مطالعه نتایج مختلط؛ <a href="guide.html#ref-R012" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R012</bdi></a>: ۱۰ مطالعه و اهمیت هدف؛ <a href="guide.html#ref-R013" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R013</bdi></a>: ۱۶ مقاله آسیا درباره ارتباط بین‌نسلی؛ <a href="guide.html#ref-R014" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R014</bdi></a>: ۱۱۳ مقاله فراملی.</p></td></tr><tr><th scope="row"><p class="" id="item-98" data-source="item-98">اعتراض و پاسخ</p></th><td><p class="" id="item-99" data-source="item-99">حریف: امکان سود، غلبه زیان را رد نمی‌کند. پاسخ: درست؛ این شاهد ناهمگونی و زمینه است نه برآورد خالص مثبت.</p></td></tr><tr><th scope="row"><p class="" id="item-100" data-source="item-100">پرسش متقابل</p></th><td><p class="" id="item-101" data-source="item-101">برای برآورد خالص، کدام مطالعه انواع استفاده و فراوانی آنها را در یک جمعیت سنجیده است؟</p></td></tr><tr><th scope="row"><p class="" id="item-102" data-source="item-102">مرجع و حد استناد</p></th><td><p class="" id="item-103" data-source="item-103"><a href="guide.html#ref-R011" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R011</bdi></a> ص. ۲؛ <a href="guide.html#ref-R012" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R012</bdi></a> ص. ۱؛ <a href="guide.html#ref-R013" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R013</bdi></a> صص. ۲، ۱۵–۱۶؛ <a href="guide.html#ref-R014" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R014</bdi></a> جدول ۵.</p></td></tr></tbody></table><p class="decision" id="use-9" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>تماس حمایتی با پدر یا مادرِ دور از خانه یک مثال روشن است. برای برآورد سود کلی باید کاربردهای زیان‌بار را هم وارد مقایسه کرد.</p></div></details><details class="drill" id="entry-10"><summary><span class="badge" id="item-104" data-source="item-104">۱۰</span><span><span class="title" id="item-105" data-source="item-105">زمان خانوادگی در گذر تاریخ</span><span class="prompt" id="item-106" data-source="item-106">هم‌مکانی، هم‌حضوری، فعالیت مشترک و صمیمیت را جدا کنیم.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-107" data-source="item-107">شاهد</p></th><td><p class="" id="item-108" data-source="item-108"><a href="guide.html#ref-R008" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R008</bdi></a>: هم‌مکانی و تنها در کنار هم افزایش؛ فعالیت مشترک و هم‌حضوری تغییر معنادار نداشتند. دستگاه فقط موج دوم.</p></td></tr><tr><th scope="row"><p class="" id="item-109" data-source="item-109">اعتراض و پاسخ</p></th><td><p class="" id="item-110" data-source="item-110">حریف: تنهایی در کنار هم شاهد گسست است. پاسخ: شاخص نگرانی است، اما تجربه عاطفی سنجیده نشده و فناوری در موج نخست اندازه‌گیری نشده.</p></td></tr><tr><th scope="row"><p class="" id="item-111" data-source="item-111">پرسش متقابل</p></th><td><p class="" id="item-112" data-source="item-112">از داده زمان‌سنجی چگونه به افت صمیمیت پایدار رسیده‌اید؟</p></td></tr><tr><th scope="row"><p class="" id="item-113" data-source="item-113">مرجع و حد استناد</p></th><td><p class="" id="item-114" data-source="item-114"><a href="guide.html#ref-R008" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R008</bdi></a>، PDF صص. ۵–۱۳، جداول ۲–۵.</p></td></tr></tbody></table><p class="decision" id="use-10" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>دفترچهٔ زمان به ما می‌گوید اعضای خانواده کجا بودند و چه کردند. برای فهم اینکه احساس نزدیکی داشتند باید از خودشان هم پرسید.</p></div></details><details class="drill" id="entry-11"><summary><span class="badge" id="item-115" data-source="item-115">۱۱</span><span><span class="title" id="item-116" data-source="item-116">روندهای جمعیتی ناهمسو</span><span class="prompt" id="item-117" data-source="item-117">همه شاخص‌های خانواده و سلامت روان هم‌جهت نیستند.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-118" data-source="item-118">شاهد</p></th><td><p class="" id="item-119" data-source="item-119"><a href="guide.html#ref-R029" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R029</bdi></a>: مشکلات هیجانی ۱۱٫۴٪ تا ۲۷٫۱٪؛ کم‌گفت‌وگویی <bdi dir="ltr">RR=0.63</bdi>، مشاجره <bdi dir="ltr">RR=0.83</bdi>، با بازگشت صعودی مشاجره در موج پایانی. <a href="guide.html#ref-R026" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R026</bdi></a>: افت حمایت دختران.</p></td></tr><tr><th scope="row"><p class="" id="item-120" data-source="item-120">اعتراض و پاسخ</p></th><td><p class="" id="item-121" data-source="item-121">حریف: بحران گروه‌های خاص نیز بحران است. پاسخ: قبول؛ گروه، شدت و پایداری و سهم فناوری را مشخص کنیم.</p></td></tr><tr><th scope="row"><p class="" id="item-122" data-source="item-122">پرسش متقابل</p></th><td><p class="" id="item-123" data-source="item-123">کدام روند عاطفی با شاخص فناوری در همان تحلیل علّی پیوند خورده است؟</p></td></tr><tr><th scope="row"><p class="" id="item-124" data-source="item-124">مرجع و حد استناد</p></th><td><p class="" id="item-125" data-source="item-125"><a href="guide.html#ref-R029" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R029</bdi></a>، صص. ۱، ۸ و شکل ۳؛ <a href="guide.html#ref-R026" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R026</bdi></a>، صص. ۱۳–۱۶.</p></td></tr></tbody></table><p class="decision" id="use-11" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>«در نوجوانان ۱۰ تا ۱۵ سالهٔ بریتانیا، مشکلات هیجانی بیشتر شد. در همان فاصله، نوجوانان کمتری گفتند که به‌ندرت با والدینشان دربارهٔ مسائل مهم حرف می‌زنند.» اگر حریف پرسید علت چه بود، بگویید این مقایسه تغییرات زمانی را اندازه گرفته است. برای جدا کردن نقش فناوری باید شواهد دیگری دید.</p></div></details><details class="drill" id="entry-12"><summary><span class="badge" id="item-126" data-source="item-126">۱۲</span><span><span class="title" id="item-127" data-source="item-127">روابط بین‌نسلی؛ فاصله مکانی با عاطفی فرق دارد</span><span class="prompt" id="item-128" data-source="item-128">نزدیکی عاطفی می‌تواند با افزایش فاصله جغرافیایی حفظ شود.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-129" data-source="item-129">شاهد</p></th><td><p class="" id="item-130" data-source="item-130"><a href="guide.html#ref-R034" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R034</bdi></a>: نزدیکی زیاد/بسیار زیاد ۸۹٫۷٪ تا ۸۸٫۸٪ در چهار موج ۱۹۹۶–۲۰۱۴؛ تفاوت معنادار میانگین گزارش نشده. <a href="guide.html#ref-R030" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R030</bdi></a> همان موج‌ها را دارد.</p></td></tr><tr><th scope="row"><p class="" id="item-131" data-source="item-131">اعتراض و پاسخ</p></th><td><p class="" id="item-132" data-source="item-132">حریف: این خانواده‌های سالمندند نه نوجوانان. پاسخ: درست؛ مثال جمعیتی محدود برای نقد یک‌دستی روند، نه حکم درباره همه روابط.</p></td></tr><tr><th scope="row"><p class="" id="item-133" data-source="item-133">پرسش متقابل</p></th><td><p class="" id="item-134" data-source="item-134">آیا بحران ادعایی برای گروه سنی یا نوع رابطه خاص تعریف شده است؟</p></td></tr><tr><th scope="row"><p class="" id="item-135" data-source="item-135">مرجع و حد استناد</p></th><td><p class="" id="item-136" data-source="item-136"><a href="guide.html#ref-R034" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R034</bdi></a>، PDF ص. ۱۳ شکل ۱۴–۶؛ <a href="guide.html#ref-R030" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R030</bdi></a> چکیده، داده مشترک.</p></td></tr></tbody></table><p class="decision" id="use-12" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>اگر از فاصلهٔ نسل‌ها گفتند، بپرسید فاصله را با محل زندگی سنجیده‌اند، با دفعات تماس یا با احساس نزدیکی.</p></div></details><details class="drill" id="entry-13"><summary><span class="badge" id="item-137" data-source="item-137">۱۳</span><span><span class="title" id="item-138" data-source="item-138">ایران؛ نزدیک‌ترین شاهد به سازه</span><span class="prompt" id="item-139" data-source="item-139">شواهد بومی منفی وجود دارد، اما برای علیت و شیوع ملی کافی نیست.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-140" data-source="item-140">شاهد</p></th><td><p class="" id="item-141" data-source="item-141"><a href="guide.html#ref-R016" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R016</bdi></a>: <bdi dir="ltr">r=0.117</bdi> با طلاق عاطفی و −0.126 با رضایت؛ <a href="guide.html#ref-R017" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R017</bdi></a>: ۱۹۸ نفر از ۲٬۰۳۳ پاسخ‌دهندهٔ متأهل در نمونهٔ بیمارستانی، معادل ۹٫۷٪؛ <a href="guide.html#ref-R018" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R018</bdi></a>: فابینگ و حسادت <bdi dir="ltr">β = 0.37</bdi> در ۳۸۵ زن تهران.</p></td></tr><tr><th scope="row"><p class="" id="item-142" data-source="item-142">اعتراض و پاسخ</p></th><td><p class="" id="item-143" data-source="item-143">حریف: همین آمار نشان‌دهنده بحران ایران است. پاسخ: <a href="guide.html#ref-R017" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R017</bdi></a> مواجهه فناوری ندارد؛ <a href="guide.html#ref-R016" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R016</bdi></a> و <a href="guide.html#ref-R018" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R018</bdi></a> مقطعی و غیرنماینده‌اند؛ حسادت با جدایی یکسان نیست.</p></td></tr><tr><th scope="row"><p class="" id="item-144" data-source="item-144">پرسش متقابل</p></th><td><p class="" id="item-145" data-source="item-145">آیا داده تکرارشده ملی با سنجه مستقیم و مواجهه فناوری دارید؟</p></td></tr><tr><th scope="row"><p class="" id="item-146" data-source="item-146">مرجع و حد استناد</p></th><td><p class="" id="item-147" data-source="item-147"><a href="guide.html#ref-R016" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R016</bdi></a> ص. ۱؛ <a href="guide.html#ref-R017" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R017</bdi></a> صص. ۱–۴؛ <a href="guide.html#ref-R018" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R018</bdi></a> صص. ۱، ۵–۷.</p></td></tr></tbody></table><p class="decision" id="use-13" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>اگر شاهد ایرانی آوردند، جمعیت نمونه را نام ببرید. بعد بپرسید در همان مطالعه هم فناوری و هم پیامد عاطفی سنجیده شده‌اند؟</p></div></details><details class="drill" id="entry-14"><summary><span class="badge" id="item-148" data-source="item-148">۱۴</span><span><span class="title" id="item-149" data-source="item-149">راهکار متناسب با شواهد</span><span class="prompt" id="item-150" data-source="item-150">مخالفت با حکم فراگیر مانع مداخله برای خطرهای واقعی نیست.</span></span></summary><div class="drill-body"><table class="rows"><tbody><tr><th scope="row"><p class="" id="item-151" data-source="item-151">شاهد</p></th><td><p class="" id="item-152" data-source="item-152">زمان‌های توجه بی‌وقفه، توافق زوجین و والدین، الگوسازی سالم، دسترسی دیجیتال سالمندان و طراحی کم‌مزاحمت؛ پیشنهاد کاربردی نه اثربخشی آزموده‌شده در این بانک.</p></td></tr><tr><th scope="row"><p class="" id="item-153" data-source="item-153">اعتراض و پاسخ</p></th><td><p class="" id="item-154" data-source="item-154">حریف: اصل احتیاط را نقض می‌کنید. پاسخ: مداخله کم‌هزینه و متناسب با خطر پذیرفتنی است؛ ادعای بحران نیازمند شاهد جداست.</p></td></tr><tr><th scope="row"><p class="" id="item-155" data-source="item-155">پرسش متقابل</p></th><td><p class="" id="item-156" data-source="item-156">برای کدام گروه و رفتار، چه مداخله‌ای و با چه شاخص ارزیابی پیشنهاد می‌کنید؟</p></td></tr><tr><th scope="row"><p class="" id="item-157" data-source="item-157">مرجع و حد استناد</p></th><td><p class="" id="item-158" data-source="item-158">سنتز آموزشی پرسا؛ <a href="guide.html#ref-R004" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R004</bdi></a>، <a href="guide.html#ref-R009" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R009</bdi></a>، <a href="guide.html#ref-R010" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R010</bdi></a>، <a href="guide.html#ref-R013" class="study-source" title="مشخصات منبع در کتابچه"><bdi dir="ltr">R013</bdi></a>، <bdi dir="ltr">R021–R024</bdi>.</p></td></tr></tbody></table><p class="decision" id="use-14" data-guide=""><strong>در مناظره بگویید یا بپرسید</strong><br>از یک موقعیت مشخص شروع کنید. مثلاً خانواده می‌تواند هنگام درد دل اعلان‌ها را خاموش کند و بعد بپرسد آیا گفت‌وگو کمتر قطع شد.</p></div></details></div></div></main><script>
+(() => {
+  const form = document.getElementById('search');
+  const input = document.getElementById('query');
+  function sourceCode(value) {
+    return value.replace(/\br\s*[-–]?\s*0*(\d{1,3})\b/g, (_, n) => 'r' + n.padStart(3, '0'));
+  }
+  const clear = document.getElementById('clear');
+  const status = document.getElementById('status');
+  const list = document.getElementById('hits');
+  const more = document.getElementById('more');
+  const toc = document.querySelector('#index details');
+  const indexLinks = [...toc.querySelectorAll('a')];
+  const mobile = matchMedia('(max-width:780px)');
+  const fa = new Intl.NumberFormat('fa-IR', {useGrouping:false});
+  const drills = [...document.querySelectorAll('.drill')];
+  const controls = document.getElementById('drill-tools');
+  let hits = [];
+  let rendered = 0;
+  let printState;
+
+  const picker = document.querySelector('.palette-picker');
+  const radios = [...picker.querySelectorAll('input')];
+  document.body.style.setProperty('--edition-accent',getComputedStyle(document.body).getPropertyValue('--accent'));
+  function applyTheme(radio) {
+    radio.checked = true;
+    document.body.dataset.palette = radio.value;
+    document.getElementById('palette-name').textContent = radio.parentElement.lastElementChild.textContent;
+  }
+  let savedTheme;
+  try { savedTheme = localStorage.getItem('porsa-reading-palette'); } catch {}
+  applyTheme(radios.find(radio => radio.value === savedTheme) || radios[0]);
+  picker.addEventListener('change', event => {
+    applyTheme(event.target);
+    try { localStorage.setItem('porsa-reading-palette', event.target.value); } catch {}
+  });
+  picker.addEventListener('keydown', event => {
+    if(event.key === 'Escape'){picker.open=false;picker.querySelector('summary').focus();}
+  });
+  document.addEventListener('click', event => { if(!picker.contains(event.target)) picker.open=false; });
+  picker.addEventListener('focusout', event => {if(event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open=false;});
+
+  function fold(value) {
+    return sourceCode(value.toLocaleLowerCase('fa')
+      .replace(/[۰-۹٠-٩]/g, c => String(c.charCodeAt(0) & 15))
+      .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/ۀ/g,'ه').replace(/ـ/g,'').replace(/٫/g,'.')
+      .replace(/[\u064B-\u065F\u0670\u200c\u200d]/g,'')
+      .replace(/\s+/g,' ').trim());
+  }
+
+  function queryValue() {
+    return sourceCode(fold(input.value).replace(/(?:منبع|مطالعه|پژوهش)\s*[:：]?\s*(?:r\s*[-–]?\s*)?(\d{1,3})(?!\d)/g,'r$1'));
+  }
+
+  const searchable = [...document.querySelectorAll('[data-source],[data-guide]')].map(node => {
+    const group = node.closest('.section,.drill');
+    const reference = node.closest('.ref');
+    const heading = reference?.querySelector('h3')?.textContent || group?.querySelector('h2,.title')?.textContent || document.querySelector('.hero h1').textContent;
+    const text = node.textContent.trim();
+    const value = fold(text);
+    return {
+      id: node.id,
+      group: group?.id,
+      title: heading,
+      normalTitle: fold(heading),
+      titlePacked: fold(heading).replace(/\s+/g,''),
+      ref: reference && node.matches('h3') ? reference.id.slice(4).toLowerCase() : null,
+      card: node.closest('.drill')?.id,
+      isTitle: node.matches('h2,h3,.title'),
+      text,
+      value,
+      packed: value.replace(/\s+/g,''),
+      latin: value.match(/[a-z0-9]+/g) || [],
+    };
+  });
+
+  function renderHits(first) {
+    if (first) {
+      list.replaceChildren();
+      list.scrollTop = 0;
+    }
+    const end = Math.min(rendered + 18,hits.length);
+    for (let i=rendered; i<end; i++) {
+      const match = hits[i];
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + match.id;
+      link.textContent = match.title;
+      const snippet = document.createElement('span');
+      const words = match.text.split(/\s+/);
+      const terms = queryValue().replace(/[«»"]/g,'').split(' ');
+      const index = words.findIndex(word => terms.some(term => fold(word).includes(term)));
+      const start = Math.max(0, index - 7);
+      const excerpt = words.slice(start).join(' ');
+      const preview = (start ? '… ' : '') + (excerpt.length > 180 ? excerpt.slice(0,177) + '…' : excerpt);
+      for (const token of preview.split(/(\s+)/)) {
+        const word = fold(token);
+        if (word && terms.some(term => word.includes(term))) {
+          const mark = document.createElement('mark');
+          mark.textContent = token;
+          snippet.append(mark);
+        } else {
+          snippet.append(token);
+        }
+      }
+      row.append(link,snippet);
+      list.append(row);
+    }
+    rendered = end;
+    list.hidden = rendered === 0;
+    more.hidden = rendered >= hits.length;
+    status.textContent = hits.length
+      ? fa.format(hits.length) + ' نتیجه · نمایش ' + fa.format(rendered)
+      : 'نتیجه‌ای پیدا نشد.';
+  }
+
+  function findMatches(q) {
+    const number = q.match(/^(?:(کارت|پرسش|سوال|سؤال|فصل|مرحله)\s*)?(\d{1,3})$/);
+    if (number) {
+      const n = Number(number[2]);
+      const kind = number[1];
+      const edition = document.body.dataset.edition;
+      if ((kind === 'کارت' && edition !== 'cards') ||
+          (['پرسش','سوال','سؤال'].includes(kind) && !['answers','cross'].includes(edition))) return [];
+      const section = kind === 'فصل' ? 'chapter-' : kind === 'مرحله' ? 'stage-' : '';
+      const target = section ? document.getElementById(section + String(n).padStart(2,'0')) : drills[n-1];
+      if (target) {
+        const heading = target.querySelector('.title,h2');
+        return [{id:target.id, title:heading.textContent, text:(target.querySelector('.prompt,p') || heading).textContent}];
+      }
+      if (kind) return [];
+    }
+    const quoted = /^["«](.*)["»]$/.exec(q);
+    const phrase = (quoted ? quoted[1] : q).trim();
+    if (!phrase) return [];
+    const words = phrase.split(/\s+/);
+    const main = words.filter(w => !['در','به','از','و','با','را'].includes(w));
+    const terms = main.length ? main : words;
+    const compact = phrase.replace(/\s+/g,'');
+    const best = new Map();
+    for (const rec of searchable) {
+      const title = rec.normalTitle;
+      const titlePacked = rec.titlePacked;
+      const exact = rec.value.includes(phrase);
+      if (quoted && !exact) continue;
+      const has = (term, value, packed) => /^r\d+$/.test(term)
+        ? value.match(/[a-z0-9]+/g)?.includes(term)
+        : packed.includes(term);
+      if (!terms.every(term => has(term,rec.value,rec.packed) || has(term,title,titlePacked))) continue;
+      const inBody = terms.filter(term => has(term,rec.value,rec.packed)).length;
+      const score = (rec.ref === phrase ? 200 : 0) + (title === phrase ? 80 : 0)
+        + (exact ? 32 : rec.packed.includes(compact) ? 20 : 0)
+        + (titlePacked.includes(compact) ? 16 : 0) + 4 * inBody
+        + (rec.isTitle ? 2 : 0);
+      const key = rec.card || rec.id;
+      if (!best.has(key) || best.get(key).score < score) best.set(key,{...rec,score});
+    }
+    return [...best.values()].sort((a,b) => b.score - a.score);
+  }
+
+  function search() {
+    const q = queryValue();
+    status.hidden = !q;
+    clear.disabled = !input.value;
+    rendered = 0;
+    if (!q) {
+      hits = [];
+      list.replaceChildren();
+      list.hidden = more.hidden = true;
+      return;
+    }
+    hits = findMatches(q);
+    renderHits(true);
+  }
+
+  function reveal(hash, scroll) {
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    if (target.id === 'index') toc.open = true;
+    const note = target.closest('.docnote'); if(note) note.open = true;
+    const drill = target.closest('.drill');
+    if (drill) drill.open = true;
+    const group = target.closest('.section,.drill');
+    for (const link of indexLinks) {
+      if (group && link.hash === '#' + group.id) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+    if (scroll) requestAnimationFrame(() => {
+      const focusTarget = target.matches('.drill') ? target.querySelector('summary') :
+        target.id === 'index' ? toc.querySelector('summary') : target;
+      if (!focusTarget.matches('a,button,input,summary,[tabindex]')) focusTarget.tabIndex = -1;
+      focusTarget.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
+    });
+  }
+
+  window.addEventListener('hashchange', () => reveal(location.hash,true));
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (link.hash === '#index') toc.open = true;
+    else if (mobile.matches && link.closest('#index')) toc.open = false;
+    if (link.hash === location.hash) {
+      event.preventDefault();
+      reveal(link.hash,true);
+    }
+  });
+  form.hidden = false;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!hits.length) return;
+    const hash = '#' + hits[0].id;
+    if (location.hash === hash) reveal(hash,true);
+    else location.hash = hash;
+  });
+  input.addEventListener('input', search);
+  clear.addEventListener('click', () => {
+    input.value = '';
+    search();
+    input.focus();
+  });
+  more.addEventListener('click', () => {
+    const firstNew = rendered;
+    renderHits(false);
+    list.children[firstNew]?.querySelector('a')?.focus();
+  });
+  toc.open = !mobile.matches;
+  mobile.addEventListener('change', event => { toc.open = !event.matches || location.hash === '#index'; });
+  if (controls) {
+    controls.hidden = false;
+    const open = document.getElementById('open-all');
+    const close = document.getElementById('close-all');
+    for (const button of [open,close]) button.addEventListener('click', () => {
+      for (const drill of drills) drill.open = button === open;
+    });
+    addEventListener('beforeprint', () => {
+      printState = drills.map(drill => drill.open);
+      for (const drill of drills) drill.open = true;
+    });
+    addEventListener('afterprint', () => {
+      if (printState) drills.forEach((drill,i) => { drill.open = printState[i]; });
+    });
+  }
+  if (location.hash) reveal(location.hash,true);
+})();
+
+</script>
+<script>(()=>{const nav = document.querySelector('.docrail');
+const track = nav.querySelector('.rail-track');
+const links = [...track.querySelectorAll('a')];
+const [back, next] = nav.querySelectorAll('button');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+function updateRail(){
+  const overflow = track.scrollWidth > track.clientWidth + 1;
+  back.hidden = next.hidden = !overflow;
+  back.disabled = -track.scrollLeft < 2;
+  next.disabled = track.scrollWidth - track.clientWidth + track.scrollLeft < 2;
+}
+function stepRail(direction){
+  track.scrollBy({left: direction * Math.max(100, track.clientWidth * .72),behavior:motion.matches?'instant':'smooth'});
+}
+back.onclick = () => stepRail(1);
+next.onclick = () => stepRail(-1);
+track.addEventListener('scroll',updateRail,{passive:true});
+track.addEventListener('keydown',event=>{
+  const i = links.indexOf(event.target);
+  if(i<0 || event.altKey || event.metaKey || event.ctrlKey) return;
+  const j = {ArrowLeft:i+1,ArrowRight:i-1,Home:0,End:links.length-1}[event.key];
+  if(j===undefined) return;
+  event.preventDefault();
+  links[Math.max(0,Math.min(j,links.length-1))].focus();
+});
+function layoutRail(){
+  back.hidden = next.hidden = true;
+  updateRail();
+  updateRail();
+}
+new ResizeObserver(layoutRail).observe(nav);
+layoutRail();
+const active = track.querySelector('[aria-current=page]');
+function showActive(){
+  layoutRail();
+  if (!active || back.hidden) return;
+  const rect = active.getBoundingClientRect(), box = track.getBoundingClientRect();
+  track.scrollBy({left:(rect.left+rect.right-box.left-box.right)/2,behavior:'instant'});
+  updateRail();
+}
+showActive();
+document.fonts.ready.then(showActive);
+const topics=document.getElementById('topics');topics?.addEventListener('change',()=>{if(!topics.value)return;const card=document.getElementById(topics.value);card.open=true;location.hash=card.id;card.querySelector('summary').focus();topics.value=''});const note=document.querySelector('.docnote');let wasOpen;addEventListener('beforeprint',()=>{wasOpen=note.open;note.open=true});addEventListener('afterprint',()=>note.open=wasOpen)})();</script><script src="p11.js"></script><script src="../assets/highlight.js" defer></script><script src="../assets/search.js" defer></script></body></html>

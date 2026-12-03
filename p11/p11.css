@@ -1,0 +1,25 @@
+/* پرسا · گزارهٔ ۱۱ · لایهٔ تکمیلی روی طراحی اصلی سندها */
+.px-tools{display:flex;gap:.35rem;flex:none}
+.px-btn{display:grid;place-items:center;width:2.3rem;height:2.3rem;border:1px solid var(--line);border-radius:.6rem;background:var(--surface);color:var(--accent);cursor:pointer;text-decoration:none;font-size:1.15rem;padding:0}
+.px-btn:hover{background:var(--light)}
+.topbar .docrail{min-width:0;flex:1}
+.px-progress{position:fixed;inset:0 0 auto;height:3px;z-index:9;transform-origin:right;transform:scaleX(0);background:linear-gradient(90deg,#d9a441,var(--accent))}
+.px-up{position:fixed;bottom:1rem;left:1rem;z-index:6;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.px-pager{display:flex;gap:.7rem;flex-wrap:wrap;margin-block:2rem 1rem}
+.px-pager a{flex:1;min-width:13rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface);color:var(--ink);text-decoration:none;font-weight:800}
+.px-pager a small{display:block;font-weight:500;color:var(--muted)}
+.px-pager a:hover{border-color:var(--accent);background:var(--light)}
+.px-practice{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.7rem .9rem;margin-block:.8rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface)}
+.px-practice span{font-size:.85rem;color:var(--muted);margin-inline-start:auto}
+.px-practice progress{width:100%;height:.4rem;accent-color:var(--accent)}
+.px-learn{margin-top:.8rem}
+.px-learn[aria-pressed=true]{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+details.drill.px-done>summary .number{background:var(--accent);color:var(--surface)}
+details.drill.px-hide{display:none}
+details.drill{transition:box-shadow .18s,border-color .18s}
+details.drill:hover,details.drill[open]{box-shadow:0 8px 26px rgba(10,40,32,.1)}
+.drill-body p,.section p{line-height:2.15}
+.hero{box-shadow:0 18px 45px rgba(10,40,32,.18)}
+@media (max-width:600px){.brand-name{display:none}.px-btn{width:2.1rem;height:2.1rem}}
+@media print{.px-tools,.px-progress,.px-up,.px-pager,.px-practice,.px-learn{display:none!important}}
+@media (max-width:700px){header.topbar>.frame{flex-wrap:wrap!important;height:auto!important;padding-block:.35rem;row-gap:.3rem}header.topbar .frame>nav.docrail{order:3!important;flex:0 0 100%!important;width:100%!important;max-width:100%!important}.px-tools{margin-inline-start:auto}:root{scroll-padding-top:8rem}}

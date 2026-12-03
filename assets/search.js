@@ -7,7 +7,12 @@
   const ROOT = new URL('../', SCRIPT || location.href);               // site root
   const PAGES = [
     { id: 'p1-guide', url: new URL('p1/guide.html', ROOT).href, kind: 'guide', prop: 'گزارهٔ ۰۱' },
-    { id: 'p1-qa',    url: new URL('p1/qa.html', ROOT).href,    kind: 'qa',    prop: 'گزارهٔ ۰۱' }
+    { id: 'p1-qa',    url: new URL('p1/qa.html', ROOT).href,    kind: 'qa',    prop: 'گزارهٔ ۰۱' },
+    { id: 'p11-guide', url: new URL('p11/guide.html', ROOT).href, kind: 'docket', type: 'کتابچه', label: 'کتابچه', prop: 'گزارهٔ ۱۱' },
+    { id: 'p11-cards', url: new URL('p11/cards.html', ROOT).href, kind: 'docket', type: 'استدلال', label: '۱۴ کارت استدلال', prop: 'گزارهٔ ۱۱' },
+    { id: 'p11-qa', url: new URL('p11/qa.html', ROOT).href, kind: 'docket', type: 'پرسش و پاسخ', label: '۱۲۰ پرسش و پاسخ', prop: 'گزارهٔ ۱۱' },
+    { id: 'p11-cross', url: new URL('p11/cross.html', ROOT).href, kind: 'docket', type: 'تمرین', label: '۲۲ پرسش متقابل', prop: 'گزارهٔ ۱۱' },
+    { id: 'p11-scenario', url: new URL('p11/scenario.html', ROOT).href, kind: 'docket', type: 'تمرین', label: 'سناریوی تمرین', prop: 'گزارهٔ ۱۱' }
   ];
   const TYPE_COLOR = {
     'کتابچه': 'c1', 'پرسش و پاسخ': 'c2', 'تمرین': 'c3', 'نظریه': 'c4',
@@ -117,12 +122,31 @@
     return out;
   }
 
+  /* گزارهٔ ۱۱: هر کارت یک نتیجه؛ بقیهٔ متن بند به بند */
+  function fromDocket(doc, page) {
+    const out = [];
+    doc.querySelectorAll('main [data-source], main [data-guide]').forEach(n => {
+      if (n.closest('details.drill, .hero') || !n.id) return;
+      if (n.parentElement.closest('main [data-source], main [data-guide]:not(.section)') && !n.parentElement.closest('.section')) return;
+      if (n.querySelector('[data-source], [data-guide]')) return;
+      const t = txt(n); if (t.length < 3) return;
+      const sec = n.closest('.section, .ref'); const h = sec && sec.querySelector('h2, h3');
+      out.push({ type: page.type, title: h ? txt(h) : page.label, text: t, url: page.url + '#' + n.id, crumb: page.label, code: '' });
+    });
+    doc.querySelectorAll('details.drill').forEach(d => {
+      const title = d.querySelector('.title'), num = d.querySelector('.number');
+      const body = [d.querySelector('summary .prompt'), d.querySelector('.drill-body')].filter(Boolean).map(txt).join(' ');
+      out.push({ type: page.type, title: title ? txt(title) : txt(d.querySelector('summary')), text: body || txt(d), url: page.url + '#' + d.id, crumb: page.label, code: num ? txt(num) : '' });
+    });
+    return out;
+  }
+
   /* ---------- index ---------- */
   let index = null, loading = null;
   const build = () => loading || (loading = Promise.all(PAGES.map(async pg => {
     const html = await (await fetch(pg.url, { cache: 'force-cache' })).text();
     const doc = new DOMParser().parseFromString(html, 'text/html');
-    const items = pg.kind === 'guide' ? fromGuide(doc, pg) : fromQa(doc, pg);
+    const items = pg.kind === 'guide' ? fromGuide(doc, pg) : pg.kind === 'docket' ? fromDocket(doc, pg) : fromQa(doc, pg);
     items.forEach(it => { it.prop = pg.prop; it.ft = fold(it.title); it.fb = fold(it.text + ' ' + it.code + ' ' + it.crumb); it.page = pg.id; });
     return items;
   })).then(parts => { index = parts.flat(); return index; }));

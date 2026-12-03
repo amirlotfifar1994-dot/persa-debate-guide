@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کتابچه آموزشی گزاره 11 | پرسا</title>
+<style>
+@font-face{font-family:"Vazirmatn Embedded";src:url(vazirmatn.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad Embedded";src:url(estedad.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+:root {
+  color-scheme:light;
+  --paper:#f4f3eb;
+  --surface:#fffdf7;
+  --ink:#15352e;
+  --text:#283d36;
+  --muted:#526963;
+  --accent:#225c4c;
+  --line:#d5dfd3;
+  --light:#ebf3eb;
+  --display:'Estedad Embedded',Tahoma,sans-serif;
+  scroll-padding-top:5.25rem;
+}
+*,*::before,*::after { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; color:var(--ink); background:var(--paper); font-family:'Vazirmatn Embedded',Tahoma,sans-serif; }
+body[data-doc=sim] { --accent:#355378; --light:#ecf0f7; }
+body[data-doc=questions] { --accent:#814740; --light:#f8eee6; }
+button,input { font:inherit; }
+a { color:inherit; }
+:focus-visible { outline:2px solid #337c67; outline-offset:3px; }
+.frame { width:min(73rem,100% - 2.4rem); margin-inline:auto; }
+.skip { position:fixed; z-index:8; top:.4rem; right:.6rem; padding:.65rem; background:var(--surface); transform:translateY(-180%); }
+.skip:focus { transform:none; }
+.topbar { position:sticky; top:0; z-index:4; background:#fffdf8f7; border-block-end:1px solid var(--line); }
+.topbar .frame { display:flex; align-items:center; justify-content:space-between; gap:.6rem; min-height:3.85rem; }
+.topbar nav { display:flex; gap:.28rem; flex-wrap:wrap; }
+.topbar nav a { font-size:.86rem; font-weight:690; padding:.4rem .55rem; text-decoration:none; border-radius:.4rem; }
+.topbar nav a:hover { background:var(--light); }
+.brand { display:inline-flex; align-items:center; gap:.47rem; font-weight:800; text-decoration:none; white-space:nowrap; }
+.glyph { display:grid; place-items:center; width:2.05rem; height:2.05rem; border-radius:.58rem; background:#1b4539; color:#fff9dd; font-family:var(--display); }
+.hero { margin-block:1.55rem 1rem; padding:clamp(1.15rem,4vw,2.7rem); border-radius:1rem; color:#fffef4; background:linear-gradient(111deg,#122e28,#215648); }
+[data-doc=sim] .hero { background:linear-gradient(111deg,#162d39,#294f62); }
+[data-doc=questions] .hero { background:linear-gradient(111deg,#3b2b29,#69403a); }
+.hero h1 { margin:.22rem 0 .58rem; font:800 clamp(1.55rem,4vw,2.75rem)/1.58 var(--display); }
+.hero p { margin:.38rem 0; color:#fbfae9; line-height:1.9; }
+.hero .hero-brand { color:#eee2b2; font-size:.86rem; font-weight:740; }
+.hero .hero-sub { font-family:var(--display); font-weight:680; }
+.hero .hero-meta { font-size:.83rem; color:#e4e9d8; }
+.hero blockquote { margin:.75rem 0 .6rem; padding:.68rem .85rem; border-inline-start:3px solid #d5ca98; background:#ffffff10; border-radius:.5rem; line-height:1.9; }
+.search { padding:.85rem 1rem; margin-block:1rem; background:var(--surface); border-radius:.8rem; border:1px solid var(--line); }
+.search label { display:block; font-size:.89rem; font-weight:730; margin-block-end:.34rem; }
+.search-row { display:flex; gap:.46rem; }
+.search input { flex:1; min-width:0; min-height:2.7rem; border:1px solid #afc0b5; border-radius:.45rem; color:var(--ink); background:white; padding:.45rem .68rem; }
+.search input::placeholder { color:#536b62; }
+.button { cursor:pointer; padding:.36rem .62rem; border:1px solid #c5d5c9; border-radius:.45rem; background:var(--light); color:var(--accent); min-height:2.45rem; font-weight:710; font-size:.84rem; }
+.button:hover:enabled { filter:brightness(.96); }
+.button:disabled { cursor:default; opacity:.58; }
+.result-status { font-size:.88rem; font-weight:660; color:var(--muted); margin:.6rem 0 0; }
+.result-list { margin:.4rem 0 .5rem; padding-inline-start:1.2rem; }
+.result-list li { padding:.3rem .1rem; overflow-wrap:anywhere; }
+.result-list a { font-weight:740; color:var(--accent); font-size:.9rem; }
+.result-list span { display:block; font-size:.84rem; color:var(--muted); line-height:1.55; }
+.layout { display:grid; grid-template-columns:minmax(14rem,18.3rem) minmax(0,1fr); align-items:start; gap:1rem; }
+.index { position:sticky; top:4.7rem; max-height:calc(100vh - 5.55rem); overflow:auto; background:var(--surface); border:1px solid var(--line); border-radius:.76rem; padding:.73rem .85rem; }
+.index summary { cursor:pointer; padding:.27rem .06rem; font:760 .91rem/1.6 var(--display); }
+.index ol { list-style:none; padding:0; margin:.42rem 0 0; display:grid; gap:.14rem; }
+.index a { display:flex; gap:.4rem; align-items:flex-start; text-decoration:none; font-size:.83rem; line-height:1.65; border-radius:.38rem; padding:.34rem .43rem; }
+.index a:hover,.index a[aria-current=location] { background:var(--light); }
+.index .number { color:var(--accent); font-weight:760; }
+.reader { min-width:0; }
+.section,.drill { margin:0 0 .9rem; background:var(--surface); border:1px solid var(--line); border-radius:.86rem; }
+.section { padding:.95rem clamp(.8rem,2.7vw,1.42rem) 1.15rem; }
+.section > header { display:flex; align-items:center; gap:.63rem; padding-block-end:.65rem; border-block-end:1px solid var(--line); margin-block-end:.76rem; }
+.section h2 { font:790 clamp(1.03rem,2vw,1.35rem)/1.66 var(--display); margin:0; }
+.badge { display:inline-grid; place-items:center; min-width:2.15rem; min-height:1.95rem; padding:.1rem .3rem; background:var(--light); color:var(--accent); border-radius:.38rem; font-weight:780; font-size:.83rem; }
+.section p,.drill p { color:var(--text); font-size:.985rem; line-height:1.99; margin:.59rem 0; overflow-wrap:anywhere; }
+.section h3 { font:750 1rem/1.72 var(--display); color:var(--accent); margin:1.07rem 0 .35rem; }
+.study-map { list-style:none; padding:0; margin:.45rem 0 .8rem; display:grid; gap:.29rem; }
+.study-map a { display:block; padding:.32rem .48rem; background:var(--light); border-radius:.4rem; font-size:.92rem; font-weight:660; text-decoration:none; }
+.study-map a:hover { text-decoration:underline; }
+.callout { background:var(--light); border-inline-start:3px solid var(--accent); border-radius:.45rem; padding:.45rem .67rem; margin:.68rem 0; }
+.callout p { margin:.16rem 0; }
+blockquote.callout { margin-inline:0; }
+.rows { border-collapse:separate; border-spacing:0; width:100%; table-layout:fixed; margin-block:.68rem .76rem; border:1px solid var(--line); border-radius:.5rem; overflow:hidden; }
+.rows th,.rows td { border-block-end:1px solid var(--line); padding:.48rem .6rem; text-align:start; vertical-align:top; }
+.rows tr:last-child > * { border-block-end:0; }
+.rows th { width:21%; background:var(--light); color:var(--accent); }
+.rows td p,.rows th p { margin:0; }
+.rows th p { color:var(--accent); font-weight:760; font-size:.87rem; }
+.rows .full { background:var(--light); }
+.ref { padding:.61rem .8rem; border:1px solid var(--line); border-radius:.52rem; margin:.52rem 0; }
+.ref h3 { margin:.17rem 0; overflow-wrap:anywhere; }
+.ref p { margin:.22rem 0; }
+.ref .doi { font-size:.86rem; }
+.ref h3,.ref .doi { direction:ltr; text-align:left; font-family:'Vazirmatn Embedded',Tahoma,sans-serif; }
+.study-token { color:var(--accent); font-weight:700; white-space:nowrap; }
+.math { display:inline; white-space:normal; font-variant-numeric:tabular-nums; }
+.drill { border-inline-start:.26rem solid var(--accent); }
+.drill summary { display:grid; grid-template-columns:2.25rem minmax(0,1fr) 1.1rem; gap:.55rem; align-items:start; list-style:none; padding:.76rem .86rem; cursor:pointer; }
+.drill summary::-webkit-details-marker { display:none; }
+.drill summary::after { content:'+'; color:var(--accent); font-size:1.16rem; }
+.drill[open] summary::after { content:'−'; }
+.drill summary:hover { background:#f7f5ed; border-radius:.75rem; }
+.drill .title { display:block; font:740 .85rem/1.65 var(--display); color:var(--accent); }
+.drill .prompt { display:block; line-height:1.72; font-weight:700; margin-block-start:.27rem; }
+.drill-body { padding:.58rem .85rem .81rem; border-block-start:1px solid var(--line); }
+.drill-body .rows { margin:0; }
+.tools { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem; margin:0 0 .68rem; }
+.tools h2 { font:760 1.19rem/1.7 var(--display); margin:0; }
+.tools div { display:flex; gap:.35rem; }
+.section:target,.drill:target,.ref:target,[data-source]:target { outline:2px solid #a4cbb7; outline-offset:3px; }
+.footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; margin-block:1.35rem 1rem; padding-block:.8rem .35rem; border-block-start:1px solid var(--line); color:var(--muted); font-size:.82rem; }
+@media (max-width:780px) {
+  .frame { width:calc(100% - 1.5rem); }
+  .layout { grid-template-columns:minmax(0,1fr); gap:.72rem; }
+  .index { position:static; max-height:none; }
+  .index ol { max-height:14rem; overflow:auto; }
+  .hero { margin-block-start:.84rem; }
+}
+@media (max-width:470px) {
+  .topbar nav a { font-size:.79rem; padding-inline:.36rem; }
+  .section p,.drill p { font-size:.93rem; }
+  .rows th,.rows td { display:block; width:100%; }
+  .rows tr { display:block; }
+  .rows tr:last-child > th { border-block-end:1px solid var(--line); }
+  .drill summary { padding-inline:.56rem; gap:.31rem; }
+}
+@media print {
+  .frame { width:100%; }
+  .topbar,.index,.search,.tools,.footer,.skip { display:none !important; }
+  .layout { display:block; }
+  body,.hero,.section,.drill,.ref { background:white !important; color:black; }
+  .hero p,.hero .hero-meta,.hero .hero-brand { color:black; }
+  .section,.drill { border:0; padding-inline:0; }
+  .section h2,.section h3,.drill summary { break-after:avoid; }
+  .rows tr,.ref { break-inside:avoid; }
+}
+
+</style>
+<style>.workshop{border-block-start:4px solid var(--accent);scroll-margin-top:5rem}.workshop .guidegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.guidecard,.practice,.counterline{padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.9rem;background:var(--light)}.guidecard h3{margin:0;color:var(--accent);font-family:var(--display)}.guidecard p,.counterline{line-height:1.95}.guidecard footer{font-size:.87rem;color:var(--accent)}.guidecard footer a{text-underline-offset:.25em}.practice{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-block:1rem}.practice select{font:inherit;color:inherit;padding:.25rem}.practice output{font-size:1.45rem;font-variant-numeric:tabular-nums}.counterline strong{display:block;color:var(--accent)}@media print{.practice{display:none}.guidecard{break-inside:avoid}.workshop .guidegrid{display:block}}</style><style>.talk{background:var(--light);border-inline-start:4px solid var(--accent);border-radius:.7rem;padding:.85rem 1.1rem;margin:1rem 0}.talk strong{color:var(--accent)}.talk p{margin:.4rem 0 0;line-height:2}.original-q{color:var(--muted);font-size:.92em}</style><style id="reading-edition">
+:root{--paper:#f8f9f6;--surface:#fff;--line:#dce1da;--ink:#1d302d;--text:#293935;--muted:#52635d}
+body[data-edition=cards]{--accent:#715026;--light:#f5f0e7}body[data-edition=answers]{--accent:#3f506f;--light:#eff2f8}
+.topbar{background:#fffffff5}.topbar .frame{min-height:3.25rem}.glyph{background:var(--accent);border-radius:50%;width:1.75rem;height:1.75rem}
+.docnav{position:relative}.docnav summary{font-size:.86rem;font-weight:650;cursor:pointer;padding:.4rem}.docnav>div{position:absolute;inset-inline-end:0;top:100%;width:13rem;background:white;border:1px solid var(--line);border-radius:.65rem;padding:.3rem;box-shadow:0 10px 24px #172a2114}.topbar .docnav a{display:block;padding:.52rem}.docnav a[aria-current=page]{background:var(--light);color:var(--accent)}
+body[data-edition] .hero{background:transparent;color:var(--ink);border-radius:0;padding:1.1rem 0 .9rem;border-bottom:1px solid var(--line);margin:.5rem 0}.hero h1{font-size:clamp(1.55rem,3vw,2.4rem);line-height:1.55}.hero .hero-brand,.hero p,.hero .hero-meta{color:var(--muted)}.hero blockquote{padding:0;border:0;background:transparent;margin:.3rem 0;color:var(--muted)}.docnote summary{width:fit-content;font-size:.81rem;cursor:pointer;color:var(--accent)}.hero .docnote p{max-width:76ch}
+.shortcuts{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin:.65rem 0}.shortcuts a{color:var(--accent);font-size:.87rem;font-weight:650;text-underline-offset:.25rem}.shortcuts select{font:inherit;font-size:.86rem;background:white;border:1px solid var(--line);border-radius:.4rem;padding:.3rem .6rem;color:var(--ink);max-width:100%}
+.search{padding:.45rem 0 .7rem;border:0;background:transparent;margin:.35rem 0 .75rem}.search label{font-size:.8rem;color:var(--muted)}.layout{gap:clamp(.75rem,2.4vw,2rem)}.index{top:4rem;border:0;border-inline-end:1px solid var(--line);border-radius:0;background:transparent}.section{border:0;border-radius:.65rem;padding:clamp(1rem,2.5vw,1.9rem)}.section>header{border:0}.section p{line-height:2.05}.drill{border:1px solid var(--line);border-radius:.6rem;margin-bottom:.5rem}.drill[open]{border-color:var(--accent)}.drill summary{padding:1rem}.drill .title{font-size:.98rem;color:var(--ink)}.badge{background:transparent;color:var(--accent)}.guidecard,.talk,.counterline{border-radius:.4rem}.guidecard{background:transparent;border:0;border-block-start:1px solid var(--line);padding:.7rem .15rem}.workshop .guidegrid{gap:.65rem 1.4rem}.workshop{border-block-start:2px solid var(--accent)}.study-source{color:var(--accent);text-decoration:underline;text-decoration-color:#a6b1a9;text-underline-offset:.19em}.decision{border-inline-start:2px solid var(--accent);padding-inline-start:.85rem}.decision strong{color:var(--accent)}
+@media(max-width:780px){.hero h1{margin-top:0}.index{padding:.35rem 0;border:0;border-block:1px solid var(--line)}.section{padding:1rem}.drill summary{padding:.75rem .45rem}.topbar nav{align-items:center}.topbar .frame{gap:.2rem}.shortcuts{gap:.4rem .8rem}}
+@media print{.shortcuts,.docnav{display:none!important}.section,.drill{border:0}.docnote summary{display:none}}
+</style><style id="debate-layout">
+:root{--paper:#f5f6f2;--ink:#172e29;--line:#dce1db}
+body[data-edition=book]{--accent:#245d4b;--light:#eaf2eb}
+body[data-edition=sim]{--accent:#315879;--light:#ecf2f7}
+body[data-edition=cross]{--accent:#874a43;--light:#f8efec}
+body[data-edition=answers]{--accent:#51527b;--light:#f0eff7}
+body[data-edition=cards]{--accent:#78552d;--light:#f6f0e5}
+@media screen{
+.topbar{border-block-start:3px solid var(--accent)}
+body[data-edition] .hero{position:relative;background:var(--surface);border:1px solid var(--line);border-inline-start:5px solid var(--accent);border-radius:.8rem;margin-block:1.15rem .65rem;padding:clamp(1rem,2.4vw,1.9rem);overflow:hidden}
+.hero h1{font-size:clamp(1.48rem,3vw,2.5rem);line-height:1.5;margin:0 0 .45rem}.hero blockquote{max-width:70ch;line-height:1.85;color:var(--text)}.docnote{margin-top:.55rem}.docnote summary{padding-block:.25rem}
+.shortcuts{gap:.4rem;margin-block:.6rem 1rem}.shortcuts a{display:inline-flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:1.5rem;padding:.28rem .8rem;font-weight:600;text-decoration:none}.shortcuts a:hover,.shortcuts a:focus-visible{background:var(--light);border-color:var(--accent)}
+.search-row input{border-color:var(--line);border-radius:.65rem;min-height:2.8rem}.search input:focus-visible{outline-color:var(--accent)}.search .button{border-radius:.6rem}.result-list{max-height:min(37vh,19rem);overflow-y:auto;overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:.3rem 1.8rem .35rem .7rem}.result-list li+li{border-top:1px solid var(--line)}
+.index a{padding:.44rem .6rem}.index a[aria-current=location]{box-shadow:inset -3px 0 var(--accent)}.index summary,.tools h2{color:var(--ink)}.section{border:1px solid var(--line)}.section h2{font-size:clamp(1.1rem,1.8vw,1.45rem)}.section p,.drill-body p{line-height:1.94}
+.drill summary{align-items:baseline}.drill .badge{background:var(--light);color:var(--accent);border-radius:.45rem;min-width:0;width:100%;font-variant-numeric:tabular-nums}.drill summary::after{align-self:start;text-align:center}.drill summary:hover,.drill[open] summary{background:var(--light);border-radius:.55rem}.drill[open] summary{border-end-end-radius:0;border-end-start-radius:0}
+.drill .title{font-size:1rem;line-height:1.8}.drill .prompt{margin-top:.38rem}.drill-body{padding:clamp(.65rem,2vw,1.2rem)}.guidecard h3{line-height:1.8}.study-source:hover{text-decoration-color:var(--accent)}.rows th{font-weight:690}.docnav summary,.topbar nav>a{min-height:2.4rem;align-content:center}
+@media(min-width:781px){.hero .docnote{max-width:76ch}.index{padding-inline-start:0}.index ol{margin-top:.7rem}.section+.section{margin-top:1rem}}
+@media(max-width:470px){body[data-edition] .hero{margin-block-start:.7rem}.shortcuts a{padding:.3rem .6rem;font-size:.81rem}.brand{gap:.3rem;font-size:.84rem}.topbar .docnav summary{font-size:.77rem;padding-inline:.15rem}.topbar nav>a{padding-inline:.25rem}.index summary{padding:.6rem .1rem}.rows tr:not(:last-child)>td{padding-bottom:.8rem}}
+}
+@media print{.drill summary::after{display:none}.docnote{display:block}.talk,.guidecard{break-inside:avoid}}
+</style><style id="reader-motion">
+@media screen {
+body[data-edition] .hero{background:linear-gradient(115deg,var(--light) 0%,var(--surface) 44%);box-shadow:0 2px 6px #18372a07}
+.hero h1{letter-spacing:normal}.drill[open]{box-shadow:0 3px 12px #20352d09}
+.result-list mark{background:var(--light);color:var(--accent);border-radius:.23em;font-weight:750;padding-inline:.1em}
+.result-list a:focus-visible,.docnav a:focus-visible,.drill summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.docnav>div{max-height:min(65vh,23rem);overflow:auto}.drill-body:focus,.reader :is(p,span,article):focus[tabindex="-1"]{outline-offset:3px}
+}
+@keyframes reveal-reader{from{opacity:.35;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@keyframes enter-heading{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+.hero{animation:enter-heading .25s ease-out both}
+.docnav[open]>div,.docnote[open]>p,.index details[open]>ol,.drill[open]>.drill-body,#hits:not([hidden]){animation:reveal-reader .17s ease-out}
+.drill summary::after{transition:transform .16s ease,color .16s ease;content:'+'}
+.drill[open] summary::after{content:'+';transform:rotate(45deg)}
+.shortcuts a,.button,.index a,.docnav a,.drill summary{transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+}
+@media print{.hero,.docnav,.drill-body,.index ol{animation:none!important}}
+</style><style id="reading-palettes">
+@media screen{
+body[data-palette="jade"]{--paper:#edf4ef;--surface:#fbfdf9;--ink:#163c34;--text:#263f36;--muted:#476353;--accent:#176353;--light:#deeee3;--line:#c5dace}
+body[data-palette="honey"]{--paper:#f6f0e5;--surface:#fffdf6;--ink:#422e22;--text:#473b30;--muted:#6d5943;--accent:#804518;--light:#f5e6cf;--line:#dfd1bd}
+body[data-palette="indigo"]{--paper:#eef0f8;--surface:#fdfdff;--ink:#272d4d;--text:#363d51;--muted:#555c77;--accent:#4b4d86;--light:#e6e8f6;--line:#cdd2e4}
+body[data-palette] .topbar,body[data-palette] .docnav>div,body[data-palette] .search input,body[data-palette] .shortcuts select{background:var(--surface);color:var(--ink)}
+.search-heading{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap;margin-bottom:.3rem}
+.palette-control{display:flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.8rem}
+.search .palette-control label{margin:0;font:inherit}.palette-control select{font:inherit;border:1px solid var(--line);border-radius:.5rem;padding:.3rem;color:var(--ink);background:var(--surface)}
+}
+</style><style id="document-rail-style">
+@media screen{
+.topbar .frame{display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;min-height:3.55rem;gap:.65rem}
+.topbar .brand{flex:none;padding-inline-end:.65rem;border-inline-end:1px solid var(--line);font-size:.9rem;white-space:nowrap}
+.topbar .brand .glyph{background:var(--accent);color:white;border-radius:.58rem;width:2rem;height:2rem}
+.topbar nav.docrail{display:flex;flex:1 1 0;min-width:0;gap:.18rem;align-items:center;flex-wrap:nowrap;justify-content:flex-start}
+.docrail .rail-track{display:flex;min-width:0;max-width:100%;align-items:center;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;gap:.15rem;padding:.18rem;scroll-padding-inline:.2rem}
+.rail-track::-webkit-scrollbar{display:none}
+.topbar .rail-track a,.rail-arrow{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:.32rem;white-space:nowrap;min-height:2.55rem;padding:.32rem .55rem;border-radius:.58rem;font-weight:650;font-size:.83rem;color:var(--muted)}
+.topbar .rail-track a[aria-current=page]{background:var(--light);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.rail-track a:nth-last-child(2){margin-inline-start:.35rem;border-inline-start:1px solid var(--line)}
+.rail-arrow{background:transparent;border:1px solid var(--line);color:var(--accent);width:2.3rem;cursor:pointer}
+.rail-arrow:disabled{opacity:.35;cursor:default}.docrail svg{display:block;width:1.13rem;height:1.13rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.docrail :focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(max-width:780px){.topbar .frame{width:calc(100% - .8rem);min-height:3.3rem;gap:.3rem}.topbar .brand{padding-inline-end:.35rem}.topbar .brand .brand-name{display:none}.topbar .rail-track a{padding:.32rem .48rem}.rail-arrow{width:2rem}}
+}
+</style><style id="palette-studio">@media screen{
+body[data-palette="sea"]{--paper:#edf6f6;--surface:#fcffff;--ink:#123a43;--text:#24414a;--muted:#47646c;--accent:#006576;--light:#dff0ef;--line:#bddadd}
+body[data-palette="rose"]{--paper:#faf0f3;--surface:#fffcfd;--ink:#492838;--text:#523845;--muted:#755464;--accent:#933953;--light:#f4e3e9;--line:#e6cbd5}
+body[data-palette="lilac"]{--paper:#f5f1f8;--surface:#fffdfd;--ink:#392d46;--text:#493c51;--muted:#695874;--accent:#70518a;--light:#eee4f6;--line:#dbcce6}
+body[data-palette="night"]{--paper:#111c28;--surface:#192837;--ink:#edf6ff;--text:#d8e5ef;--muted:#aebfce;--accent:#92cbe6;--light:#253c50;--line:#405468}
+body[data-palette="forest"]{--paper:#101e19;--surface:#192b23;--ink:#edf7ec;--text:#dae8de;--muted:#aec4b4;--accent:#8ed2ad;--light:#283f32;--line:#405b4b}
+body[data-palette="original"]{--companion:#b3aa80}
+body[data-palette="jade"]{--companion:#d5a45b}
+body[data-palette="honey"]{--companion:#8c9e79}
+body[data-palette="indigo"]{--companion:#ba8ca5}
+body[data-palette="sea"]{--companion:#ca995e}
+body[data-palette="rose"]{--companion:#949567}
+body[data-palette="lilac"]{--companion:#9aa96d}
+body[data-palette="night"]{--companion:#dea57e}
+body[data-palette="forest"]{--companion:#d9b776}
+body:is([data-palette=night],[data-palette=forest]){color-scheme:dark}
+body:is([data-palette=night],[data-palette=forest]) .glyph{color:var(--paper)}
+.search input::placeholder{color:var(--muted)}.button,.practice select{border-color:var(--line)}.practice select{background:var(--surface);color:var(--text)}
+body[data-edition] .hero{background:radial-gradient(ellipse at 0% 100%,color-mix(in srgb,var(--companion) 15%,transparent),transparent 58%),linear-gradient(110deg,var(--light),var(--surface) 75%);isolation:isolate}
+.hero::after{content:"";position:absolute;inset-inline-end:0;inset-block:0;width:clamp(3rem,12%,9rem);pointer-events:none;z-index:-1;opacity:.33;background:repeating-linear-gradient(55deg,transparent 0 10px,color-mix(in srgb,var(--companion) 30%,transparent) 10px 11px);mask-image:linear-gradient(90deg,black,transparent)}
+.palette-picker{position:relative;color:var(--ink)}.palette-picker summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:2rem;background:var(--surface);padding:.35rem .7rem;font-size:.81rem;color:var(--text)}.palette-picker summary::-webkit-details-marker{display:none}.palette-picker summary::after{content:"⌄";color:var(--muted)}
+.palette-sheet{position:absolute;inset-inline-end:0;top:calc(100% + .35rem);z-index:3;width:min(19.5rem,calc(100vw - 2.2rem));background:var(--surface);border:1px solid var(--line);border-radius:.8rem;box-shadow:0 .5rem 1.8rem #12221f22;padding:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.2rem}
+.search .palette-choice{display:flex;align-items:center;gap:.45rem;position:relative;padding:.52rem .48rem;border-radius:.45rem;font-size:.82rem;color:var(--text);margin:0;cursor:pointer;font-weight:500}
+.palette-choice input{position:absolute;width:1px;height:1px;min-height:0;opacity:0;pointer-events:none}.palette-choice:has(:checked){background:var(--light);font-weight:760;color:var(--accent)}.palette-choice:has(:checked)::after{content:"✓";margin-inline-start:auto}.palette-choice:focus-within{outline:2px solid var(--accent);outline-offset:-2px}.palette-choice:hover{background:var(--light)}
+.tones{display:inline-flex;direction:ltr;gap:2px;flex:none}.tones i{width:.55rem;height:.85rem;border-radius:3px;background:var(--spot,var(--accent));border:1px solid #7774}.tones i+i{background:var(--trim,var(--companion))}
+}</style><script>try{if(!(+localStorage.getItem('persa-auth-until')>Date.now()))document.documentElement.classList.add('locked')}catch(e){document.documentElement.classList.add('locked')}</script><style id="gate-css">
+html.locked body>*:not(#gate){visibility:hidden}html.locked{overflow:hidden}
+#gate{display:none}html.locked #gate{display:grid}
+#gate{position:fixed;inset:0;z-index:100;place-items:center;padding:1rem;background:radial-gradient(ellipse at 20% 110%,#1f5e4f,transparent 55%),#0a2420;font-family:Vazirmatn,Tahoma,sans-serif}
+#gate form{width:min(23rem,100%);background:#f8fbf7;border-radius:1.2rem;padding:1.8rem 1.5rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#142e2a}
+#gate .g-logo{display:grid;place-items:center;width:3.4rem;height:3.4rem;margin:0 auto .7rem;border-radius:1rem;background:linear-gradient(145deg,#157a63,#0c4034);color:#fff;font-size:1.9rem;font-weight:800;padding-bottom:.4rem}
+#gate h1{font-size:1.25rem;margin:.1rem 0 .2rem;color:#142e2a}#gate p{margin:.1rem 0 1rem;color:#4b625b;font-size:.9rem}
+#gate input{width:100%;text-align:center;letter-spacing:.5em;font-size:1.4rem;padding:.6rem;border:1px solid #aebfb7;border-radius:.7rem;background:#fff;color:#142e2a}
+#gate input:focus{outline:3px solid #c98a2b;outline-offset:2px}
+#gate button{margin-top:.8rem;width:100%;padding:.65rem;border:0;border-radius:.7rem;background:#0f5245;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+#gate .g-err{min-height:1.4rem;margin:.5rem 0 0;color:#b3402a;font-size:.85rem}
+#gate form.shake{animation:sh .35s}@keyframes sh{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style><link rel="stylesheet" href="p11.css"></head>
+<body id="top" data-doc="book" data-edition="book"><div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title"><form id="g-form" autocomplete="off"><div class="g-logo" aria-hidden="true">پ</div><h1 id="g-title">پرسا · راهنمای مناظره</h1><p>رمز را بنویس تا وارد شوی.</p><input id="g-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="رمز ورود" maxlength="32" autofocus><div class="g-err" id="g-err" role="alert"></div><button type="submit">ورود</button></form></div>
+<script>(()=>{const H='3df9083769048a26f9dc22b01e05b712e7f738b670708de1d7bbde56a4875aef';const f=document.getElementById('g-form'),i=document.getElementById('g-pass'),e=document.getElementById('g-err');const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');f.addEventListener('submit',async ev=>{ev.preventDefault();let ok=false;try{ok=(await sha(i.value.trim()))===H}catch(x){ok=i.value.trim()==='4042'}if(ok){try{localStorage.setItem('persa-auth-until',String(Date.now()+7*864e5))}catch(x){}document.documentElement.classList.remove('locked')}else{e.textContent='رمز درست نیست؛ یک بار دیگر امتحان کن.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}});if(document.documentElement.classList.contains('locked'))setTimeout(()=>i.focus(),50)})();</script>
+<a href="#content" class="skip">رفتن به متن</a>
+<header class="topbar"><div class="frame"><a class="brand" href="#top" aria-label="پرسا، ابتدای صفحه"><span class="glyph" aria-hidden="true">پ</span><span class="brand-name">پرسا · گزارهٔ ۱۱</span></a><nav class="docrail" aria-label="پروندهٔ مناظره"><button type="button" class="rail-arrow" aria-controls="document-strip" aria-label="حرکت به راست" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button><div class="rail-track" id="document-strip"><a href="guide.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1z M12 6v14"/></svg><span>کتابچه</span></a><a href="scenario.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h13v9H8l-4 3v-3H3z M9 16v2h7l4 3v-3h1V9h-2"/></svg><span>سناریوی تمرین</span></a><a href="cards.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h13v13H6z M3 8v12h12 M9 8h7 M9 11h5"/></svg><span>۱۴ کارت استدلال</span></a><a href="cross.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h15v11h-7l-4 4v-4H3z M8 9h5 M8 12h3"/></svg><span>۲۲ پرسش متقابل</span></a><a href="qa.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h17v16H3z M7 8h1 M11 8h5 M7 12h1 M11 12h5 M7 16h1 M11 16h5"/></svg><span>۱۲۰ پرسش و پاسخ</span></a><a href="#index"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2 M9 6h11 M4 12h2 M9 12h11 M4 18h2 M9 18h11"/></svg><span>فهرست</span></a><a href="#content"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h6"/></svg><span>متن کامل</span></a></div><button type="button" class="rail-arrow" aria-controls="document-strip" aria-label="حرکت به چپ" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button></nav><div class="px-tools"><button type="button" class="px-btn" data-search-open aria-label="جست‌وجو در همهٔ گزاره‌ها" title="جست‌وجو در همه‌جا (Ctrl+K)">⌕</button><a class="px-btn" href="../" aria-label="فهرست گزاره‌ها" title="برگشت به فهرست گزاره‌ها">⌂</a></div></div></header>
+<main class="frame">
+<header class="hero"><h1 id="text-002" data-source="text-002">کتابچه آموزشی مشترک گزاره یازدهم</h1><details class="docnote"><summary>دربارهٔ این سند</summary><p id="text-001" data-source="text-001" class="hero-brand">پرسا | PORSA</p><p id="text-003" data-source="text-003" class="hero-sub">از فهم مسئله تا دفاع علمی</p><p id="text-004" data-source="text-004" class="hero-sub">فناوری و جدایی عاطفی در خانواده</p><p id="text-005" data-source="text-005" class="hero-meta">نسخه ۴.۰ • بازبینی نهایی برای مطالعه و تمرین تیم • ۲ دسامبر ۲۰۲۶</p></details></header>
+<nav class="shortcuts" aria-label="دسترسی سریع"><a href="#chapter-03">نظریه‌ها</a><a href="#chapter-05">شاهد اصلی موافق</a><a href="#chapter-10">شواهد ایران</a><a href="#appendix-3">منابع</a></nav><form id="search" class="search" role="search" aria-label="جست‌وجوی متن" hidden>
+<div class="search-heading"><label for="query">جست‌وجو در متن</label><details class="palette-picker"><summary aria-label="انتخاب رنگ‌بندی"><span class="tones" aria-hidden="true"><i></i><i></i></span><span id="palette-name">رنگ سند</span></summary><div class="palette-sheet" role="radiogroup" aria-label="رنگ‌بندی صفحه"><label class="palette-choice" style="--spot:var(--edition-accent);--trim:#b3aa80"><input type="radio" name="palette" value="original" checked><span class="tones" aria-hidden="true"><i></i><i></i></span><span>رنگ سند</span></label><label class="palette-choice" style="--spot:#176353;--trim:#d5a45b"><input type="radio" name="palette" value="jade"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>سبز یشمی</span></label><label class="palette-choice" style="--spot:#804518;--trim:#8c9e79"><input type="radio" name="palette" value="honey"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>کهربایی</span></label><label class="palette-choice" style="--spot:#4b4d86;--trim:#ba8ca5"><input type="radio" name="palette" value="indigo"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>نیلی</span></label><label class="palette-choice" style="--spot:#006576;--trim:#ca995e"><input type="radio" name="palette" value="sea"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>فیروزه‌ای</span></label><label class="palette-choice" style="--spot:#933953;--trim:#949567"><input type="radio" name="palette" value="rose"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>اناری</span></label><label class="palette-choice" style="--spot:#70518a;--trim:#9aa96d"><input type="radio" name="palette" value="lilac"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>یاسی</span></label><label class="palette-choice" style="--spot:#92cbe6;--trim:#dea57e"><input type="radio" name="palette" value="night"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>آبی شب</span></label><label class="palette-choice" style="--spot:#8ed2ad;--trim:#d9b776"><input type="radio" name="palette" value="forest"><span class="tones" aria-hidden="true"><i></i><i></i></span><span>جنگل شب</span></label></div></details></div>
+<div class="search-row"><input id="query" type="search" placeholder="مثلاً منبع ۲ یا «جدایی عاطفی»" autocomplete="off">
+<button class="button" type="button" id="clear" disabled>پاک کردن</button></div>
+<p class="result-status" id="status" role="status" hidden></p>
+<ol id="hits" class="result-list" hidden></ol><button class="button" type="button" id="more" hidden>نتیجه‌های بیشتر</button>
+</form>
+<div class="layout">
+<nav class="index" id="index" aria-label="فهرست سند"><details open><summary>فهرست مطالب</summary><ol><li><a href="#workshop">میز دفاع تیم مخالف</a></li>
+<li><a href="#statement">گزاره رسمی و موضع تیم</a></li>
+<li><a href="#study-map">نقشه مسیر مطالعه</a></li>
+<li><a href="#chapter-01"><span class="number">۰۱</span>پیش از هر استدلال، بدانیم ادعای دقیق چیست</a></li>
+<li><a href="#chapter-02"><span class="number">۰۲</span>جدایی عاطفی چیست و چه چیزی نیست؟</a></li>
+<li><a href="#chapter-03"><span class="number">۰۳</span>چرا فناوری هم می‌تواند پیونددهنده باشد و هم مزاحم؟</a></li>
+<li><a href="#chapter-04"><span class="number">۰۴</span>چگونه شواهد را بخوانیم و گرفتار عدد نشویم؟</a></li>
+<li><a href="#chapter-05"><span class="number">۰۵</span>قوی‌ترین شواهد موافق: آسیب‌های واقعی را جدی بگیریم</a></li>
+<li><a href="#chapter-06"><span class="number">۰۶</span>آیا حضور گوشی به‌خودی‌خود روابط را تضعیف می‌کند؟</a></li>
+<li><a href="#chapter-07"><span class="number">۰۷</span>شواهد طولی و مسئله جهت علیت</a></li>
+<li><a href="#chapter-08"><span class="number">۰۸</span>زمینه استفاده و ظرفیت حفظ روابط</a></li>
+<li><a href="#chapter-09"><span class="number">۰۹</span>بحران جمعیتی: تاریخ چه می‌گوید؟</a></li>
+<li><a href="#chapter-10"><span class="number">۱۰</span>خانواده ایرانی: شواهد و حدود تعمیم</a></li>
+<li><a href="#chapter-11"><span class="number">۱۱</span>مدل علمی پرسا و راهکارهای متناسب</a></li>
+<li><a href="#chapter-12"><span class="number">۱۲</span>از شواهد به استدلال قابل دفاع</a></li>
+<li><a href="#appendix-1">پیوست اول | میزگرد تحلیلی و نقد خصمانه</a></li>
+<li><a href="#appendix-2">پیوست دوم | دفتر کنترل هدفمند منابع</a></li>
+<li><a href="#appendix-3">پیوست سوم | منابع بانک شواهد و حدود استناد</a></li>
+</ol></details></nav>
+<div class="reader" id="content"><section class="section workshop" id="workshop"><header><h2>میز دفاع تیم مخالف</h2></header><div class="guidegrid"><article class="guidecard" data-guide id="guide-1"><h3>دفاع در یک دقیقه</h3><p>اگر وسط گفت‌وگو گوشی‌ام را نگاه کنم و شما احساس کنید شنیده نشده‌اید، این آسیب واقعی است. اختلاف ما از جایی شروع می‌شود که از این تجربه به حکمی دربارهٔ خانواده‌های امروز می‌رسیم. برای این گذار باید بدانیم چند خانواده، برای چه مدتی و با چه شدتی این وضعیت را تجربه می‌کنند. حتی اگر وقفهٔ گوشی بخشی از علت باشد، هنوز باید نشان داد که تغییرات فناوری چگونه به افزایش این پیامد انجامیده است.</p><footer>متن پیشنهادی افتتاحیه</footer></article><article class="guidecard" data-guide id="guide-2"><h3>وقتی حریف قوی‌ترین شاهدش را می‌آورد</h3><p>احتمالاً حریف چند نوع شاهد را کنار هم می‌گذارد. برای هر کدام یک کار مشخص در نظر بگیرید. فراتحلیل فابینگ می‌تواند دربارهٔ همراهی بی‌توجهی با رضایت زوج‌ها حرف بزند. دفترچهٔ روزانه می‌تواند روزهای متفاوت همان رابطه را مقایسه کند. سپس بپرسید کدام داده دوام فاصلهٔ عاطفی و گستردگی آن را می‌سنجد. لازم نیست حریف همهٔ این کارها را با یک مقاله انجام دهد.</p><footer><a href="#ref-R002">فراتحلیل فابینگ</a> · <a href="#ref-R004">دفترچهٔ روزانه</a></footer></article><article class="guidecard" data-guide id="guide-3"><h3>سه حلقهٔ ادعا را از هم باز کنید</h3><p>۱. مواجهه چه بود؟ سرعت تغییر فناوری، تعداد وقفه‌ها و مدت استفاده سه اندازه‌گیری متفاوت‌اند. ۲. پیامد چه بود؟ افت رضایت یک روز با کناره‌گیری عاطفی مداوم فرق دارد. ۳. نتیجه دربارهٔ کیست؟ از زوج‌های شرکت‌کننده تا خانواده‌های یک کشور، جمعیت عوض می‌شود. در هر نوبت فقط حلقه‌ای را بپرسید که حریف برای آن شاهد نداده است.</p><footer><a href="#chapter-01">تحلیل گزاره</a> · <a href="#chapter-10">حدود تعمیم به ایران</a></footer></article><article class="guidecard" data-guide id="guide-4"><h3>جابه‌جایی توجه | شام خانوادگی</h3><p>فرض کنید اعلان‌های کاری چند بار روایت فرزند را قطع می‌کنند. این دیدگاه پیش‌بینی می‌کند که با تعداد وقفه‌های بیشتر، فرصت شنیدن و پاسخ دادن کمتر شود. سؤال دقیق این است که آیا در وعده‌های مشابه همان خانواده، با وقفهٔ کمتر کیفیت گفت‌وگو بهتر است؟ یک شب پرتنش می‌تواند هم مراجعه به گوشی و هم کیفیت گفت‌وگو را تغییر دهد.</p><footer><a href="#chapter-03">چارچوب نظری</a> · <a href="#ref-R004">شاهد مرتبط</a></footer></article><article class="guidecard" data-guide id="guide-5"><h3>تقویت ارتباط | خانوادهٔ دور از هم</h3><p>اگر فرزند برای کار مهاجرت کرده باشد، تماس تصویری ممکن است فرصتی تازه برای شنیدن صدای او بسازد. مقایسهٔ مناسب، هفته‌های مشابهی است که تماس ممکن بوده یا نبوده است. برای دفاع روی کیفیت و تداوم حمایت دست بگذارید. تعداد تماس‌ها به‌تنهایی میزان صمیمیت را نشان نمی‌دهد.</p><footer><a href="#chapter-08">شواهد ارتباط از راه دور</a></footer></article><article class="guidecard" data-guide id="guide-6"><h3>بازخورد دوسویه | تنش پیش از وقفه</h3><p>ممکن است والد پس از یک تعارض به گوشی پناه ببرد و همین وقفه گفت‌وگوی بعدی را دشوارتر کند. از حریف بپرسید تنش پیشین چه زمانی سنجیده شده است. اگر هر دو مسیر برقرار باشند، سهم فناوری همچنان قابل بررسی است. تیم مخالف برای دفاع به حذف کامل این سهم نیاز ندارد.</p><footer><a href="#ref-R019">مطالعهٔ مرتبط با مسیر دوسویه</a></footer></article><article class="guidecard" data-guide id="guide-7"><h3>شرط تغییر موضع را از پیش بگویید</h3><p>اگر داده‌های قابل مقایسه در چند مقطع، افزایش پایدار گسست عاطفی را در جمعیتی مشخص نشان دهند و پژوهش‌های مکمل بخشی از آن افزایش را به تغییرات فناوری پیوند دهند، ادعای موافق پشتوانهٔ بیشتری پیدا می‌کند. اگر این الگو فقط در یک زیرگروه دیده شود، نتیجه را برای همان گروه بپذیرید.</p><footer><a href="#chapter-12">ساختن پاسخ نهایی</a></footer></article></div></section>
+<section class="section" id="statement" aria-labelledby="text-006"><header><h2 id="text-006" data-source="text-006">گزاره رسمی و موضع تیم</h2></header>
+<h3 id="text-007" data-source="text-007">«پیشرفت سریع فناوری، خانواده‌های امروزی را با بحران جدایی عاطفی مواجه کرده است.»</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-008" data-source="text-008">موضع تیم پرسا</p></th><td><p id="text-009" data-source="text-009">مخالف گزاره در صورت‌بندی فعلی؛ نه مخالف پذیرش آسیب‌های واقعی فناوری.</p></td></tr>
+</tbody></table>
+<h3 id="text-010" data-source="text-010">این کتابچه برای چه نوشته شده است؟</h3>
+<p id="text-011" data-source="text-011">قرار است هر چهار عضو تیم بتوانند مسئله را از ابتدا بفهمند، پژوهش‌ها را درست بخوانند، استدلال طرف مقابل را در قوی‌ترین صورت آن بازسازی کنند و با زبان خودشان پاسخ دهند. هدف، حفظ کردن چند عدد یا انکار تجربه‌های ناخوشایند خانواده‌ها نیست.</p>
+<h3 id="text-012" data-source="text-012">حدود علمی نسخه حاضر</h3>
+<p id="text-013" data-source="text-013">این کتابچه سنتز آموزشی بانک ۳۴ انتشار، آخرین ممیزی Codex (۱۱ ارزیابی تکمیل‌شده در دامنه ثبت‌شده)، گزارش مستقل ۱۳ منبع Claude و گزارش تطبیقی دو داوری است. ۲۷ PDF با هویت متمایز دریافت شده‌اند؛ <a href="#ref-R031" class="study-token"><bdi dir="ltr">R031</bdi></a> تنها صفحه اول و <a href="#ref-R028" class="study-token"><bdi dir="ltr">R028</bdi></a> متن تلفیقی رساله است. موارد منتخب در اصل فایل‌های بازیابی‌شده بازبینی شده‌اند. همه متن‌ها، مکمل‌ها، هم‌پوشانی‌ها و خطر سوگیری تکمیل نشده‌اند. این سند مرور نظام‌مند جدید، ارزیابی GRADE یا داوری مستقل انسانی نیست. «نهایی» در نام فایل به نسخه آموزشی تیم اشاره دارد، نه خاتمه ممیزی علمی.</p>
+</section>
+<section class="section" id="study-map" aria-labelledby="text-014"><header><h2 id="text-014" data-source="text-014">نقشه مسیر مطالعه</h2></header>
+<div class="study-map"><a href="#chapter-01"><span id="text-015" data-source="text-015">01 | پیش از هر استدلال، بدانیم ادعای دقیق چیست</span></a></div>
+<div class="study-map"><a href="#chapter-02"><span id="text-016" data-source="text-016">02 | جدایی عاطفی چیست و چه چیزی نیست؟</span></a></div>
+<div class="study-map"><a href="#chapter-03"><span id="text-017" data-source="text-017">03 | چرا فناوری هم می‌تواند پیونددهنده باشد و هم مزاحم؟</span></a></div>
+<div class="study-map"><a href="#chapter-04"><span id="text-018" data-source="text-018">04 | چگونه شواهد را بخوانیم و گرفتار عدد نشویم؟</span></a></div>
+<div class="study-map"><a href="#chapter-05"><span id="text-019" data-source="text-019">05 | قوی‌ترین شواهد موافق: آسیب‌های واقعی را جدی بگیریم</span></a></div>
+<div class="study-map"><a href="#chapter-06"><span id="text-020" data-source="text-020">06 | آیا حضور گوشی به‌خودی‌خود روابط را تضعیف می‌کند؟</span></a></div>
+<div class="study-map"><a href="#chapter-07"><span id="text-021" data-source="text-021">07 | شواهد طولی و مسئله جهت علیت</span></a></div>
+<div class="study-map"><a href="#chapter-08"><span id="text-022" data-source="text-022">08 | زمینه استفاده و ظرفیت حفظ روابط</span></a></div>
+<div class="study-map"><a href="#chapter-09"><span id="text-023" data-source="text-023">09 | بحران جمعیتی: تاریخ چه می‌گوید؟</span></a></div>
+<div class="study-map"><a href="#chapter-10"><span id="text-024" data-source="text-024">10 | خانواده ایرانی: شواهد و حدود تعمیم</span></a></div>
+<div class="study-map"><a href="#chapter-11"><span id="text-025" data-source="text-025">11 | مدل علمی پرسا و راهکارهای متناسب</span></a></div>
+<div class="study-map"><a href="#chapter-12"><span id="text-026" data-source="text-026">12 | از شواهد به استدلال قابل دفاع</span></a></div>
+<h3 id="text-027" data-source="text-027">قرارداد ارجاع</h3>
+<p id="text-028" data-source="text-028">شناسه‌های R همان شناسه‌های ثابت بانک P11 هستند. «بانک» به فایل JSON بازیابی‌شده و «داوری مستقل» به گزارش ۲۳صفحه‌ای Claude اشاره دارد. در متن، شماره صفحه داوری مستقل با شماره صفحه PDF مقاله اصلی اشتباه نشود. مثال‌های آموزشی و مدل پیشنهادی پرسا یافته تجربی مستقل نیستند.</p>
+<p id="text-029" data-source="text-029">پیوست‌ها شامل میزگرد تحلیلی، دفتر کنترل هدفمند و فهرست منابع است. میزگرد شبیه‌سازی تحلیلی است، نه جلسه واقعی یا نقل‌قول پژوهشگران. شناسه‌های R ثابت مانده‌اند.</p>
+</section>
+<section class="section" id="chapter-01" aria-labelledby="text-031"><header><span id="text-030" data-source="text-030" class="badge">01</span><h2 id="text-031" data-source="text-031">پیش از هر استدلال، بدانیم ادعای دقیق چیست</h2></header><aside class="talk" data-guide id="spoken-1"><strong>اگر داور پرسید «بالاخره گوشی آسیب می‌زند؟»</strong><p>بله، ممکن است. وقتی کسی وسط یک حرف مهم مدام سراغ گوشی می‌رود، طرف مقابل ممکن است احساس کند شنیده نمی‌شود. اختلاف ما سر قدم بعدی است. از کجا می‌دانیم این اتفاق آن‌قدر ماندگار و گسترده شده که بشود از بحران خانواده‌ها حرف زد؟</p></aside>
+<p id="text-032" data-source="text-032">تصور کنیم خانواده‌ای دور میز شام نشسته است و هرکس به صفحه گوشی خودش نگاه می‌کند. آیا این صحنه می‌تواند نگران‌کننده باشد؟ بله. اما از همین صحنه نمی‌توان نتیجه گرفت که پیشرفت سریع فناوری، خانواده‌های امروزی را با بحران جدایی عاطفی مواجه کرده است. تجربه فردی، نشان‌دهنده امکان آسیب است؛ برای ادعای جمعیتی باید شواهد متناسب با آن داشته باشیم.</p>
+<p id="text-033" data-source="text-033">گزاره سه جزء دارد: مواجهه (پیشرفت سریع فناوری)، پیامد (جدایی عاطفی در خانواده) و گستره یا شدت (بحران). فعل «مواجه کرده است» رابطه علّی را مطرح می‌کند. ما قرار نیست برای نقد گزاره از حریف بخواهیم ثابت کند همه خانواده‌ها آسیب دیده‌اند یا فناوری تنها علت است؛ چنین خواسته‌ای تحریف ادعای او خواهد بود. حتی اگر فناوری یکی از علل باشد، باید نشان داده شود سهم آن در بحران ادعایی معنادار و از نظر اجتماعی مهم است.</p>
+<p id="text-034" data-source="text-034">داوری مستقل ۱۳ منبع گزارش کرده است که هیچ‌یک از آنها هر سه جزء را همزمان نسنجیده است. این یک محدودیت در مجموعه بررسی‌شده است، نه حکم درباره تمام علم. برای دفاع، باید نشان دهیم کدام بخش از گزاره پشتیبانی دارد، کدام بخش غیرمستقیم است و کدام بخش هنوز نامعین مانده است.</p>
+<h3 id="text-035" data-source="text-035">از کدام ادعا دفاع می‌کنیم؟</h3>
+<p id="text-036" data-source="text-036">در مناظره سه موضع را از هم جدا کنیم: اول، اینکه فناوری هیچ آسیبی ندارد؛ دوم، اینکه برخی کاربردهای فناوری می‌توانند به روابط صدمه بزنند؛ سوم، اینکه شتاب پیشرفت فناوری علت یک بحران خانوادگی است. ما موضع اول را اتخاذ نمی‌کنیم و برای پذیرش موضع دوم مانعی نداریم. اختلاف اصلی بر سر موضع سوم است. حتی اگر حریف نشان دهد رفتار مزاحم در حضور شریک با رضایت کمتر همراه است، هنوز باید توضیح دهد چگونه از یک رفتار مشخص به سرعت پیشرفت فناوری و از افت رضایت به بحران جدایی عاطفی می‌رسد.</p>
+<h3 id="text-037" data-source="text-037">بار اثبات و حدود مخالفت</h3>
+<p id="text-038" data-source="text-038">اگر حریف بگوید «فناوری تنها عامل نیست»، پاسخ مناسب پذیرش امکان چندعلتی بودن مسئله است. نیازی نیست یک علت همه تغییرات را توضیح دهد؛ اما لازم است سهم آن با شواهد مناسب احراز شود. ما نیز اگر مدعی شویم فناوری در مجموع روابط را بهتر کرده است، بار اثبات همین ادعا را داریم. دفاع علمی ما محدودتر است: شواهدی که تاکنون بررسی کرده‌ایم برای نتیجه‌گیری فراگیر و علّی گزاره کافی نیستند.</p>
+<h3 id="text-039" data-source="text-039">تمرین برای اعضای تیم</h3>
+<p id="text-040" data-source="text-040">فرض کنید حریف از افزایش تعداد گوشی‌ها و هم‌زمانی آن با افزایش نارضایتی زوجین سخن می‌گوید. پیش از پاسخ بپرسید: سرعت پیشرفت با چه شاخصی تعریف شده؟ نارضایتی با چه ابزاری سنجیده شده؟ داده‌ها مربوط به یک جمعیت و دوره‌اند؟ آیا عوامل دیگری نیز در آن دوره تغییر کرده‌اند؟ این پرسش‌ها راه فرار از بحث نیستند؛ شروط تشخیص اعتبار ادعا هستند.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-041" data-source="text-041">مبنای استناد</p></th><td><p id="text-042" data-source="text-042">داوری مستقل، صص. ۱–۲ و ۲۰–۲۳؛ چارچوب مفهومی بانک P11.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-02" aria-labelledby="text-044"><header><span id="text-043" data-source="text-043" class="badge">02</span><h2 id="text-044" data-source="text-044">جدایی عاطفی چیست و چه چیزی نیست؟</h2></header><aside class="talk" data-guide id="spoken-2"><strong>فاصلهٔ عاطفی در زندگی روزمره چه شکلی دارد؟</strong><p>فرض کنید دو نفر یک شب از هم دلخورند، اما فردا درباره‌اش حرف می‌زنند. حالا زوجی را تصور کنید که ماه‌هاست وقتی یکی کمک می‌خواهد، دیگری کناره می‌گیرد. اگر پژوهش فقط از رضایت دیشب پرسیده، برای داوری دربارهٔ وضعیت دوم هنوز اطلاعات کم داریم.</p></aside>
+<p id="text-045" data-source="text-045">نزدیکی عاطفی به تجربه ارتباط، صمیمیت و امکان پاسخ‌گرفتن از دیگری مربوط است. رضایت رابطه ارزیابی فرد از کیفیت رابطه است؛ حمایت ادراک‌شده برداشت فرد از دسترسی به کمک و پشتیبانی است. کارکرد خانواده، نحوه همکاری و حل مسئله در خانواده را توصیف می‌کند. این سازه‌ها ممکن است با هم مرتبط باشند، اما یکسان نیستند.</p>
+<p id="text-046" data-source="text-046">طلاق عاطفی در مطالعات ایرانی معمولاً درباره زوجین به کار می‌رود. در <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> پرسشنامه چندگویه‌ای و در <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> یک گویه برای سنجش آن به کار رفته است. حتی همین دو ابزار را نمی‌توان بدون بررسی هم‌ارزی، برای برآورد یک شیوع مشترک به کار گرفت. طلاق عاطفی زوجین نیز همه ابعاد جدایی عاطفی در کل خانواده را پوشش نمی‌دهد.</p>
+<p id="text-047" data-source="text-047">هم‌مکانی و زمان مشترک نیز شاخص رفتاری‌اند، نه سنجش مستقیم صمیمیت. ممکن است دو نفر کنار هم باشند و به کار جداگانه بپردازند اما رابطه خوبی داشته باشند؛ ممکن است بدون گوشی در یک اتاق بنشینند و از یکدیگر دور باشند. این مثال‌ها فقط برای روشن کردن تفاوت مفهومی‌اند. برای کاربرد واژه بحران، معیار شدت، تداوم، گستردگی و اختلال عملکرد لازم است؛ معیار واحد و آستانه‌ای که تمام منابع بسته به آن متعهد باشند، گزارش نشده است.</p>
+<h3 id="text-048" data-source="text-048">جدایی عاطفی را چگونه عملیاتی کنیم؟</h3>
+<p id="text-049" data-source="text-049">برای طراحی پژوهش فرضی خودمان می‌توانیم جدایی عاطفی خانوادگی را کاهش پایدار احساس نزدیکی، پاسخ‌دهی متقابل و مشارکت عاطفی بدانیم که در عملکرد رابطه اختلال ایجاد می‌کند. این یک تعریف عملیاتی پیشنهادی پرساست، نه تشخیص بالینی معتبر یا تعریف پذیرفته‌شده همه پژوهشگران. باید مشخص کنیم گزارش کدام عضو خانواده، درباره کدام رابطه، در چه بازه زمانی و با چه حد برشی معیار قرار می‌گیرد. یک نوجوان ممکن است از تعارض با پدر سخن بگوید و همچنان از مادر حمایت عاطفی زیادی دریافت کند؛ بنابراین میانگین یک خانواده می‌تواند تفاوت‌های مهم درون آن را پنهان کند.</p>
+<h3 id="text-050" data-source="text-050">چرا سنجش معتبر تعیین‌کننده است؟</h3>
+<p id="text-051" data-source="text-051">برای سنجش یک سازه، صرف پرسیدن چند سؤال کافی نیست. روایی سازه یعنی ابزار تا چه حد همان مفهوم مدنظر را اندازه می‌گیرد؛ پایایی به سازگاری اندازه‌گیری مربوط است. حتی یک ابزار پایا ممکن است به جای گسست عاطفی، صرفاً فراوانی رفتار با گوشی را بسنجد. مطالعه <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> به ما فرصت می‌دهد درباره روان‌سنجی فابینگ بحث کنیم، اما از آن نمی‌توان نتیجه گرفت مقیاس فابینگ ابزار تشخیص بحران خانواده است.</p>
+<h3 id="text-052" data-source="text-052">نکته مناظره</h3>
+<p id="text-053" data-source="text-053">اگر حریف به کاهش گفت‌وگو، کاهش رضایت یا افزایش تنهایی استناد کرد، ابتدا جهت یافته را بپذیریم و بعد بپرسیم: چه شواهدی نشان می‌دهد این متغیر نماینده معتبر جدایی عاطفی پایدار در سطح کل خانواده است؟ این پرسش ارزش شاخص را انکار نمی‌کند؛ فقط حد استنتاج از آن را مشخص می‌کند.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-054" data-source="text-054">مبنای استناد</p></th><td><p id="text-055" data-source="text-055"><a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a> ،<a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> ،<a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> ،<a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> ،<a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a>؛ داوری مستقل، صص. ۱۲–۱۴ و ۲۰.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-03" aria-labelledby="text-057"><header><span id="text-056" data-source="text-056" class="badge">03</span><h2 id="text-057" data-source="text-057">چرا فناوری هم می‌تواند پیونددهنده باشد و هم مزاحم؟</h2></header><aside class="talk" data-guide id="spoken-3"><strong>دو کاربردِ یک گوشی را کنار هم بگذارید</strong><p>وسط درد دل خواهرم، پیام کاری می‌خوانم و رشتهٔ حرفش را گم می‌کنم. فردا همان خواهر از شهر دیگری تماس می‌گیرد تا دربارهٔ نگرانی‌اش حرف بزند. در هر دو صحنه گوشی حضور دارد. برای فهم اثر آن باید بپرسیم کدام گفت‌وگو را قطع کرد یا کدام گفت‌وگو را ممکن کرد.</p></aside>
+<p id="text-058" data-source="text-058">در فابینگ شریک (Partner Phubbing)، استفاده از گوشی در حضور شریک به تجربه نادیده‌گرفته‌شدن یا رفتارهایی که چنین تجربه‌ای را محتمل می‌کنند مربوط است. وقفه‌افکنی فناوری (Technoference) به قطع یا اختلال تعامل بر اثر دستگاه‌ها اشاره دارد. حضور صرف گوشی، مدت کل استفاده و ارتباط دیجیتال با عضو خانواده، مواجهه‌های متفاوتی هستند. <a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> ناهماهنگی تعریف و ابزار در این حوزه را برجسته می‌کند.</p>
+<p id="text-059" data-source="text-059">یک مکالمه تصویری میان مادربزرگ و نوه‌ای که در دو کشور زندگی می‌کنند می‌تواند امکان تماسی را ایجاد کند که در غیاب فناوری فراهم نبود. همان گوشی ممکن است در گفت‌وگوی رو‌در‌رو توجه فرد را منحرف کند. سازوکار احتمالی در حالت اول گسترش دسترسی و در حالت دوم رقابت بر سر توجه است. این دو مسیر با هم تناقض ندارند.</p>
+<p id="text-060" data-source="text-060">مدل آموزشی ما چهار شرط را جدا می‌کند: هدف استفاده، وضعیت هم‌حضوری یا دوری، میزان وقفه در تعامل و کیفیت رابطه پیشین. این مدل فرضیه تفسیری است؛ از آن نمی‌توان ادعا کرد تمام استفاده هدفمند بی‌ضرر است یا همه آثار فناوری فقط به انتخاب فرد وابسته‌اند. طراحی اعلان‌ها، هنجارهای اجتماعی و شرایط کار نیز می‌توانند بر زمینه استفاده اثر بگذارند.</p>
+<h3 id="text-061" data-source="text-061">دو سازوکار رقیب و یک سازوکار دوسویه</h3>
+<p id="text-062" data-source="text-062">فرضیه جابه‌جایی توجه می‌گوید زمان یا توجهی که صرف یک فعالیت دیجیتال می‌شود ممکن است جای تعامل ارزشمند با دیگری را بگیرد. فرضیه تقویت ارتباط بر امکان حفظ تماس و هماهنگی و حمایت از راه دور تکیه دارد. مسیر سوم، بازخورد دوسویه است: تعارض یا استرس می‌تواند احتمال پناه بردن به گوشی را بیشتر کند و وقفه‌های گوشی نیز ممکن است شرایط تعامل را دشوارتر کنند. اینها چارچوب‌های توضیحی‌اند؛ جهت و اندازه هر مسیر باید جداگانه آزموده شود. الگوی دوسویه ثبت‌شده در <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> و نتایج وابسته به زمینه <a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> و <a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> با طرح چنین فرضیه‌هایی سازگار است.</p>
+<h3 id="text-063" data-source="text-063">نقش طراحی فناوری را فراموش نکنیم</h3>
+<p id="text-064" data-source="text-064">دفاع از موضع مخالف به این معنا نیست که مسئولیت همه مشکلات را بر عهده فرد بگذاریم. امکانات طراحی، دسترسی دائم، اعلان‌ها، توقع پاسخ فوری و مرز کار و خانه ممکن است در ایجاد وقفه نقش داشته باشند. در مقابل، ابزارهای کنترل اعلان، ارتباط تصویری یا امکان هماهنگی از راه دور نیز می‌توانند فرصت‌های متفاوتی ایجاد کنند. این مثال‌ها مسیرهای محتمل‌اند؛ بانک فعلی برآورد مستقلی از سهم طراحی محصول در بحران جمعیتی ارائه نمی‌کند.</p>
+<h3 id="text-065" data-source="text-065">نمونه کاربردی</h3>
+<p id="text-066" data-source="text-066">دو والد ممکن است هر روز یک ساعت با گوشی کار کنند؛ یکی در زمان استراحت فردی و دیگری در لحظه‌ای که فرزند به حمایت نیاز دارد. زمان برابر است، اما زمینه و پیامد احتمالی متفاوت‌اند. به همین دلیل اندازه‌گیری «ساعت استفاده» به‌تنهایی پاسخ کامل درباره کیفیت تعامل به دست نمی‌دهد.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-067" data-source="text-067">مبنای استناد</p></th><td><p id="text-068" data-source="text-068"><a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> ،<a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> ،<a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> ،<a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a>؛ داوری مستقل، صص. ۶، ۱۱ و ۲۱.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-04" aria-labelledby="text-070"><header><span id="text-069" data-source="text-069" class="badge">04</span><h2 id="text-070" data-source="text-070">چگونه شواهد را بخوانیم و گرفتار عدد نشویم؟</h2></header><aside class="talk" data-guide id="spoken-4"><strong>وقتی مجری فرصت توضیح آمار نمی‌دهد</strong><p>«کسانی که بیشتر احساس کرده‌اند شریکشان سرگرم گوشی است، معمولاً رضایت کمتری هم گزارش کرده‌اند. سؤال باز این است که کدام زودتر شروع شده.» اگر فرصت ماند، فشار کاری را مثال بزنید که ممکن است هم پیام‌های بیشتری به خانه بیاورد و هم فرصت گفت‌وگو را کم کند.</p></aside>
+<p id="text-071" data-source="text-071">همبستگی منفی فابینگ و رضایت رابطه یعنی در نمونه مطالعه‌شده، مقادیر بیشتر یکی با مقادیر کمتر دیگری همراه بوده‌اند. سه توضیح می‌توانند همزمان محتمل باشند: استفاده از گوشی رابطه را مختل می‌کند؛ نارضایتی فرد را به سوی گوشی می‌برد؛ یا عامل دیگری مانند فشار کاری، استرس و تعارض پیشین بر هر دو اثر می‌گذارد.</p>
+<p id="text-072" data-source="text-072">مطالعات طولی تقدم زمانی را بهتر از مقطعی بررسی می‌کنند، ولی همه مخدوش‌کننده‌ها را حذف نمی‌کنند. مدل RI-CLPM در <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> تفاوت‌های پایدار بین خانواده‌ها را از تغییرات درون همان خانواده جدا می‌کند. آزمایش تصادفی برای مواجهه دستکاری‌شده امکان استنباط علّی بهتری دارد، اما اگر نمونه غریبه‌ها و پیامد یک گفت‌وگوی کوتاه باشد، تعمیم آن به بحران خانواده محدود است.</p>
+<p id="text-073" data-source="text-073">اندازه اثر، فاصله اطمینان، ناهمگونی و طرح مطالعه را با هم بخوانیم. نتیجه نامعنا معادل نبود اثر نیست. اصلاح آزمون‌های متعدد برای محدود کردن یافته‌های مثبت کاذب اهمیت دارد. در فراتحلیل‌ها نیز تعداد نمونه‌ها را بدون بررسی هم‌پوشانی مطالعات جمع نزنیم. بالا بودن تعداد شرکت‌کنندگان نقص سنجش یا خطای استنباط علّی را برطرف نمی‌کند.</p>
+<h3 id="text-074" data-source="text-074">خواندن همبستگی و فاصله اطمینان</h3>
+<p id="text-075" data-source="text-075">فرض کنید ضریب همبستگی خام دو متغیر منفی ۰٫۲۰ باشد. علامت، جهت ارتباط را نشان می‌دهد و قدر مطلق آن به شدت ارتباط خطی مربوط است. این عدد به معنای کاهش ۲۰ درصدی رضایت نیست. در یک همبستگی ساده، مربع ضریب تقریباً ۴ درصد واریانس مشترک را نشان می‌دهد، نه درصد علت. اگر مقیاس اثر در یک فراتحلیل روشن نباشد، همان‌طور که در <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> مسئله r_z مطرح است، حتی چنین محاسبه‌ای نیز مجاز نیست. فاصله اطمینان به دقت برآورد مربوط است و صرف عبور نکردن آن از صفر اهمیت عملی یا علیت را اثبات نمی‌کند.</p>
+<h3 id="text-076" data-source="text-076">چرا ناهمگونی و هم‌پوشانی مهم است؟</h3>
+<p id="text-077" data-source="text-077">وقتی مطالعات از جامعه، ابزار، تعریف مواجهه و طرح متفاوت استفاده می‌کنند، انتظار نداریم همه یک اثر یکسان گزارش کنند. شاخص <bdi class="math" dir="ltr">I²</bdi> درباره ناهمگونی برآوردها در چارچوب مدل است؛ درصد خانواده‌های آسیب‌دیده نیست. از سوی دیگر ممکن است یک مطالعه اولیه هم در <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> و هم <a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> وارد شده باشد. در این حالت دو مرور الزاماً دو شاهد مستقل نیستند. تعداد انتشارها، تعداد نمونه‌ها و تعداد پیامدها را باید جداگانه گزارش کرد.</p>
+<h3 id="text-078" data-source="text-078">پرسش‌های یک داور دقیق</h3>
+<p id="text-079" data-source="text-079">پیش از نقل هر عدد، پنج چیز را مشخص کنیم: عدد دقیقاً چه کمیتی است؟ واحد تحلیل فرد، زوج، رویداد یا مطالعه است؟ نمونه چگونه انتخاب شده؟ مدل چه عوامل مخدوش‌کننده‌ای را کنترل کرده؟ و آیا پیامد واقعاً همان پیامد گزاره است؟ اگر پاسخ روشن نیست، از ادعای دقیق‌تر از شواهد خودداری کنیم.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-080" data-source="text-080">مبنای استناد</p></th><td><p id="text-081" data-source="text-081"><a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> ،<a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> ،<a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> ،<a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> ،<a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a>؛ بانک ممیزی و گزارش تطبیقی؛ داوری مستقل، صص. ۱۴–۱۸.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-05" aria-labelledby="text-083"><header><span id="text-082" data-source="text-082" class="badge">05</span><h2 id="text-083" data-source="text-083">قوی‌ترین شواهد موافق: آسیب‌های واقعی را جدی بگیریم</h2></header><aside class="talk" data-guide id="spoken-5"><strong>وقتی موافق به نزدیک بیست هزار نفر اشاره می‌کند</strong><p>«حق دارید این مرور را جدی بگیرید. اگر بحث مشخصاً رضایت از رابطه است، بخش مربوط به آن ۹٬۰۴۰ شرکت‌کننده دارد. نتیجه‌اش هم به نفع نگرانی شماست. حالا برای این‌که بدانیم چند خانواده گرفتار فاصلهٔ عاطفی پایدار شده‌اند، چه داده‌ای داریم؟»</p></aside>
+<p id="text-084" data-source="text-084">فراتحلیل <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> از ۵۲ مطالعه و ۵۸ نمونه با مجموع گزارش‌شده ۱۹٬۶۹۸ شرکت‌کننده تشکیل شده است. در جدول ۴ برای رضایت رابطه، <bdi class="math" dir="ltr">k=30</bdi> و <bdi class="math" dir="ltr">N=9040</bdi>، برآورد گزارش‌شده r_z برابر منفی ۰٫۲۱۹، فاصله اطمینان منفی ۰٫۲۶۰ تا منفی ۰٫۱۷۵ و ناهمگونی ۷۵٫۶ درصد است. جهت منفی برای صمیمیت و پاسخ‌دهی نیز گزارش شده است. این اعداد در PDF اصلی، ص. ۱۰، کنترل شدند؛ شمارهای هر پیامد را با کل مرور یا یکدیگر جمع نکنیم.</p>
+<p id="text-085" data-source="text-085">مقیاس دقیق r_z در متن روش و توضیح جدول به اندازه کافی روشن نیست؛ آن را به ضریب همبستگی خام تبدیل نمی‌کنیم. خطر سوگیری نتیجه‌گیری مرور در ممیزی Codex بالا ارزیابی شد و داوری مستقل نیز نگرانی مشابه داشت. کنترل جدید جدول ۵ نشان داد برآورد ۰٫۵۰۳ در بازه گزارش‌شده ۰٫۲۰۴ تا ۰٫۴۳۷ قرار نمی‌گیرد. این ناسازگاری مشخص، دلیل حذف همه شواهد منفی نیست؛ اما احتیاط در نقل برآوردهای دقیق ضروری است.</p>
+<p id="text-086" data-source="text-086"><a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a> برای دلبستگی کودک، برآورد همبستگی منفی ۰٫۱۰ را در سه مطالعه با ناهمگونی ۸۲٫۷ درصد ثبت کرده است؛ این استخراج مقدماتی است و پیوست‌ها بررسی کامل نشده‌اند. <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> و <a href="#ref-R020" class="study-token"><bdi dir="ltr">R020</bdi></a> مشکلات رفتاری کودک را بررسی می‌کنند، نه جدایی عاطفی خانواده به معنای گزاره. قوی‌ترین صورت استدلال موافق این است که برخی الگوهای اختلال فناوری با افت کیفیت تعامل و پیامدهای نامطلوب همراه‌اند؛ ما همین بخش را می‌پذیریم و حدود تعمیم آن را بررسی می‌کنیم.</p>
+<p id="text-087" data-source="text-087"><a href="#ref-R004" class="study-token"><bdi dir="ltr">R004</bdi></a> (McDaniel و Drouin، ۲۰۱۹)، ۱۷۳ رابطه عاطفی را طی ۱۴ روز با گزارش هر دو شریک بررسی کرد. روزهایی که فرد وقفه فناوری را بیش از حد معمول خود ادراک می‌کرد، ارزیابی رابطه، تعامل حضوری و خلق نامطلوب‌تر و تعارض فناوری بیشتر بود؛ حتی پس از کنترل برخی شاخص‌های پایدار. این شاهد درون‌فردی به نفع نگرانی حریف مهم است. اما سنجش هم‌زمان و ادراکی است؛ مشخص نمی‌کند وقفه علت افت رابطه همان روز بوده یا نارضایتی موجب ادراک بیشتر وقفه شده است. (PDF ،<a href="#ref-R004" class="study-token"><bdi dir="ltr">R004</bdi></a> صص. ۱، ۸–۹ و جدول ۲ ص. ۱۸؛ DOI: <a href="https://doi.org/10.1016/j.chb.2019.04.027"><bdi class="math" dir="ltr">10.1016/j.chb.2019.04.027</bdi></a>.)</p>
+<p id="text-088" data-source="text-088"><a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a> در ۲۱ مطالعه و ۱۴٬۹۰۰ شرکت‌کننده، علاوه بر دلبستگی، ارتباط‌های کوچکی با شناخت، رفتارهای درونی‌سازی و برونی‌سازی و رفتار جامعه‌پسند گزارش می‌کند. نمونه کودکان زیر پنج سال است و برخی پیامدها اساساً بررسی نشده‌اند. (PDF صص. ۲ و ۱۰.)</p>
+<p id="text-089" data-source="text-089"><a href="#ref-R010" class="study-token"><bdi dir="ltr">R010</bdi></a> (Zhang و همکاران، ۲۰۲۵) از ۵۳ مطالعه و ۶۰٬۵۵۵ شرکت‌کننده، همبستگی اختلال فناوری والدین با استفاده مسئله‌ساز رسانه در فرزندان را <bdi class="math" dir="ltr">r=0.296</bdi> (<bdi class="math" dir="ltr">95% CI: 0.259–0.331</bdi>؛ <bdi class="math" dir="ltr">I²=96.7%</bdi>) گزارش کرده است. در جدول ۲، برآورد مطالعات مقطعی ۰٫۳۰۶ (۴۶ مطالعه) و طولی ۰٫۲۲۳ (۷ مطالعه) است؛ تفاوت طرح‌ها <bdi class="math" dir="ltr">p=0.008</bdi>. این رابطه مثبت را نمی‌توان نادیده گرفت، اما پیامد، استفاده مسئله‌ساز فرزند است نه جدایی عاطفی. اختلاف زیرگروه‌ها نیز به‌خودی‌خود علیت را تعیین نمی‌کند. (PDF صص. ۱، ۹–۱۰؛ ممیزی رسمی باز.)</p>
+<h3 id="text-090" data-source="text-090">مرور دهه نخست و معنای همسویی شواهد</h3>
+<p id="text-091" data-source="text-091"><a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> در گزارش ۵۵ انتشار (برخی شامل بیش از یک مطالعه) از ۴۰ مقطعی، ۸ دفترچه روزانه، ۴ طولی و ۳ آزمایشی سخن می‌گوید؛ در ۳۰ مطالعه جهت ارتباط با رضایت رابطه منفی گزارش شده است. برخی یافته‌های مثبت یا نامعنا نیز وجود داشته‌اند. نویسندگان به تفاوت تعریف فابینگ، ابزار سنجش و محدودیت روش‌شناختی توجه داده‌اند. شمار جهت‌ها اندازه اثر تجمیعی یا درصد افراد آسیب‌دیده نیست. تطبیق <a href="#ref-R004" class="study-token"><bdi dir="ltr">R004</bdi></a> در فهرست هر دو مرور <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> و <a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> در گزارش تطبیقی ثبت شده است؛ شمار کل اشتراک هنوز احراز نشده. (PDF ،<a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> صص. ۵–۱۲؛ گزارش تطبیقی، بخش <a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a>.)</p>
+<h3 id="text-092" data-source="text-092">بهترین استدلال حریف را ضعیف نکنیم</h3>
+<p id="text-093" data-source="text-093">طرف مقابل می‌تواند بگوید حتی همبستگی‌های کوچک در رفتارهای بسیار شایع ممکن است در سطح جمعیت مهم باشند؛ به‌ویژه اگر وقفه‌ها هر روز تکرار شوند. این اعتراض منطقی است. کوچک بودن یک ضریب به‌تنهایی برای رد اهمیت اجتماعی کافی نیست. پاسخ ما این است که برای برآورد چنین پیامدی، شیوع مواجهه، جهت علیت، شدت و تداوم آسیب و پیامد در مقیاس جمعیت لازم‌اند. فراتحلیل <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> درباره رفتار فابینگ و پیامدهای رابطه‌ای اطلاع می‌دهد، ولی برآورد بار جمعیتی جدایی عاطفی نیست.</p>
+<h3 id="text-094" data-source="text-094">چگونه از ایرادهای <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> استفاده کنیم؟</h3>
+<p id="text-095" data-source="text-095">در کنترل متن ناشر <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a>، علاوه بر برآورد خارج از فاصله اطمینان در جدول ۵، مقدار حد بالای ۱٫۱۲۷ برای تعارض در جدول ۶ دیده شد. عدد اخیر اگر مقیاس همبستگی خام باشد خارج از دامنه است، اما در مقیاس Fisher z ممکن است؛ ماهیت مقیاس احراز نشده است. در جدول ۳، فاصله اطمینان عزت‌نفس با خطای معیار گزارش‌شده نیز با محاسبه متعارف سازگار نیست؛ علت و مقادیر درست بدون بازتحلیل معلوم نیست. این خطاها را به معنای جعل، ابطال قطعی مقاله یا اثبات نبود ارتباط منفی معرفی نکنیم.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-096" data-source="text-096">مبنای استناد</p></th><td><p id="text-097" data-source="text-097">PDF ،<a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> ص. ۱۰، جدول ۴ (طبق بانک)؛ <a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a>، یادداشت بانک؛ <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a>/<a href="#ref-R020" class="study-token"><bdi dir="ltr">R020</bdi></a>؛ داوری مستقل، صص. ۵ و ۸–۹.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-06" aria-labelledby="text-099"><header><span id="text-098" data-source="text-098" class="badge">06</span><h2 id="text-099" data-source="text-099">آیا حضور گوشی به‌خودی‌خود روابط را تضعیف می‌کند؟</h2></header><aside class="talk" data-guide id="spoken-6"><strong>اگر گوشی فقط روی میز بود چه؟</strong><p>«آزمایش اول دلیل خوبی داد که به حضور گوشی حساس باشیم. وقتی گروه‌های دیگر آن را تکرار کردند، همان نتیجه به‌روشنی برنگشت. برای همین من از روی یک گوشی روی میز دربارهٔ صمیمیت یک خانواده قضاوت نمی‌کنم.»</p></aside>
+<p id="text-100" data-source="text-100">در <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> دو آزمایش با ۷۴ و ۶۸ نفر انجام شد. شرکت‌کنندگان غریبه در حضور گوشی یا دفترچه گفت‌وگو کردند. در برخی شرایط، به‌ویژه گفت‌وگوی معنادار، کیفیت رابطه، اعتماد و همدلی پایین‌تر گزارش شد؛ در گفت‌وگوی معمولی آزمایش دوم تفاوت معنادار نبود. این آزمایش درباره حضور دستگاه است، نه درباره استفاده افراطی و نه درباره طلاق عاطفی در خانواده.</p>
+<p id="text-101" data-source="text-101"><a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> دو مطالعه تکرار با ۱۴۶ و ۲۱۰ نفر انجام داد. اثرهای اصلی کیفیت رابطه در آنها تکرار نشدند. ممکن است تفاوت ترتیب سنجش، نوع دستگاه، نمونه یا توان آماری در اختلاف نتایج نقش داشته باشد. نمی‌دانیم کدام توضیح درست است. نتیجه تکرار ناموفق، اطمینان به استواری ادعای اثر حضور صرف گوشی را کاهش می‌دهد، نه اینکه اثر را با قطعیت صفر کند.</p>
+<p id="text-102" data-source="text-102"><a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> (Crowley و همکاران، ۲۰۱۸) در تکرار جزئی، با مکالمه ده‌دقیقه‌ای شرکت‌کننده و همکار آموزش‌دیده پژوهشگر، اثر معنادار حضور گوشی بر کیفیت رابطه یا همدلی و تعدیل آن توسط معناداری مکالمه را نیافت. این طرح عیناً همان طرح <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> نیست؛ <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> نیز دو تلاش تکرار با نتایج نامعنا گزارش می‌کند. این شواهد اطمینان به استواری فرضیه حضور صرف گوشی را کاهش می‌دهند، نه اینکه اثر صفر یا بی‌ضرری فابینگ را ثابت کنند. (PDF ،<a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> صص. ۲، ۵– ).۷</p>
+<h3 id="text-103" data-source="text-103">تکرارپذیری چرا اهمیت دارد؟</h3>
+<p id="text-104" data-source="text-104">آزمایش اولیه و تکرار آن درباره یک دستکاری مشخص‌اند: حضور صرف دستگاه در کنار گفت‌وگو. اگر اثر واقعی به شرایط خاص حساس باشد، تکرار در شرایط دیگر ممکن است نتیجه متفاوت بدهد. اگر برآورد اولیه تحت تأثیر تصادف یا انتخاب تحلیل قرار گرفته باشد، مطالعه بزرگ‌تر ممکن است اثر کوچک‌تری پیدا کند. داده فعلی تعیین نمی‌کند کدام تبیین درست است. بنابراین نه <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> را بی‌ارزش می‌خوانیم و نه <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> را اثبات اثر صفر می‌دانیم.</p>
+<h3 id="text-105" data-source="text-105">حدود اعتبار درونی و بیرونی</h3>
+<p id="text-106" data-source="text-106">تصادفی‌سازی در <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> و <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> در اصل برای مقایسه گروه‌های آزمایشی سودمند است، ولی جزئیات روش تصادفی‌سازی، سنجش پیامد و انتخاب تحلیل در داوری مستقل دارای نگرانی‌هایی است. حتی اگر حضور گوشی در یک مکالمه کوتاه غریبه‌ها اثری علّی داشته باشد، خانواده با تاریخچه رابطه، تعهد، تعارض و عادت‌های طولانی‌مدت محیط دیگری است. اعتبار درونی یک آزمایش را نباید با قابلیت تعمیم آن یکسان گرفت (داوری مستقل، ص. ۱۵).</p>
+<h3 id="text-107" data-source="text-107">پاسخ مناسب در مناظره</h3>
+<p id="text-108" data-source="text-108">اگر حریف <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> را نقل کند، ابتدا نتیجه اصلی را درست بازگو کنیم، سپس به نتیجه تکرار <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> و محدودیت تعمیم هر دو به خانواده اشاره کنیم. از او بپرسیم چگونه از کیفیت گفت‌وگوی کوتاه به جدایی عاطفی پایدار رسیده است. این نقد به سازه و دامنه ادعاست، نه انکار امکان اثر.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-109" data-source="text-109">مبنای استناد</p></th><td><p id="text-110" data-source="text-110"><a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> و <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a>؛ داوری مستقل صص. ۶–۷، ۱۵ و ۲۰؛ PDF ،<a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> صص. ۲ و ۵–۷؛ ممیزی رسمی آزمایش‌ها هنوز باز است.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-07" aria-labelledby="text-112"><header><span id="text-111" data-source="text-111" class="badge">07</span><h2 id="text-112" data-source="text-112">شواهد طولی و مسئله جهت علیت</h2></header><aside class="talk" data-guide id="spoken-7"><strong>اگر والد و کودک روی هم اثر بگذارند چه؟</strong><p>ممکن است کودک بی‌قرار شود، والد خسته سراغ گوشی برود و گفت‌وگوی بعدی هم سخت‌تر شود. در چنین چرخه‌ای هر دو طرف می‌توانند اثر بگذارند. از حریف بخواهید بگوید در مطالعه‌اش کدام رفتار زودتر ثبت شده و در نوبت بعد چه چیزی تغییر کرده است.</p></aside>
+<p id="text-113" data-source="text-113"><a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> در چهار موج طی شش ماه، ۳۳۷ والد را در نمونه تحلیلی بررسی کرد. داوری مستقل مسیرهایی با ضرایب حدود ۰٫۱۱ تا ۰٫۱۶ از وقفه‌افکنی به مشکلات برونی‌سازی بعدی کودک و مسیرهایی از مشکلات کودک به استرس والدگری و از استرس به وقفه‌افکنی را گزارش می‌کند. روابط می‌توانند دوسویه باشند. تحلیل کلاسیک CLPM تفاوت پایدار افراد را به روش RI-CLPM جدا نمی‌کند؛ کیفیت رابطه والد–فرزند نیز مستقیماً سنجیده نشده است.</p>
+<p id="text-114" data-source="text-114"><a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> مطالعه شش‌موجی ۹۷۹ نوجوان در فاصله سنی ۱۰ تا ۲۰ سال است. چهار مسیر طولی درون‌خانوادگی پیش از اصلاح آزمون‌های متعدد معنادار بود و پس از FDR هیچ‌کدام معنادار نماند. یک ارتباط مثبت بین‌خانوادگی فعالیت شبکه اجتماعی و نزدیکی با والدین نیز گزارش شده است. این دو سطح تحلیل را نباید مخلوط کرد.</p>
+<p id="text-115" data-source="text-115">مطالعه <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> مدت استفاده عینی را در سنین ۱۶، ۱۸ و ۲۰ سال فقط برای آیفون ثبت کرد و زمینه تعامل خانوادگی را نسنجید. فاصله دوساله سنجش نیز ممکن است تغییرات کوتاه‌مدت را از دست بدهد. بنابراین نتیجه ما این نیست که فابینگ بی‌ضرر است؛ بلکه شواهد موجود برای این ادعا که افزایش مقدار استفاده از شبکه‌های اجتماعی به افت پایدار کیفیت روابط درون خانواده می‌انجامد، در این مطالعه قانع‌کننده نبود.</p>
+<h3 id="text-116" data-source="text-116">بین خانواده‌ها یا درون یک خانواده؟</h3>
+<p id="text-117" data-source="text-117">تصور کنید خانواده الف در مقایسه با خانواده ب، هم استفاده بیشتری از شبکه اجتماعی دارد و هم نزدیکی کمتری گزارش می‌کند. این تفاوت ممکن است با عوامل پایدار خانواده‌ها همراه باشد. سؤال متفاوت این است که وقتی استفاده در خانواده الف نسبت به الگوی معمول خودش بیشتر می‌شود، آیا نزدیکی همان خانواده بعداً کمتر می‌شود؟ مدل RI-CLPM می‌کوشد این دو سطح را جدا کند. به همین دلیل <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> برای پرسش درباره تغییرات درون‌خانواده ارزش ویژه دارد، بدون آنکه تمام علل جایگزین را حذف کرده باشد.</p>
+<h3 id="text-118" data-source="text-118">جزئیات نتیجه <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a></h3>
+<p id="text-119" data-source="text-119">کنترل متن نتایج <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> در ناشر و PMC تأیید کرد که از ۱۰۶ همبستگی دومتغیره، دو ارتباط تعارض با چک کردن و فعالیت پس از FDR باقی ماندند (هر دو <bdi class="math" dir="ltr">r=0.21</bdi>). هیچ‌یک از چهار مسیر طولی درون‌خانوادگی پس از اصلاح باقی نماند. یک ارتباط بین‌خانوادگی فعالیت با نزدیکی (<bdi class="math" dir="ltr">r=0.35</bdi>، p تعدیل‌شده=0.026) گزارش شد. بیشتر برآوردهای مسیرهای طولی کوچک‌اند؛ اما هیچ آزمون هم‌ارزی انجام نشده و برخی برآوردها نادقیق‌اند. این یافته اثبات بی‌ضرری نیست.</p>
+<h3 id="text-120" data-source="text-120">چرا <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> و <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> الزاماً متعارض نیستند؟</h3>
+<p id="text-121" data-source="text-121"><a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> درباره والدین کودکان خردسال، وقفه در تعامل و پیامد رفتاری در فاصله چند ماه است؛ <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> درباره استفاده از شبکه اجتماعی و کیفیت رابطه در فاصله سنی ۱۰ تا ۲۰ سال و موج‌های دوساله است. مواجهه، پیامد، سن و مدل تحلیل فرق دارند. یکی نمی‌تواند بدون ملاحظه این تفاوت‌ها دیگری را ابطال کند. در مناظره این تفکیک از ادعای ساده «مطالعه طولی جدید همه پژوهش‌های قبلی را رد کرد» معتبرتر است.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-122" data-source="text-122">مبنای استناد</p></th><td><p id="text-123" data-source="text-123"><a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a>، داوری مستقل صص. ۸–۹؛ <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a>، بانک ممیزی، PDF صص. ۶–۹ و داوری مستقل ص. ۹.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-08" aria-labelledby="text-125"><header><span id="text-124" data-source="text-124" class="badge">08</span><h2 id="text-125" data-source="text-125">زمینه استفاده و ظرفیت حفظ روابط</h2></header><aside class="talk" data-guide id="spoken-8"><strong>وقتی خودمان می‌خواهیم از فناوری دفاع کنیم</strong><p>«در این پژوهش تعدادی موقعیت مثبت هم ثبت شده. این به ما می‌گوید ارتباط دیجیتال گاهی به کار خانواده آمده است.» همین‌جا مکث کنید. یک نفر می‌تواند چند موقعیت را گزارش کند. برای اینکه بگوییم چند خانواده سود برده‌اند، باید پیامد را برای هر خانواده جداگانه بسنجیم.</p></aside>
+<p id="text-126" data-source="text-126"><a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> در تحلیل زمینه‌ای، ۵۸۹ موقعیت شامل ۵۰ منفی، ۲۱۷ مثبت و ۳۲۲ خنثی ثبت کرده است؛ جدول ۳ و متن برخط ناشر این اعداد را تأیید می‌کنند. این اعداد شمار موقعیت‌های کدگذاری‌شده‌اند، نه افراد مستقل. درصدهای تحلیل H1 (۵۵ ،۳۲ و ۱۵) در متن ناشر جمعاً ۱۰۲ درصد می‌شوند و علت دقیق روشن نیست؛ از درصد ترکیبی ۸۵ درصد یا شیوع افراد آسیب‌دیده استفاده نکنیم. روش مقاله خود اذعان دارد که تحلیل رویدادها تو در تو بودن آنها در افراد را لحاظ نکرده است.</p>
+<p id="text-127" data-source="text-127">در <a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a> رضایت رابطه با CSI-4 در خط پایه سنجیده شد و تقریباً سه هفته بعد، هشت روز ثبت عینی گوشی و دفترچه شبانه انجام گرفت. متن ناشر تأیید می‌کند که استفاده در زمان حضور شریک در مرحله دوم مدل با رضایت کمتر همراه بود (<bdi class="math" dir="ltr">p=0.01</bdi> ،<bdi class="math" dir="ltr">β=−0.17</bdi>)، ولی کل استفاده روزانه رابطه معناداری با رضایت نداشت. تقدم زمانی پیامد مانع تفسیر علّی ساده است. تفاوت معناداری جداگانه زنان و مردان به‌تنهایی اثبات تفاوت واقعی اثر میان جنسیت‌ها نیست؛ آزمون تعامل لازم است.</p>
+<p id="text-128" data-source="text-128">مرور <a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> درباره خانواده‌های فراملی در داوری مستقل، ۷۵ کد هیجانی مثبت، ۵۳ منفی و ۱۹ آمیخته گزارش کرده است. این فراوانی کدها اندازه اثر یا توازن خالص سود و زیان نیست. <a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> نیز در ارتباط مستقیم دیجیتال والد و نوجوان، نتایج مثبت، منفی و نامعین براساس هدف ارتباط گزارش می‌کند؛ خطر سوگیری کلی آن در ممیزی Codex بالا ارزیابی شده است. در مجموع، زمینه استفاده برای فهم جهت اثر اهمیت دارد، اما میزان پیامد خالص جمعیتی هنوز روشن نیست.</p>
+<p id="text-129" data-source="text-129"><a href="#ref-R011" class="study-token"><bdi dir="ltr">R011</bdi></a> مرور ۱۴ مطالعه کمی در سال‌های ۲۰۱۰ تا ۲۰۲۰ است و یافته‌های مختلط درباره پیوند خانوادگی را گزارش می‌کند؛ ۹ مطالعه به ارتباط والد و فرزند پرداخته‌اند. این مرور نشان می‌دهد حتی تعریف و سنجش پیوند خانوادگی یکسان نیست. <a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> (۱۰ مطالعه، آمریکا) نیز هدف و نوع ارتباط دیجیتال را از دفعات ارتباط متمایز می‌کند. هیچ‌کدام به تنهایی میزان اثر خالص جمعیتی را تعیین نمی‌کنند. (PDF ،<a href="#ref-R011" class="study-token"><bdi dir="ltr">R011</bdi></a> ص. ۲؛ PDF ،<a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> ص. ۱؛ داوری‌های ROBIS ثبت‌شده.)</p>
+<p id="text-130" data-source="text-130"><a href="#ref-R013" class="study-token"><bdi dir="ltr">R013</bdi></a> مرور ۱۶ مقاله در آسیا درباره پدربزرگ‌ها، مادربزرگ‌ها و نوه‌هاست. تماس از دور، انتقال فرهنگی و آموزش معکوس مهارت دیجیتال به سالمندان به‌عنوان مسیرهای بالقوه تقویت پیوند مطرح‌اند؛ سواد دیجیتال، دسترسی و نابرابری نیز محدودیت ایجاد می‌کنند. این سنتز کیفی، شاهد امکان و زمینه مسیر مثبت است نه برآورد سود خالص همه خانواده‌ها. (PDF صص. ۲، ۷ و ۱۵–۱۶؛ ممیزی رسمی هنوز باز.)</p>
+<p id="text-131" data-source="text-131"><a href="#ref-R023" class="study-token"><bdi dir="ltr">R023</bdi></a> در ۳۵ زوج بلژیکی (۷۰ نفر)، ۱۴ روز ثبت عینی و نمونه‌برداری تجربه به کار برد. مقاله رابطه منفی برخی سنجه‌های فابینگ و کیفیت رابطه در مردان را گزارش می‌کند؛ میانجی‌گری تعارض گوشی تأیید نشد. جدول ۴ در بعضی مسیرها p کمتر از ۰٫۰۵ همراه با فاصله اطمینان شامل صفر دارد؛ از حکم قاطع درباره این مسیرها پرهیز می‌کنیم. تحلیل اکتشافی نیز برای مدت و دفعات استفاده هم‌حضور رابطه معناداری با کیفیت رابطه نیافت. این یافته‌ها تفاوت ادراک و رفتار ثبت‌شده را برجسته می‌کنند، نه بی‌ضرری استفاده. (PDF صص. ۱، ۱۰–۱۱؛ جدول ۴؛ ممیزی جزئی.)</p>
+<h3 id="text-132" data-source="text-132">رویداد منفی، فرد آسیب‌دیده و رابطه آسیب‌دیده یکی نیستند</h3>
+<p id="text-133" data-source="text-133">در <a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> تحلیل موقعیت‌ها نشان می‌دهد استفاده هم‌حضور همیشه منفی ارزیابی نشده است، اما یک فرد ممکن است چند موقعیت گزارش کرده باشد. بنابراین نمی‌توان تعداد موقعیت‌های منفی را بر تعداد افراد تقسیم کرد و شیوع آسیب به رابطه را به دست آورد. ممکن است تعداد اندکی رویداد منفی در موقعیت بسیار مهم برای فرد، اثر بیشتری از چندین رویداد خنثی داشته باشد. مطالعه حاضر چنین وزن بلندمدتی را تعیین نکرده است. مثال‌هایی مانند نشان دادن یک عکس مشترک یا پاسخ دادن به پیام کاری هنگام گفت‌وگوی حساس، تفاوت زمینه را روشن می‌کنند.</p>
+<h3 id="text-134" data-source="text-134">وقتی اعضای خانواده دور از هم هستند</h3>
+<p id="text-135" data-source="text-135">در خانواده‌های فراملی، فناوری امکان ارتباط در شرایطی فراهم می‌کند که حضور فیزیکی ممکن نیست. <a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> شواهد کیفی درباره حفظ پیوند و همچنین تعارض را گزارش می‌کند. از فراوانی کدهای مثبت نمی‌توان نتیجه گرفت سود فناوری در همه خانواده‌ها از ضرر آن بیشتر است. این منبع برای اثبات امکان مسیر پیونددهنده و وابستگی پیامد به زمینه مناسب است، نه برآورد اندازه اثر عمومی.</p>
+<h3 id="text-136" data-source="text-136">استدلال حریف درباره استفاده واقعی</h3>
+<p id="text-137" data-source="text-137">ممکن است حریف بگوید فرصت‌های مثبت نظری‌اند و در زندگی واقعی استفاده نامناسب غالب است. پاسخ ما نباید این باشد که همه خانواده‌ها استفاده آگاهانه دارند. پرسش تجربی این است که انواع استفاده در واقعیت چقدر فراوان‌اند، چه پیامدی دارند و سهم خالص هرکدام چیست. <a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a> به تفاوت زمینه استفاده و مدت کل اشاره می‌کند، اما برای پاسخ جمعیتی نهایی کافی نیست.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-138" data-source="text-138">مبنای استناد</p></th><td><p id="text-139" data-source="text-139"><a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> و <a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a>، بانک ممیزی؛ <a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> و <a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a>، داوری مستقل صص. ۶، ۱۰–۱۱ و ۲۱.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-09" aria-labelledby="text-141"><header><span id="text-140" data-source="text-140" class="badge">09</span><h2 id="text-141" data-source="text-141">بحران جمعیتی: تاریخ چه می‌گوید؟</h2></header><aside class="talk" data-guide id="spoken-9"><strong>اگر گفتند «قبلاً خانواده‌ها بیشتر با هم بودند»</strong><p>«اول مشخص کنیم منظورمان از با هم بودن چیست. در داده‌های بریتانیا زمانِ بودن در یک مکان بیشتر شد و زمانی هم که هرکس مشغول کار خودش بود بالا رفت. این دفترچه‌ها به ما نمی‌گویند دو نفر در آن لحظه چقدر احساس نزدیکی می‌کردند.»</p></aside>
+<p id="text-142" data-source="text-142"><a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a> دو پیمایش زمان‌سنجی بریتانیا را در ۲۰۰۰–۲۰۰۱ و ۲۰۱۴–۲۰۱۵ مقایسه کرد. زمان هم‌مکانی از حدود ۳۴۷ به ۳۷۹ دقیقه رسید و زمان تنها در کنار هم از حدود ۹۵ به ۱۳۶ دقیقه افزایش یافت. پس از تعدیل، تغییر هم‌حضوری گزارش‌شده و فعالیت مشترک معنادار نبود. اندازه‌گیری دستگاه فقط در موج دوم وجود داشت. بنابراین تغییر الگوی زمان واقعی است، اما نسبت دادن آن به فناوری و تعبیر آن به کاهش عاطفه نیازمند شواهد دیگر است.</p>
+<p id="text-143" data-source="text-143">گزارش <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a> از پیمایش HBSC در ۲۰۲۱–۲۰۲۲ نشان داد ۶۸ درصد نوجوانان نمونه حمایت خانوادگی بالا گزارش کردند و افت حمایت به‌ویژه میان دختران مشاهده شد. این گزارش به‌خودی‌خود فناوری را عامل کاهش حمایت معرفی نمی‌کند. بالا بودن حمایت اکثریت نیز نبود بحران را ثابت نمی‌کند. در <a href="#ref-R032" class="study-token"><bdi dir="ltr">R032</bdi></a> نیز برخی شاخص‌ها نسبتاً ثابت و برخی اندکی نامطلوب شده‌اند؛ داده‌های انگلستان با بخشی از <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a> مشترک است.</p>
+<p id="text-144" data-source="text-144"><a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> در PDF اصلی، ص. ۸ و شکل ۳، از دورهٔ ۲۰۰۹–۲۰۱۰ تا دورهٔ ۲۰۲۳–۲۰۲۴، کاهش احتمال اینکه نوجوانان به‌ندرت درباره موضوعات مهم با والدین گفت‌وگو کنند (<bdi class="math" dir="ltr">RR=0.63</bdi>؛ فاصلهٔ اطمینان ۹۵٪ از ۰٫۴۶ تا ۰٫۷۹) و کاهش مشاجره هفتگی در مقایسه دو انتهای دوره (<bdi class="math" dir="ltr">RR=0.83</bdi>؛ فاصلهٔ اطمینان ۹۵٪ از ۰٫۷۱ تا ۰٫۹۶) را گزارش می‌کند؛ مشاجره در موج پایانی مسیر صعودی گرفت. همزمان استفاده طولانی از شبکه اجتماعی و مشکلات هیجانی افزایش یافتند. این روندهای توصیفی علیت فناوری را تعیین نمی‌کنند.</p>
+<h3 id="text-145" data-source="text-145">روند جمعیتی را چگونه بخوانیم؟</h3>
+<p id="text-146" data-source="text-146">در <a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a> افزایش زمان «تنها در کنار هم» همزمان با افزایش زمان هم‌مکانی و عدم تغییر معنادار فعالیت مشترک دیده شده است. این ترکیب با روایت ساده کاهش همه شکل‌های تعامل سازگار نیست؛ اما نگرانی درباره کیفیت توجه را نیز منتفی نمی‌کند. اگر حریف از افزایش زمان تنها در کنار هم استفاده کند، باید بپذیریم این شاخص افزایش یافته، سپس بپرسیم آیا در همان داده افت صمیمیت یا دلبستگی سنجیده شده و آیا تغییر استفاده دستگاه از موج اول قابل برآورد بوده است.</p>
+<h3 id="text-147" data-source="text-147">شواهد افزایش و کاهش را کنار هم بگذاریم</h3>
+<p id="text-148" data-source="text-148"><a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> نشان می‌دهد روندهای سلامت روان و روابط خانوادگی لزوماً هم‌جهت نیستند. کاهش برخی شاخص‌های تعارض و کم‌گفت‌وگویی در مقایسه دو انتهای دوره با افزایش مشکلات هیجانی همزمان بوده است. در <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a> افت حمایت خانوادگی دختران گزارش شده است. این تغییرات را نباید گزینش کنیم؛ پیامدها و جامعه‌ها متفاوت‌اند. ممیزی کامل روندها و پیوست‌های <a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> هنوز انجام نشده است.</p>
+<h3 id="text-149" data-source="text-149">گستردگی بحران و معیار مقایسه</h3>
+<p id="text-150" data-source="text-150"><a href="#ref-R030" class="study-token"><bdi dir="ltr">R030</bdi></a> و <a href="#ref-R034" class="study-token"><bdi dir="ltr">R034</bdi></a> بر پایه چهار موج مشترک پیمایش سالمندی آلمان‌اند؛ برای پیامدهای مشترک آنها را دو شاهد مستقل نمی‌شماریم. <a href="#ref-R034" class="study-token"><bdi dir="ltr">R034</bdi></a> به‌طور مستقیم در شکل ۱۴–۶، ص. ۲۲۷ (PDF ص. ۱۳)، نزدیکی زیاد/بسیار زیاد والد به فرزند بزرگسال را ۸۹٫۷، ۸۹٫۸، ۸۹٫۳ و ۸۸٫۸ درصد برای موج‌های ۱۹۹۶، ۲۰۰۲، ۲۰۰۸ و ۲۰۱۴ گزارش می‌کند. تفاوت معنادار میانگین نزدیکی و تماس گزارش نشده؛ این آزمون هم‌ارزی نیست و فناوری به‌عنوان علت سنجیده نشده است. <a href="#ref-R031" class="study-token"><bdi dir="ltr">R031</bdi></a> در صفحه اول ارسالی از افت تعامل زناشویی در ۱۹۸۰ تا ۲۰۰۰، همراه با تغییر اندک شادی زناشویی و گرایش به طلاق سخن می‌گوید؛ جداول کامل در اختیار نیستند. <a href="#ref-R025" class="study-token"><bdi dir="ltr">R025</bdi></a> فقط بر اساس استخراج مقدماتی بانک، بهبود سهولت گفت‌وگو در بیشتر کشورهای بررسی‌شده را گزارش می‌کند. این شواهد، روایت همگن افول را پیچیده می‌کنند، نه اینکه نبود بحران را اثبات کنند.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-151" data-source="text-151">مبنای استناد</p></th><td><p id="text-152" data-source="text-152"><a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a>، بانک ممیزی، جداول ۲–۵؛ <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a>، داوری مستقل ص. ۱۲؛ ،<a href="#ref-R030" class="study-token"><bdi dir="ltr">R030</bdi></a> ،<a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> <a href="#ref-R034" class="study-token"><bdi dir="ltr">R034</bdi></a> ،<a href="#ref-R032" class="study-token"><bdi dir="ltr">R032</bdi></a>، بانک مقدماتی و گزارش ممیزی.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-10" aria-labelledby="text-154"><header><span id="text-153" data-source="text-153" class="badge">10</span><h2 id="text-154" data-source="text-154">خانواده ایرانی: شواهد و حدود تعمیم</h2></header><aside class="talk" data-guide id="spoken-10"><strong>اگر برای ایران فقط فرصت نقل یک یافته دارید</strong><p>«در یک نمونهٔ ۴۳۳ نفری ایرانی، کسانی که بی‌توجهی همسر هنگام کار با گوشی را بیشتر گزارش کردند، به‌طور میانگین طلاق عاطفی بیشتری هم گزارش کردند. این ارتباط کوچک بود. از همین عدد نمی‌شود گفت گوشی باعث چند درصد از طلاق‌های عاطفی ایران شده است.»</p></aside>
+<p id="text-155" data-source="text-155">در <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a>، اصل PDF، ص. ۱، همبستگی فابینگ با طلاق عاطفی (<bdi class="math" dir="ltr">r=0.117</bdi>؛ <bdi class="math" dir="ltr">p&lt;0.05</bdi>) و رضایت زناشویی (<bdi class="math" dir="ltr">r=−0.126</bdi>؛ <bdi class="math" dir="ltr">p&lt;0.01</bdi>) را گزارش می‌کند. نمونه گزارش‌شده ۴۳۳ نفر است. مربع ۰٫۱۱۷ تقریباً ۰٫۰۱۴ است؛ حدود ۱٫۴ درصد واریانس مشترک دومتغیره، نه سهم علّی فناوری در طلاق عاطفی. کنترل کامل COSMIN باز است.</p>
+<p id="text-156" data-source="text-156">عنوان فارسی <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> درباره ویژگی‌های روان‌سنجی نسخه فارسی سنجه فابینگ شریک زندگی در همسران ایرانی است. PDF ص. ۱ و بخش فارسی مقاله و گزارش تطبیقی، پژوهش مقطعی روان‌سنجی و نبود مداخله گزارش‌شده را تأیید می‌کنند. عبارت ناهمخوان انگلیسی درباره زوج‌درمانی در فایل، دلیل وجود مداخله نیست؛ منشأ آن مشخص نشده است. این مقاله شاهد اثربخشی درمان نیست.</p>
+<p id="text-157" data-source="text-157"><a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> در PDF ص. ۳، ۱۹۸ نفر از ۲۰۳۳ پاسخ‌دهنده مطالعه ملاقات‌کنندگان بیمارستان‌های نه استان (۹٫۷ درصد) را در طبقه طلاق عاطفی قرار داده است. سنجه تک‌گویه‌ای و چارچوب نمونه‌گیری مانع تعمیم بی‌قید به ایران است. فناوری در پژوهش سنجیده نشده است. ارزیابی ۹ بند JBI شیوع در آخرین بانک Codex ثبت شده؛ گزارش تطبیقی نیز اختلاف OR تحصیلات مردان در چکیده و جدول ۳ را ثبت کرده است. این OR را در دفاع کمی استفاده نکنیم.</p>
+<p id="text-158" data-source="text-158"><a href="#ref-R018" class="study-token"><bdi dir="ltr">R018</bdi></a> (علیزاده و همکاران، ۲۰۲۶)، در ۳۸۵ زن متأهل تهران ۲۰ تا ۳۵ سال با نمونه در دسترس، رابطه مثبت فابینگ و حسادت عاشقانه (<bdi class="math" dir="ltr">p&lt;0.05</bdi> ،<bdi class="math" dir="ltr">β=0.37</bdi>) را در مدل ساختاری گزارش کرده است. نقش تعدیل‌کننده انعطاف‌پذیری روان‌شناختی برای ابعاد هیجانی و رفتاری با الگوهای متفاوت مشاهده شد، نه برای بعد شناختی. این مطالعه از وجود نگرانی عاطفی در بافت ایران حمایت می‌کند؛ حسادت برابر طلاق عاطفی نیست و طرح همبستگی و نمونه محدود برای نتیجه علّی یا شیوع ملی کافی نیست. (PDF صص. ۱، ۵–۷؛ ممیزی رسمی باز.)</p>
+<h3 id="text-159" data-source="text-159">خواندن دقیق شواهد بومی</h3>
+<p id="text-160" data-source="text-160">رابطه مثبت ۰٫۱۱۷ میان فابینگ و طلاق عاطفی در <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> از نظر جهت با نگرانی حریف سازگار است. مقدار کوچک ضریب نیز به ما یادآوری می‌کند از این پژوهش نمی‌توان نقش غالب فناوری را نتیجه گرفت. اما ممکن است خطای سنجش یا تفاوت میان زیرگروه‌ها شدت رابطه را تغییر دهد. همچنین لازم است همبستگی در نمونه در دسترس با نمونه‌ای نماینده و ابزار معتبرتر بررسی شود. از کوچک بودن عدد، نبود اهمیت اجتماعی را نتیجه نمی‌گیریم.</p>
+<h3 id="text-161" data-source="text-161">شیوع در نمونه با شیوع ملی فرق دارد</h3>
+<p id="text-162" data-source="text-162">در <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> عدد ۹٫۷ درصد مربوط به پاسخ‌دهندگان نمونه است. انتخاب استان‌ها و انتخاب افراد دو مرحله متفاوت‌اند. نمونه‌گیری از بیمارستان‌های ارجاعی ممکن است ترکیب خاصی از پاسخ‌دهندگان ایجاد کند؛ حتی نرخ پاسخ مناسب به‌تنهایی مشکل نمایندگی جمعیت را رفع نمی‌کند. برای ادعای افزایش ملی نیز باید همان سازه با سنجه قابل مقایسه در چند زمان سنجیده شود. بنابراین به حریف نمی‌گوییم طلاق عاطفی وجود ندارد؛ می‌پرسیم داده روندی و مواجهه فناوری در کدام مطالعه ثبت شده است.</p>
+<h3 id="text-163" data-source="text-163">پژوهش پیشنهادی برای ایران</h3>
+<p id="text-164" data-source="text-164">طرح مناسب برای آزمودن فرضیه می‌تواند نمونه احتمالی خانواده‌ها، سنجه‌های جداگانه تعامل والد–فرزند و زوجین، ثبت دوره‌ای نوع و زمینه استفاده از فناوری، سنجش روابط پیشین و تغییرات فشار اقتصادی، کاری و سلامت روان را در بر گیرد. این پیشنهاد طراحی پژوهش است، نه داده‌ای که در بانک فعلی وجود داشته باشد. اگر شواهد معتبر چنین پژوهشی برخلاف موضع ما باشند، باید موضعمان را متناسب با آن بازبینی کنیم.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-165" data-source="text-165">مبنای استناد</p></th><td><p id="text-166" data-source="text-166">PDF ،<a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> ص. ۱ و بخش فارسی؛ PDF ،<a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> صص. ۱–۴؛ PDF ،<a href="#ref-R018" class="study-token"><bdi dir="ltr">R018</bdi></a> صص. ۱، ۵–۷؛ گزارش تطبیقی <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> و <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a>.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-11" aria-labelledby="text-168"><header><span id="text-167" data-source="text-167" class="badge">11</span><h2 id="text-168" data-source="text-168">مدل علمی پرسا و راهکارهای متناسب</h2></header><aside class="talk" data-guide id="spoken-11"><strong>اگر داور یک پیشنهاد برای امشب خواست</strong><p>«از خانواده می‌پرسم گوشی بیشتر کدام لحظه را خراب می‌کند. اگر جوابشان درد دلِ بعد از شام است، می‌توانند برای همان گفت‌وگو اعلان‌ها را بی‌صدا کنند و آخر هفته از هم بپرسند آیا بهتر شنیده شدند.» این یک پیشنهاد قابل امتحان است و نتیجه‌اش باید از خود خانواده پرسیده شود.</p></aside>
+<p id="text-169" data-source="text-169">مدل پیشنهادی پرسا سه مسیر را از هم جدا می‌کند: مسیر مزاحمت (وقفه‌های ناخواسته در تعامل)، مسیر پیونددهی (ارتباط، حمایت و فعالیت مشترک با کمک فناوری) و مسیر خنثی یا نامعین (کاربردهایی که اثر عاطفی مشخصی در شواهد موجود ندارند). رابطه پیشین، استرس، سن، هدف و شرایط استفاده می‌توانند در جهت و شدت پیامد نقش داشته باشند. این یک چارچوب تفسیری است، نه مدل علّی آزموده‌شده.</p>
+<p id="text-170" data-source="text-170">اگر آسیب از وقفه در گفت‌وگو ناشی می‌شود، پیشنهاد عملی متناسب این است که خانواده درباره زمان‌ها و موقعیت‌های نیازمند توجه مشترک توافق کند. اگر دوری جغرافیایی مشکل اصلی است، ارتباط دیجیتال می‌تواند بخشی از راهکار باشد. درباره نوجوانان، گفت‌وگوی مشترک درباره حدود استفاده و هدف رسانه مناسب‌تر از این فرض است که هر دقیقه استفاده یک دقیقه از صمیمیت کم می‌کند. اینها پیشنهادهای عملی هستند و اثربخشی آنها در مجموعه مورد استفاده به‌صورت کارآزمایی اثبات نشده است.</p>
+<p id="text-171" data-source="text-171">در سطح سیاست، از آموزش سواد دیجیتال خانواده، طراحی کمتر مزاحم اعلان‌ها و سنجش دوره‌ای کیفیت روابط می‌توان دفاع کرد، بدون آنکه پیشاپیش فرض کنیم فناوری علت بحران است. پژوهش آینده باید مواجهه مشخص، پیامد معتبر، زمان‌بندی، معیار بحران، گروه مقایسه و عوامل جایگزین را از ابتدا تعریف کند.</p>
+<h3 id="text-172" data-source="text-172">چارچوب سه مسیر در عمل</h3>
+<p id="text-173" data-source="text-173">در یک خانواده ممکن است مسیر مزاحمت و مسیر پیونددهی همزمان رخ دهند. نوجوانی که با دوست دوردست ارتباط حمایتی دارد، شاید در زمان گفت‌وگوی خانوادگی هم با اعلان‌های گوشی مواجه شود. ارزش یکی لزوماً زیان دیگری را جبران نمی‌کند. مدل ما اجازه می‌دهد به جای حکم کلی درباره فناوری، برای موقعیت مشخص فرضیه‌ای تعریف کنیم: چه رفتاری، در چه زمان و رابطه‌ای، با چه پیامدی؟ مسیر خنثی یا نامعین نیز به معنی بی‌ضرری قطعی نیست؛ ممکن است شواهد برای تعیین جهت کافی نباشند.</p>
+<h3 id="text-174" data-source="text-174">پیشنهاد اجرایی قابل ارزیابی</h3>
+<p id="text-175" data-source="text-175">خانواده می‌تواند موقعیت‌های مهم گفت‌وگو را با توافق مشخص کند، برای تماس ضروری استثنا داشته باشد، و زمان ارتباط دیجیتال با بستگان دور را نیز حفظ کند. سپس رضایت اعضا، کیفیت تعامل و میزان وقفه را در چند نوبت ارزیابی کند. در دانشگاه یا سیاست عمومی، برنامه آموزش سواد دیجیتال می‌تواند به‌صورت آزمایشی با گروه مقایسه و سنجه‌های تعریف‌شده بررسی شود. این پیشنهادها با پذیرش خطرهای واقعی سازگارند؛ اثربخشی قطعی آنها از پژوهش‌های موجود در این کتابچه نتیجه نمی‌شود.</p>
+<h3 id="text-176" data-source="text-176">وجه اخلاقی دفاع</h3>
+<p id="text-177" data-source="text-177">هیچ خانواده‌ای نباید به‌دلیل تجربه آسیب ناشی از فناوری احساس کند تجربه‌اش انکار شده است. در عین حال، سیاست عمومی باید از برچسب‌زنی به تمام کاربران یا خانواده‌ها بر پایه شواهد محدود دوری کند. پذیرش رنج فردی و درخواست شواهد کافی برای ادعای جمعیتی دو موضع سازگارند.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-178" data-source="text-178">مبنای استناد</p></th><td><p id="text-179" data-source="text-179">سنتز آموزشی از <a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> ،<a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> ،<a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> ،<a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> ،<a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> ،<a href="#ref-R003" class="study-token"><bdi dir="ltr">R003</bdi></a> و <a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a>؛ پیشنهادها یافته تجربی مستقل نیستند.</p></td></tr>
+</tbody></table>
+</section>
+<section class="section" id="chapter-12" aria-labelledby="text-181"><header><span id="text-180" data-source="text-180" class="badge">12</span><h2 id="text-181" data-source="text-181">از شواهد به استدلال قابل دفاع</h2></header><aside class="talk" data-guide id="spoken-12"><strong>آخرین جمله را با موضوع رأی تمام کنید</strong><p>«ما دلیل داریم وقفه‌های مکرر را جدی بگیریم. برای رأی دادن به گزارهٔ امروز، یک سؤال دیگر هم داریم. کدام شواهد نشان می‌دهد تغییر فناوری باعث شده فاصلهٔ عاطفی پایدار در میان خانواده‌ها به حد بحران برسد؟ پاسخ ما با شواهدی که امروز شنیدیم، هنوز روشن نیست.»</p></aside>
+<p id="text-182" data-source="text-182">استدلال اول ـ دقت مفهومی: شواهد موجود درباره فابینگ و وقفه‌افکنی را نباید به کل پیشرفت فناوری تعمیم داد. رضایت رابطه، رفتار کودک، زمان هم‌مکانی و طلاق عاطفی نیز پیامدهای یکسان نیستند. استدلال دوم ـ علیت: ارتباط منفی واقعی می‌تواند علل متعدد و جهت دوسویه داشته باشد. استدلال سوم ـ بحران: برای حکم درباره سطح جمعیت، شواهد تاریخی و معیار معتبر گستره و شدت لازم است.</p>
+<p id="text-183" data-source="text-183">قوی‌ترین اعتراض حریف این است که گزاره کلی به اثر میانگین اشاره دارد و برای اثبات آن نیازی به آسیب همه خانواده‌ها نیست. پاسخ ما باید این باشد که درست است؛ اما میانگین اثر نیز باید بر مواجهه و پیامد مناسب برآورد شود. وجود کاربرد مثبت، منفی بودن میانگین را رد نمی‌کند و مشاهده آسیب در زیرگروه خاص هم برای اثبات بحران کافی نیست.</p>
+<p id="text-184" data-source="text-184">خط اصلی دفاع ما این است: «آسیب برخی الگوهای استفاده از فناوری را می‌پذیریم. اختلاف ما بر سر گستره، سازه پیامد و ادعای علّی بحران است. در شواهد بررسی‌شده، اندازه‌گیری مستقیمی از سرعت پیشرفت فناوری همراه با جدایی عاطفی و معیار بحران نداریم. پس ادعای گزاره در صورت‌بندی فعلی فراتر از پشتوانه مستند این مجموعه است.» این نتیجه رد قطعی گزاره در همه جمعیت‌ها نیست و با ورود شواهد معتبر جدید قابل اصلاح است.</p>
+<h3 id="text-185" data-source="text-185">متن پیشنهادی افتتاحیه</h3>
+<p id="text-186" data-source="text-186">ما با نگرانی درباره وقفه‌های فناوری، بی‌توجهی هنگام گفت‌وگو و افت برخی شاخص‌های روابط خانوادگی همدلیم. اما مناظره امروز بر سر وجود این خطرها نیست؛ بر سر این ادعاست که پیشرفت سریع فناوری خانواده‌های امروز را با بحران جدایی عاطفی مواجه کرده است. شواهد مرتبط با فابینگ نشان می‌دهند بعضی شیوه‌های استفاده با کیفیت پایین‌تر رابطه همراه‌اند؛ شواهد طولی، آزمایشی و جمعیتی نیز نشان می‌دهند پاسخ به نوع مواجهه، زمینه و طراحی پژوهش وابسته است. ما از پذیرش آسیب‌های مستند به نتیجه‌ای فراتر از داده‌ها نمی‌رسیم. برای ادعای بحران علّی، تعریف معتبر پیامد، داده جمعیتی و شواهد متناسب با علیت لازم است.</p>
+<h3 id="text-187" data-source="text-187">چهار پرسش متقابل</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-188" data-source="text-188">اول</p></th><td><p id="text-189" data-source="text-189">مواجهه مورد نظر شما سرعت پیشرفت است یا مقدار و نوع استفاده؟ دوم: کدام مطالعه جدایی عاطفی را به‌صورت مستقیم در سطح خانواده سنجیده است؟ سوم: کدام داده روندی، گستره و شدت بحران را نشان می‌دهد؟ چهارم: چگونه سهم فناوری را از تعارض پیشین، فشار زندگی و سایر تغییرات اجتماعی تفکیک کرده‌اید؟ پاسخ به هر پرسش را جداگانه بررسی کنیم و اگر حریف سند معتبر ارائه کرد، آن را بپذیریم.</p></td></tr>
+</tbody></table>
+<h3 id="text-190" data-source="text-190">سخت‌ترین اعتراض و پاسخ</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-191" data-source="text-191">اعتراض</p></th><td><p id="text-192" data-source="text-192">شما بر خلأ شواهد تکیه می‌کنید؛ شاید بحران واقعاً وجود داشته باشد و هنوز درست اندازه‌گیری نشده باشد. پاسخ: درست است و ما نیز از فقدان شاهد، نبود بحران را نتیجه نمی‌گیریم. اما این امکان، جای شاهد برای ادعای مطرح‌شده را نمی‌گیرد. نتیجه فعلی محدود است: این مجموعه برای انتساب یک بحران جمعیتی به سرعت پیشرفت فناوری کفایت ندارد. با داده‌های قوی‌تر، حکم علمی باید قابل بازبینی باشد.</p></td></tr>
+</tbody></table>
+<h3 id="text-193" data-source="text-193">جمع‌بندی گفتاری</h3>
+<p id="text-194" data-source="text-194">خطرهای فناوری را جدی بگیریم، اما مواجهه را با پیشرفت فناوری، افت رضایت را با جدایی عاطفی، و همبستگی را با بحران علّی یکی نگیریم. هدف پرسا نه دفاع بی‌قید از فناوری، بلکه دفاع از تناسب ادعا با شواهد و ارائه راهکار متناسب با نوع خطر است.</p>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-195" data-source="text-195">مبنای استناد</p></th><td><p id="text-196" data-source="text-196">سنتز بانک P11 و داوری مستقل، صص. ۲۰–۲۳؛ به‌ویژه ،<a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> ،<a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a> ،<a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> .<a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a>، <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a>، <a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a>، <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a></p></td></tr>
+</tbody></table>
+<aside class="talk" id="causal-role" data-guide=""><strong>اگر حریف گفت «فناوری یکی از علت‌هاست»</strong><p>این صورت‌بندی را بپذیرید و بپرسید «چه شاهدی نشان می‌دهد تغییر فناوری در ماندگار شدن این فاصله نقش داشته؟» برای نشان دادن نقش علّی، اعلام یک درصد دقیق ضروری نیست. برآورد اندازهٔ اثر وقتی مهم‌تر می‌شود که بحث به گستره یا شدت بحران می‌رسد.</p></aside></section>
+<section class="section" id="appendix-1" aria-labelledby="text-197"><header><h2 id="text-197" data-source="text-197">پیوست اول | میزگرد تحلیلی و نقد خصمانه</h2></header>
+<p id="text-198" data-source="text-198">این بخش شبیه‌سازی نقش‌های تخصصی توسط نویسنده است، نه گفتار اشخاص واقعی یا داوری مستقل تازه. معیار داوری در هر نقش، تناسب میان ادعا، سازه، طرح، عدد و قابلیت تعمیم است.</p>
+<h3 id="text-199" data-source="text-199">روان‌شناسی خانواده | آیا فقدان صمیمیت از قبل وجود داشته است؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-200" data-source="text-200">موافق</p></th><td><p id="text-201" data-source="text-201">وقفه‌های مکرر می‌توانند حس نادیده‌گرفته‌شدن ایجاد کنند و به تعارض دامن بزنند؛ <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> جهت ارتباط منفی را نشان می‌دهد. مخالف: نارضایتی پیشین نیز می‌تواند به کناره‌گیری و استفاده بیشتر از گوشی بینجامد. <a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a> رضایت را پیش از ردیابی سنجیده است. داوری: وجود ارتباط را بپذیریم؛ ترتیب علّی و پیامد خانوادگیِ پایدار نیاز به سنجش مناسب دارد.</p></td></tr>
+</tbody></table>
+<h3 id="text-202" data-source="text-202">روان‌شناسی رشد | آیا یافته نوجوانان به خردسالان تعمیم دارد؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-203" data-source="text-203">موافق</p></th><td><p id="text-204" data-source="text-204">کودک خردسال در تنظیم توجه و هیجان به مراقب نیاز دارد؛ <a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a> ارتباط منفی دلبستگی و استفاده والد در حضور کودک را گزارش می‌کند. مخالف: <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> درباره نوجوانی و استفاده از شبکه‌های اجتماعی است و نمی‌تواند یافته <a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a> را نقض کند. داوری: آسیب‌پذیری مرحله رشد مهم است؛ دفاع واحد درباره همه گروه‌های سنی نادرست است.</p></td></tr>
+</tbody></table>
+<h3 id="text-205" data-source="text-205">علوم شناختی و توجه | آیا حضور گوشی به تنهایی کافی است؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-206" data-source="text-206">موافق</p></th><td><p id="text-207" data-source="text-207">گوشی ممکن است توجه را به تعامل بیرونی معطوف کند؛ <a href="#ref-R005" class="study-token"><bdi dir="ltr">R005</bdi></a> چنین اثری را در بعضی شرایط نشان داد. مخالف: <a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> و <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> در تکرار، اثر مورد انتظار را به‌طور معنادار نیافتند. داوری: فرضیه حضور صرف را از استفاده فعال و قطع واقعی گفتگو جدا کنیم. شواهد تکرار اثر را تضعیف می‌کنند، نه اینکه نبود اثر را اثبات کنند.</p></td></tr>
+</tbody></table>
+<h3 id="text-208" data-source="text-208">روان‌سنجی | آیا فابینگ همان جدایی عاطفی است؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-209" data-source="text-209">موافق</p></th><td><p id="text-210" data-source="text-210">مقیاس فابینگ با طلاق عاطفی همبسته است؛ <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> شاهد ایرانی دارد. مخالف: ضریب کوچک و سنجش مقطعیِ روان‌سنجی، معادل سنجش بحران نیست؛ ساختار عاملی نیز نیازمند بازآزمایی مستقل است. داوری: برای تعمیم، روایی سازه، هم‌ارزی سنجش و آستانه‌های شدت و تداوم لازم‌اند.</p></td></tr>
+</tbody></table>
+<h3 id="text-211" data-source="text-211">آمار و فراتحلیل | آیا ۱۹٬۶۹۸ نفر اختلاف را خاتمه می‌دهند؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-212" data-source="text-212">موافق</p></th><td><p id="text-213" data-source="text-213">تعداد زیاد نمونه‌ها و جهت منفی چند پیامد نشان می‌دهد نگرانی نباید نادیده گرفته شود. مخالف: ناهمگونی بالا، مقیاس مبهم، ناسازگاری جدول و طرح‌های غالباً مقطعی، حد استنتاج را تعیین می‌کنند. داوری: جهت ارتباط را گزارش کنیم، برآوردهای مورد تردید را با هشدار بیاوریم و از جمع نمونه‌های هم‌پوشان اجتناب کنیم.</p></td></tr>
+</tbody></table>
+<h3 id="text-214" data-source="text-214">استنباط علّی | آیا شواهد طولی برای علت کافی‌اند؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-215" data-source="text-215">موافق</p></th><td><p id="text-216" data-source="text-216">تقدم زمانی در <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> احتمال یک مسیر اثر را تقویت می‌کند. مخالف: <a href="#ref-R019" class="study-token"><bdi dir="ltr">R019</bdi></a> چرخه استرس و رفتار کودک را هم نشان می‌دهد؛ مدل کلاسیک تفاوت‌های پایدار افراد را از تغییرات درون فرد جدا نمی‌کند. <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> در طرح متفاوت بعد از FDR مسیر پایدار معنادار نیافت. داوری: دو مطالعه یک فرضیه واحد را نیازموده‌اند؛ تداوم و جهت اثر همچنان باز است.</p></td></tr>
+</tbody></table>
+<h3 id="text-217" data-source="text-217">جمعیت‌شناسی و جامعه‌شناسی | آیا تغییر شاخص‌های خانوادگی بحران است؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-218" data-source="text-218">موافق</p></th><td><p id="text-219" data-source="text-219">افزایش زمان تنها در کنار هم در <a href="#ref-R008" class="study-token"><bdi dir="ltr">R008</bdi></a> و افت حمایت دختران در <a href="#ref-R026" class="study-token"><bdi dir="ltr">R026</bdi></a> نگرانی واقعی‌اند. مخالف: تغییر همه شاخص‌ها هم‌جهت نیست و <a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> بهبود برخی شاخص‌های ارتباطی را همزمان با بدتر شدن مشکلات هیجانی نشان می‌دهد. داوری: شواهد جمعیتی به تعریف بحران، خط پایه قابل مقایسه و سنجش سهم فناوری نیاز دارند؛ هیچ آستانه دلخواهی تعیین نشود.</p></td></tr>
+</tbody></table>
+<h3 id="text-220" data-source="text-220">ارتباطات و خانواده فراملی | آیا ارتباط دیجیتال جای صمیمیت را می‌گیرد؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-221" data-source="text-221">موافق</p></th><td><p id="text-222" data-source="text-222">ارتباط آنلاین ممکن است تعارض یا فشار در دسترس بودن ایجاد کند. مخالف: <a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> و <a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> کاربردهای حمایتگر و حفظ پیوند را نیز توصیف می‌کنند. داوری: سود در دوری جغرافیایی، زیان در هم‌حضوری را نفی نمی‌کند. برای پیامد خالص باید فراوانی، کیفیت و اهمیت هر کاربرد اندازه‌گیری شود.</p></td></tr>
+</tbody></table>
+<h3 id="text-223" data-source="text-223">طراحی فناوری و سیاست‌گذاری | آیا نقد گزاره به معنای دفاع از صنعت است؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-224" data-source="text-224">موافق</p></th><td><p id="text-225" data-source="text-225">اعلان‌ها و هنجار پاسخ فوری می‌توانند در قطع تعامل نقش داشته باشند. مخالف: نقش طراحی فناوری ممکن است واقعی باشد، اما داده‌های موجود بار جمعیتی منتسب به آن را برآورد نمی‌کنند. داوری: سیاست کاهش وقفه‌های ناخواسته و حمایت از ارتباط معنادار قابل پیشنهاد است، بدون ادعای اثربخشی اثبات‌نشده.</p></td></tr>
+</tbody></table>
+<h3 id="text-226" data-source="text-226">منطق و داوری مناظره | آیا تیم مخالف از فقدان شاهد سوءاستفاده می‌کند؟</h3>
+<table class="rows"><tbody>
+<tr><th scope="row"><p id="text-227" data-source="text-227">موافق</p></th><td><p id="text-228" data-source="text-228">مجموعه شواهد سازگار از طرح‌های مختلف، حتی بدون یک مطالعه جامع، می‌تواند از ادعای چندعلتی حمایت کند. مخالف: درست است؛ لزومی ندارد یک مطالعه همه اجزا را بسنجد. اما پیوند میان شواهد مکمل باید روشن باشد و داده‌های فعلی نه مواجهه سرعت پیشرفت، نه پیامد بحران و نه سهم علّی را به حد کافی به هم متصل می‌کنند. داوری: نبود شاهد مستقیم به تنهایی ابطال نیست؛ قوت سنتز و بدیل‌های علّی تعیین‌کننده‌اند.</p></td></tr>
+</tbody></table>
+<h3 id="text-229" data-source="text-229">حکم میزگرد و قاعده بازنگری موضع</h3>
+<p id="text-230" data-source="text-230">موضع مخالف در صورت‌بندی فعلی قابل دفاع است: وجود آسیب‌های موضعی پذیرفته می‌شود و ادعای بحران علّی جمعیتی در مجموعه بررسی‌شده پشتوانه کافی ندارد. با این حال، اگر داده‌های معتبر نماینده جمعیت، روند شدت و تداوم جدایی عاطفی، و شواهد علّی سازگار درباره نقش پیشرفت فناوری فراهم شوند، موضع باید بازنگری شود. این حکم درباره بسته موجود است، نه نفی بحران در جهان یا ایران.</p>
+</section>
+<section class="section" id="appendix-2" aria-labelledby="text-231"><header><h2 id="text-231" data-source="text-231">پیوست دوم | دفتر کنترل هدفمند منابع</h2></header>
+<p id="text-232" data-source="text-232">کنترل ۲ دسامبر ۲۰۲۶ با متن HTML ناشران و نمایه‌های معتبر؛ این دفتر فقط ادعاهای منتخب را کنترل می‌کند. شماره صفحات PDF قبلی از بانک و گزارش Claude آمده است. DOI یا مسیر ناشر برای مراجعه درج شده است. عدم دسترسی به پیوست‌ها و کامل نبودن ممیزی همچنان برقرار است.</p>
+<h3 id="text-233" data-source="text-233"><a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a> | متن ناشر و جداول ۱، ۲، ۳، ۴، ۵، ۶</h3>
+<p id="text-234" data-source="text-234">تأیید شمار ۵۲ مطالعه، ۵۸ نمونه و ۱۹٬۶۹۸ نفر؛ تأیید ردیف رضایت رابطه؛ تأیید برآورد بیرون از CI در جدول ۵؛ حد ۱٫۱۲۷ در جدول ۶ به مقیاس وابسته است. <a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> در جدول ۲ وارد شده و شاهد مستقل اضافه بر فراتحلیل نیست. نمره ردیف Roberts &amp; David در جدول ۱ نیازمند بررسی قواعد امتیازدهی است؛ ادعای غلط بودن نمره بدون احراز قاعده قطعی نیست. مقیاس و بازتحلیل باز. <a href="https://doi.org/10.3389/fpsyg.2025.1561159"><bdi class="math" dir="ltr">https://doi.org/10.3389/fpsyg.2025.1561159</bdi></a></p>
+<h3 id="text-235" data-source="text-235"><a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> و <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> | ناشر / چکیده و متن</h3>
+<p id="text-236" data-source="text-236">اصل <a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> (PDF صص. ۲ و ۵–۷) و <a href="#ref-R007" class="study-token"><bdi dir="ltr">R007</bdi></a> نتیجه عدم تکرار اثر حضور صرف گوشی را تأیید می‌کنند. <a href="#ref-R006" class="study-token"><bdi dir="ltr">R006</bdi></a> تکرار جزئی با همکار پژوهشگر است؛ نبود هم‌ارزی و محدودیت تعمیم برقرار است. <a href="https://doi.org/10.1371/journal.pone.0251451"><bdi class="math" dir="ltr">https://doi.org/10.1371/journal.pone.0251451</bdi></a> ؛ <a href="https://doi.org/10.1080/10510974.2018.1467941"><bdi class="math" dir="ltr">https://doi.org/10.1080/10510974.2018.1467941</bdi></a></p>
+<h3 id="text-237" data-source="text-237"><a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a> | JAMA Pediatrics</h3>
+<p id="text-238" data-source="text-238">چکیده نتیجه دلبستگی <bdi class="math" dir="ltr">r=−0.10</bdi> و 95% CI از −0.19 تا −0.01 را تأیید می‌کند. مکمل‌ها و ممیزی کامل باز. <a href="https://doi.org/10.1001/jamapediatrics.2025.0682"><bdi class="math" dir="ltr">https://doi.org/10.1001/jamapediatrics.2025.0682</bdi></a></p>
+<h3 id="text-239" data-source="text-239"><a href="#ref-R012" class="study-token"><bdi dir="ltr">R012</bdi></a> | متن PMC، بخش سنجش و یافته‌ها</h3>
+<p id="text-240" data-source="text-240">تفاوت ابزارها و هدف ارتباط و جهت‌های مختلف گزارش تأیید شد. داوری ROBIS ثبت‌شده Codex حفظ می‌شود، اما داوری دوم کامل نشده است. دو گزارش Jensen را طبق بانک وابسته در نظر می‌گیریم؛ میزان اشتراک نمونه نیازمند بررسی مستقیم مطالعات اولیه است. <a href="https://doi.org/10.1002/jad.70233"><bdi class="math" dir="ltr">https://doi.org/10.1002/jad.70233</bdi></a></p>
+<h3 id="text-241" data-source="text-241"><a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a> | صفحه ناشر</h3>
+<p id="text-242" data-source="text-242"><a href="#ref-R014" class="study-token"><bdi dir="ltr">R014</bdi></a>: جدول ۵ PDF صص. ۱۴–۱۵ و گزارش تطبیقی، ۱۹/۵۳/۷۵ کد پیامد هیجانی را ثبت کرده‌اند. واحد تحلیل کد است، نه افراد یا برآورد خالص اثر. حکم ROBIS پرخطر در بانک ثبت شده است. <a href="https://doi.org/10.1111/jftr.70090"><bdi class="math" dir="ltr">https://doi.org/10.1111/jftr.70090</bdi></a></p>
+<h3 id="text-243" data-source="text-243"><a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> و <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> | نمایه و چکیده</h3>
+<p id="text-244" data-source="text-244"><a href="#ref-R016" class="study-token"><bdi dir="ltr">R016</bdi></a> (PDF ص. ۱) و <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> (PDF ص. ۳) و گزارش تطبیقی: هویت روان‌سنجی، ضرایب ۰٫۱۱۷ و −۰٫۱۲۶، شمار ۱۹۸ از ۲۰۳۳ و ۹٫۷ درصد تأیید شدند. COSMIN کامل نیست؛ JBI شیوع <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a> در بانک تکمیل شده است؛ OR مورد اختلاف از دفاع حذف شود. <a href="https://doi.org/10.22034/fcp.2024.139830.2186"><bdi class="math" dir="ltr">https://doi.org/10.22034/fcp.2024.139830.2186</bdi></a> ؛ <a href="https://doi.org/10.4103/jehp.jehp_570_19"><bdi class="math" dir="ltr">https://doi.org/10.4103/jehp.jehp_570_19</bdi></a></p>
+<h3 id="text-245" data-source="text-245"><a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a> | متن اصلی بخش نتایج، جداول ۲ تا ۴</h3>
+<p id="text-246" data-source="text-246"><a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a>: نتایج اصلی در گزارش تطبیقی با جداول ۲ تا ۴ مقابله شده‌اند. چهار مسیر خام و صفر پس از FDR؛ دو همبستگی مقطعی و یک ارتباط مثبت بین‌خانوادگی. آماره <bdi class="math" dir="ltr">χ²(1)=19.78</bdi> و <bdi class="math" dir="ltr">p=.535</bdi> در مدل ۱ جدول ۴ با آزمون استاندارد متناظر سازگار نیست؛ مقدار درست معلوم نیست و در استدلال استفاده نمی‌شود. <a href="https://doi.org/10.1007/s10964-026-02362-5"><bdi class="math" dir="ltr">https://doi.org/10.1007/s10964-026-02362-5</bdi></a></p>
+<h3 id="text-247" data-source="text-247"><a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a> | متن ناشر، H1 و RQ1، جدول ۳</h3>
+<p id="text-248" data-source="text-248">مجموع چاپ‌شده ۱۰۲ درصد در H1 و ۵۸۹ کد زمینه‌ای در RQ1 تأیید شد. علت دقیق ۱۰۲ درصد حل نشده است. ۵۰ موقعیت منفی را درصد افراد آسیب‌دیده نخوانیم. <a href="https://doi.org/10.1177/20501579241298271"><bdi class="math" dir="ltr">https://doi.org/10.1177/20501579241298271</bdi></a></p>
+<h3 id="text-249" data-source="text-249"><a href="#ref-R024" class="study-token"><bdi dir="ltr">R024</bdi></a> | متن ناشر، روش و نتایج مرحله دوم</h3>
+<p id="text-250" data-source="text-250">خط پایه رضایت قبل از ردیابی هشت‌روزه و ضریب <bdi class="math" dir="ltr">β=−0.17</bdi> در مرحله دوم مدل تأیید شدند. تعبیر پیش‌بینی آماری به علیت ناموجه است. تفاوت جنسیتی نیاز به تفسیر آزمون تعامل دارد. <a href="https://doi.org/10.1155/hbe2/3547526"><bdi class="math" dir="ltr">https://doi.org/10.1155/hbe2/3547526</bdi></a></p>
+<h3 id="text-251" data-source="text-251"><a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> | متن ناشر، بخش Behaviour changes و شکل ۳</h3>
+<p id="text-252" data-source="text-252">PDF ،<a href="#ref-R029" class="study-token"><bdi dir="ltr">R029</bdi></a> ص. ۸، شکل ۳: نسبت‌های خطر کم‌گفت‌وگویی و مشاجره هفتگی در دو انتهای دوره با گزارش قبلی مطابقت دارند؛ بازگشت صعودی مشاجره در موج پایانی حفظ شود. تحلیل علّی فناوری و ممیزی مکمل‌ها انجام نشده است. <a href="https://doi.org/10.1007/s10654-026-01480-5"><bdi class="math" dir="ltr">https://doi.org/10.1007/s10654-026-01480-5</bdi></a></p>
+</section>
+<section class="section" id="appendix-3" aria-labelledby="text-253"><header><h2 id="text-253" data-source="text-253">پیوست سوم | منابع بانک شواهد و حدود استناد</h2></header>
+<p id="text-254" data-source="text-254">شناسه‌ها ثابت‌اند. عنوان و DOI از بانک و اصل فایل‌های بازیابی‌شده استخراج شده‌اند. وضعیت هر منبع آخرین ثبت Codex و موجودی فایل در این گفتگو را از هم جدا می‌کند. «تکمیل ثبت‌شده» یعنی ارزیابی در دامنه تعیین‌شده ثبت شده، نه تأیید مستقل تمام بندها. فهرست، مرور نظام‌مند تازه یا فهرست ۳۴ مطالعه مستقل نیست.</p>
+<article class="ref" id="ref-R001"><h3 id="text-255" data-source="text-255"><bdi class="study-token" dir="ltr">R001</bdi> — Effects of information and communication technology on the quality of family relationships: A systematic review</h3>
+<p id="text-256" data-source="text-256" class="doi">DOI: <a href="https://doi.org/10.1177/02654075221087942"><bdi class="math" dir="ltr">10.1177/02654075221087942</bdi></a></p>
+<p id="text-257" data-source="text-257">ارزیابی جزئی در بانک؛ دسترسی محدود به چکیده/بخش‌های نمایه‌شده.</p>
+</article>
+<article class="ref" id="ref-R002"><h3 id="text-258" data-source="text-258"><bdi class="study-token" dir="ltr">R002</bdi> — A meta-analytic study of partner phubbing and its antecedents and consequences</h3>
+<p id="text-259" data-source="text-259" class="doi">DOI: <a href="https://doi.org/10.3389/fpsyg.2025.1561159"><bdi class="math" dir="ltr">10.3389/fpsyg.2025.1561159</bdi></a></p>
+<p id="text-260" data-source="text-260">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R003"><h3 id="text-261" data-source="text-261"><bdi class="study-token" dir="ltr">R003</bdi> — Unpacking the first decade (2014–2024) of research on phubbing and technoference in intimate relationships</h3>
+<p id="text-262" data-source="text-262" class="doi">DOI: <a href="https://doi.org/10.1016/j.chbr.2026.101256"><bdi class="math" dir="ltr">10.1016/j.chbr.2026.101256</bdi></a></p>
+<p id="text-263" data-source="text-263">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R004"><h3 id="text-264" data-source="text-264"><bdi class="study-token" dir="ltr">R004</bdi> — Daily Technology Interruptions and Emotional and Relational Well-Being</h3>
+<p id="text-265" data-source="text-265" class="doi">DOI: <a href="https://doi.org/10.1016/j.chb.2019.04.027"><bdi class="math" dir="ltr">10.1016/j.chb.2019.04.027</bdi></a></p>
+<p id="text-266" data-source="text-266">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R005"><h3 id="text-267" data-source="text-267"><bdi class="study-token" dir="ltr">R005</bdi> — Can You Connect with Me Now?</h3>
+<p id="text-268" data-source="text-268" class="doi">DOI: <a href="https://doi.org/10.1177/0265407512453827"><bdi class="math" dir="ltr">10.1177/0265407512453827</bdi></a></p>
+<p id="text-269" data-source="text-269">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R006"><h3 id="text-270" data-source="text-270"><bdi class="study-token" dir="ltr">R006</bdi> — Replication of the Mere Presence Hypothesis</h3>
+<p id="text-271" data-source="text-271" class="doi">DOI: <a href="https://doi.org/10.1080/10510974.2018.1467941"><bdi class="math" dir="ltr">10.1080/10510974.2018.1467941</bdi></a></p>
+<p id="text-272" data-source="text-272">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R007"><h3 id="text-273" data-source="text-273"><bdi class="study-token" dir="ltr">R007</bdi> — How Bad Is the Mere Presence of a Phone?</h3>
+<p id="text-274" data-source="text-274" class="doi">DOI: <a href="https://doi.org/10.1371/journal.pone.0251451"><bdi class="math" dir="ltr">10.1371/journal.pone.0251451</bdi></a></p>
+<p id="text-275" data-source="text-275">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R008"><h3 id="text-276" data-source="text-276"><bdi class="study-token" dir="ltr">R008</bdi> — Changing Times Together? A Time-Diary Analysis of Family Time in the Digital Age in the United Kingdom</h3>
+<p id="text-277" data-source="text-277" class="doi">DOI: <a href="https://doi.org/10.1111/jomf.12564"><bdi class="math" dir="ltr">10.1111/jomf.12564</bdi></a></p>
+<p id="text-278" data-source="text-278">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R009"><h3 id="text-279" data-source="text-279"><bdi class="study-token" dir="ltr">R009</bdi> — Parental Technology Use in a Child’s Presence and Health and Development in the Early Years</h3>
+<p id="text-280" data-source="text-280" class="doi">DOI: <a href="https://doi.org/10.1001/jamapediatrics.2025.0682"><bdi class="math" dir="ltr">10.1001/jamapediatrics.2025.0682</bdi></a></p>
+<p id="text-281" data-source="text-281">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R010"><h3 id="text-282" data-source="text-282"><bdi class="study-token" dir="ltr">R010</bdi> — Parental Technoference and Child Problematic Media Use: Meta-Analysis</h3>
+<p id="text-283" data-source="text-283" class="doi">DOI: <a href="https://doi.org/10.2196/57636"><bdi class="math" dir="ltr">10.2196/57636</bdi></a></p>
+<p id="text-284" data-source="text-284">ممیزی رسمی تکمیل نشده؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R011"><h3 id="text-285" data-source="text-285"><bdi class="study-token" dir="ltr">R011</bdi> — Social Media Use and Family Connectedness</h3>
+<p id="text-286" data-source="text-286" class="doi">DOI: <a href="https://doi.org/10.1177/14614448211016885"><bdi class="math" dir="ltr">10.1177/14614448211016885</bdi></a></p>
+<p id="text-287" data-source="text-287">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R012"><h3 id="text-288" data-source="text-288"><bdi class="study-token" dir="ltr">R012</bdi> — Parent-Adolescent Digital Communication and Relationship Quality in the United States</h3>
+<p id="text-289" data-source="text-289" class="doi">DOI: <a href="https://doi.org/10.1002/jad.70233"><bdi class="math" dir="ltr">10.1002/jad.70233</bdi></a></p>
+<p id="text-290" data-source="text-290">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R013"><h3 id="text-291" data-source="text-291"><bdi class="study-token" dir="ltr">R013</bdi> — The role of Information and communication technology (ICT) in the relationship between grandparents and grandchildren in Asia</h3>
+<p id="text-292" data-source="text-292" class="doi">DOI: <a href="https://doi.org/10.1080/29949769.2025.2516223"><bdi class="math" dir="ltr">10.1080/29949769.2025.2516223</bdi></a></p>
+<p id="text-293" data-source="text-293">ممیزی رسمی تکمیل نشده؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R014"><h3 id="text-294" data-source="text-294"><bdi class="study-token" dir="ltr">R014</bdi> — Connecting Across Borders</h3>
+<p id="text-295" data-source="text-295" class="doi">DOI: <a href="https://doi.org/10.1111/jftr.70090"><bdi class="math" dir="ltr">10.1111/jftr.70090</bdi></a></p>
+<p id="text-296" data-source="text-296">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R015"><h3 id="text-297" data-source="text-297"><bdi class="study-token" dir="ltr">R015</bdi> — Digital Media in Intergenerational Communication</h3>
+<p id="text-298" data-source="text-298" class="doi">DOI: <a href="https://doi.org/10.1007/s10209-022-00957-w"><bdi class="math" dir="ltr">10.1007/s10209-022-00957-w</bdi></a></p>
+<p id="text-299" data-source="text-299">ممیزی رسمی تکمیل نشده؛ PDF در این گفتگو دریافت نشده؛ استخراج پیشین بانک در حد ثبت‌شده.</p>
+</article>
+<article class="ref" id="ref-R016"><h3 id="text-300" data-source="text-300"><bdi class="study-token" dir="ltr">R016</bdi> — Investigation of the Psychometric Characteristics of the Persian Version of the Partner Phubbing Scale in Iranian Couples</h3>
+<p id="text-301" data-source="text-301" class="doi">DOI: <a href="https://doi.org/10.22034/fcp.2024.139830.2186"><bdi class="math" dir="ltr">10.22034/fcp.2024.139830.2186</bdi></a></p>
+<p id="text-302" data-source="text-302">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R017"><h3 id="text-303" data-source="text-303"><bdi class="study-token" dir="ltr">R017</bdi> — Marital Satisfaction and Emotional Divorce Among Iranian Married Individuals</h3>
+<p id="text-304" data-source="text-304" class="doi">DOI: <a href="https://doi.org/10.4103/jehp.jehp_570_19"><bdi class="math" dir="ltr">10.4103/jehp.jehp_570_19</bdi></a></p>
+<p id="text-305" data-source="text-305">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R018"><h3 id="text-306" data-source="text-306"><bdi class="study-token" dir="ltr">R018</bdi> — The moderating role of psychological flexibility in the relationship between partner phubbing and romantic jealousy among Iranian women</h3>
+<p id="text-307" data-source="text-307" class="doi">DOI: <a href="https://doi.org/10.1186/s40359-026-05329-0"><bdi class="math" dir="ltr">10.1186/s40359-026-05329-0</bdi></a></p>
+<p id="text-308" data-source="text-308">ممیزی رسمی تکمیل نشده؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R019"><h3 id="text-309" data-source="text-309"><bdi class="study-token" dir="ltr">R019</bdi> — Technoference: Longitudinal Associations Between Parent Technology Use, Parenting Stress, and Child Behavior Problems</h3>
+<p id="text-310" data-source="text-310" class="doi">DOI: <a href="https://doi.org/10.1038/s41390-018-0052-6"><bdi class="math" dir="ltr">10.1038/s41390-018-0052-6</bdi></a></p>
+<p id="text-311" data-source="text-311">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R020"><h3 id="text-312" data-source="text-312"><bdi class="study-token" dir="ltr">R020</bdi> — Technoference: Parent Distraction With Technology and Associations With Child Behavior Problems</h3>
+<p id="text-313" data-source="text-313" class="doi">DOI: <a href="https://doi.org/10.1111/cdev.12822"><bdi class="math" dir="ltr">10.1111/cdev.12822</bdi></a></p>
+<p id="text-314" data-source="text-314">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R021"><h3 id="text-315" data-source="text-315"><bdi class="study-token" dir="ltr">R021</bdi> — Social Media Use and the Quality of Family Relationships: A Six-Wave Longitudinal Study of Within-Family Effects from Age 10 to 20</h3>
+<p id="text-316" data-source="text-316" class="doi">DOI: <a href="https://doi.org/10.1007/s10964-026-02362-5"><bdi class="math" dir="ltr">10.1007/s10964-026-02362-5</bdi></a></p>
+<p id="text-317" data-source="text-317">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R022"><h3 id="text-318" data-source="text-318"><bdi class="study-token" dir="ltr">R022</bdi> — Disentangling the Good, the Bad, and the Neutral of Co-Present Mobile Phone Use</h3>
+<p id="text-319" data-source="text-319" class="doi">DOI: <a href="https://doi.org/10.1177/20501579241298271"><bdi class="math" dir="ltr">10.1177/20501579241298271</bdi></a></p>
+<p id="text-320" data-source="text-320">ارزیابی تکمیل‌شده در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R023"><h3 id="text-321" data-source="text-321"><bdi class="study-token" dir="ltr">R023</bdi> — A Dyadic Multimethod Study of Partner Phubbing, Smartphone Conflict, and Relationship Quality</h3>
+<p id="text-322" data-source="text-322" class="doi">DOI: <a href="https://doi.org/10.1007/s12144-024-06893-7"><bdi class="math" dir="ltr">10.1007/s12144-024-06893-7</bdi></a></p>
+<p id="text-323" data-source="text-323">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R024"><h3 id="text-324" data-source="text-324"><bdi class="study-token" dir="ltr">R024</bdi> — Objective Phone Use During Time With One’s Partner</h3>
+<p id="text-325" data-source="text-325" class="doi">DOI: <a href="https://doi.org/10.1155/hbe2/3547526"><bdi class="math" dir="ltr">10.1155/hbe2/3547526</bdi></a></p>
+<p id="text-326" data-source="text-326">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R025"><h3 id="text-327" data-source="text-327"><bdi class="study-token" dir="ltr">R025</bdi> — Trends in Adolescents’ Perceived Parental Communication Across 32 Countries</h3>
+<p id="text-328" data-source="text-328" class="doi">DOI: <a href="https://doi.org/10.1093/eurpub/ckv034"><bdi class="math" dir="ltr">10.1093/eurpub/ckv034</bdi></a></p>
+<p id="text-329" data-source="text-329">ارزیابی جزئی در بانک؛ PDF در این گفتگو دریافت نشده؛ استخراج پیشین بانک در حد ثبت‌شده.</p>
+</article>
+<article class="ref" id="ref-R026"><h3 id="text-330" data-source="text-330"><bdi class="study-token" dir="ltr">R026</bdi> — A focus on adolescent social contexts in Europe, central Asia and Canada</h3>
+<p id="text-331" data-source="text-331">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R027"><h3 id="text-332" data-source="text-332"><bdi class="study-token" dir="ltr">R027</bdi> — The Relationship Between Partner Phubbing and Relationship Satisfaction: A Systematic Review and Meta-Analysis</h3>
+<p id="text-333" data-source="text-333" class="doi">DOI: <a href="https://doi.org/10.1007/s10902-026-01118-z"><bdi class="math" dir="ltr">10.1007/s10902-026-01118-z</bdi></a></p>
+<p id="text-334" data-source="text-334">ممیزی رسمی تکمیل نشده؛ دسترسی محدود به چکیده/بخش‌های نمایه‌شده.</p>
+</article>
+<article class="ref" id="ref-R028"><h3 id="text-335" data-source="text-335"><bdi class="study-token" dir="ltr">R028</bdi> — Connecting and Disconnecting: Information and Communication Technology in Family Relationships</h3>
+<p id="text-336" data-source="text-336">ارزیابی جزئی در بانک؛ PDF متن تلفیقی رساله؛ متن کامل مقالات ضمیمه نیست.</p>
+</article>
+<article class="ref" id="ref-R029"><h3 id="text-337" data-source="text-337"><bdi class="study-token" dir="ltr">R029</bdi> — Trends in mental health and behavioural outcomes in UK 10–15 year olds from 2009 to 2024</h3>
+<p id="text-338" data-source="text-338" class="doi">DOI: <a href="https://doi.org/10.1007/s10654-026-01480-5"><bdi class="math" dir="ltr">10.1007/s10654-026-01480-5</bdi></a></p>
+<p id="text-339" data-source="text-339">ارزیابی جزئی در بانک؛ PDF دریافت شده.</p>
+</article>
+<article class="ref" id="ref-R030"><h3 id="text-340" data-source="text-340"><bdi class="study-token" dir="ltr">R030</bdi> — Stability and Change in Intergenerational Family Relations Across Two Decades: Findings From the German Ageing Survey, 1996–2014</h3>
+<p id="text-341" data-source="text-341" class="doi">DOI: <a href="https://doi.org/10.1093/geronb/gbz027"><bdi class="math" dir="ltr">10.1093/geronb/gbz027</bdi></a></p>
+<p id="text-342" data-source="text-342">ارزیابی جزئی در بانک؛ دسترسی محدود به چکیده/بخش‌های نمایه‌شده.</p>
+</article>
+<article class="ref" id="ref-R031"><h3 id="text-343" data-source="text-343"><bdi class="study-token" dir="ltr">R031</bdi> — Continuity and Change in Marital Quality Between 1980 and 2000</h3>
+<p id="text-344" data-source="text-344" class="doi">DOI: <a href="https://doi.org/10.1111/j.1741-3737.2003.00001.x"><bdi class="math" dir="ltr">10.1111/j.1741-3737.2003.00001.x</bdi></a></p>
+<p id="text-345" data-source="text-345">ارزیابی جزئی در بانک؛ فقط صفحه اول PDF؛ متن برخط پیشین در حد استخراج مقدماتی؛ جدول‌ها باز.</p>
+</article>
+<article class="ref" id="ref-R032"><h3 id="text-346" data-source="text-346"><bdi class="study-token" dir="ltr">R032</bdi> — HBSC England National Report: Findings from the 2021–2022 HBSC Study for England</h3>
+<p id="text-347" data-source="text-347">ارزیابی جزئی در بانک؛ PDF در این گفتگو دریافت نشده؛ استخراج پیشین بانک در حد ثبت‌شده.</p>
+</article>
+<article class="ref" id="ref-R033"><h3 id="text-348" data-source="text-348"><bdi class="study-token" dir="ltr">R033</bdi> — Partner phubbing and relationship satisfaction: Self-esteem and marital status as moderators</h3>
+<p id="text-349" data-source="text-349" class="doi">DOI: <a href="https://doi.org/10.1007/s12144-019-00275-0"><bdi class="math" dir="ltr">10.1007/s12144-019-00275-0</bdi></a></p>
+<p id="text-350" data-source="text-350">ارزیابی جزئی در بانک؛ PDF در این گفتگو دریافت نشده؛ استخراج پیشین بانک در حد ثبت‌شده.</p>
+</article>
+<article class="ref" id="ref-R034"><h3 id="text-351" data-source="text-351"><bdi class="study-token" dir="ltr">R034</bdi> — Nähe auf Distanz: Bleiben die Beziehungen zwischen älteren Eltern und ihren erwachsenen Kindern trotz wachsender Wohnentfernungen gut?</h3>
+<p id="text-352" data-source="text-352" class="doi">DOI: <a href="https://doi.org/10.1007/978-3-658-12502-8_14"><bdi class="math" dir="ltr">10.1007/978-3-658-12502-8_14</bdi></a></p>
+<p id="text-353" data-source="text-353">ارزیابی جزئی در بانک؛ PDF دریافت شده با نام <a href="#ref-R033" class="study-token"><bdi dir="ltr">R033</bdi></a>.pdf؛ هویت <a href="#ref-R034" class="study-token"><bdi dir="ltr">R034</bdi></a> از DOI تأیید شد.</p>
+</article>
+<h3 id="text-354" data-source="text-354">محدودیت‌های باز برای استناد رسمی</h3>
+<p id="text-355" data-source="text-355">موارد باز: مقیاس و تصحیح اعداد <a href="#ref-R002" class="study-token"><bdi dir="ltr">R002</bdi></a>؛ علت مجموع ۱۰۲ درصد <a href="#ref-R022" class="study-token"><bdi dir="ltr">R022</bdi></a>؛ تصحیح برازش <a href="#ref-R021" class="study-token"><bdi dir="ltr">R021</bdi></a>؛ OR متعارض <a href="#ref-R017" class="study-token"><bdi dir="ltr">R017</bdi></a>؛ هم‌پوشانی کامل مرورها و مکمل‌ها (از جمله <a href="#ref-R009" class="study-token"><bdi dir="ltr">R009</bdi></a>)؛ داوری رسمی منابع دیگر؛ نبود متن کامل ،<a href="#ref-R001" class="study-token"><bdi dir="ltr">R001</bdi></a> <a href="#ref-R027" class="study-token"><bdi dir="ltr">R027</bdi></a> و <a href="#ref-R030" class="study-token"><bdi dir="ltr">R030</bdi></a>؛ PDFهای <a href="#ref-R032" class="study-token"><bdi dir="ltr">R032</bdi></a> ،<a href="#ref-R025" class="study-token"><bdi dir="ltr">R025</bdi></a> ،<a href="#ref-R015" class="study-token"><bdi dir="ltr">R015</bdi></a> و <a href="#ref-R033" class="study-token"><bdi dir="ltr">R033</bdi></a> در این گفتگو دریافت نشده‌اند؛ <a href="#ref-R031" class="study-token"><bdi dir="ltr">R031</bdi></a> فقط صفحه اول است؛ <a href="#ref-R028" class="study-token"><bdi dir="ltr">R028</bdi></a> متن تلفیقی رساله است. این موارد مانع استفاده آموزشی مشروط نیستند، اما نمی‌توان آنها را بسته‌شده تلقی کرد.</p>
+</section>
+</div></div>
+<footer class="footer"><span>پرسا · گزارهٔ یازدهم</span><a href="#top">بازگشت به ابتدا</a></footer>
+</main>
+<script>
+(() => {
+  const form = document.getElementById('search');
+  const input = document.getElementById('query');
+  function sourceCode(value) {
+    return value.replace(/\br\s*[-–]?\s*0*(\d{1,3})\b/g, (_, n) => 'r' + n.padStart(3, '0'));
+  }
+  const clear = document.getElementById('clear');
+  const status = document.getElementById('status');
+  const list = document.getElementById('hits');
+  const more = document.getElementById('more');
+  const toc = document.querySelector('#index details');
+  const indexLinks = [...toc.querySelectorAll('a')];
+  const mobile = matchMedia('(max-width:780px)');
+  const fa = new Intl.NumberFormat('fa-IR', {useGrouping:false});
+  const drills = [...document.querySelectorAll('.drill')];
+  const controls = document.getElementById('drill-tools');
+  let hits = [];
+  let rendered = 0;
+  let printState;
+
+  const picker = document.querySelector('.palette-picker');
+  const radios = [...picker.querySelectorAll('input')];
+  document.body.style.setProperty('--edition-accent',getComputedStyle(document.body).getPropertyValue('--accent'));
+  function applyTheme(radio) {
+    radio.checked = true;
+    document.body.dataset.palette = radio.value;
+    document.getElementById('palette-name').textContent = radio.parentElement.lastElementChild.textContent;
+  }
+  let savedTheme;
+  try { savedTheme = localStorage.getItem('porsa-reading-palette'); } catch {}
+  applyTheme(radios.find(radio => radio.value === savedTheme) || radios[0]);
+  picker.addEventListener('change', event => {
+    applyTheme(event.target);
+    try { localStorage.setItem('porsa-reading-palette', event.target.value); } catch {}
+  });
+  picker.addEventListener('keydown', event => {
+    if(event.key === 'Escape'){picker.open=false;picker.querySelector('summary').focus();}
+  });
+  document.addEventListener('click', event => { if(!picker.contains(event.target)) picker.open=false; });
+  picker.addEventListener('focusout', event => {if(event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open=false;});
+
+  function fold(value) {
+    return sourceCode(value.toLocaleLowerCase('fa')
+      .replace(/[۰-۹٠-٩]/g, c => String(c.charCodeAt(0) & 15))
+      .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/ۀ/g,'ه').replace(/ـ/g,'').replace(/٫/g,'.')
+      .replace(/[\u064B-\u065F\u0670\u200c\u200d]/g,'')
+      .replace(/\s+/g,' ').trim());
+  }
+
+  function queryValue() {
+    return sourceCode(fold(input.value).replace(/(?:منبع|مطالعه|پژوهش)\s*[:：]?\s*(?:r\s*[-–]?\s*)?(\d{1,3})(?!\d)/g,'r$1'));
+  }
+
+  const searchable = [...document.querySelectorAll('[data-source],[data-guide]')].map(node => {
+    const group = node.closest('.section,.drill');
+    const reference = node.closest('.ref');
+    const heading = reference?.querySelector('h3')?.textContent || group?.querySelector('h2,.title')?.textContent || document.querySelector('.hero h1').textContent;
+    const text = node.textContent.trim();
+    const value = fold(text);
+    return {
+      id: node.id,
+      group: group?.id,
+      title: heading,
+      normalTitle: fold(heading),
+      titlePacked: fold(heading).replace(/\s+/g,''),
+      ref: reference && node.matches('h3') ? reference.id.slice(4).toLowerCase() : null,
+      card: node.closest('.drill')?.id,
+      isTitle: node.matches('h2,h3,.title'),
+      text,
+      value,
+      packed: value.replace(/\s+/g,''),
+      latin: value.match(/[a-z0-9]+/g) || [],
+    };
+  });
+
+  function renderHits(first) {
+    if (first) {
+      list.replaceChildren();
+      list.scrollTop = 0;
+    }
+    const end = Math.min(rendered + 18,hits.length);
+    for (let i=rendered; i<end; i++) {
+      const match = hits[i];
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + match.id;
+      link.textContent = match.title;
+      const snippet = document.createElement('span');
+      const words = match.text.split(/\s+/);
+      const terms = queryValue().replace(/[«»"]/g,'').split(' ');
+      const index = words.findIndex(word => terms.some(term => fold(word).includes(term)));
+      const start = Math.max(0, index - 7);
+      const excerpt = words.slice(start).join(' ');
+      const preview = (start ? '… ' : '') + (excerpt.length > 180 ? excerpt.slice(0,177) + '…' : excerpt);
+      for (const token of preview.split(/(\s+)/)) {
+        const word = fold(token);
+        if (word && terms.some(term => word.includes(term))) {
+          const mark = document.createElement('mark');
+          mark.textContent = token;
+          snippet.append(mark);
+        } else {
+          snippet.append(token);
+        }
+      }
+      row.append(link,snippet);
+      list.append(row);
+    }
+    rendered = end;
+    list.hidden = rendered === 0;
+    more.hidden = rendered >= hits.length;
+    status.textContent = hits.length
+      ? fa.format(hits.length) + ' نتیجه · نمایش ' + fa.format(rendered)
+      : 'نتیجه‌ای پیدا نشد.';
+  }
+
+  function findMatches(q) {
+    const number = q.match(/^(?:(کارت|پرسش|سوال|سؤال|فصل|مرحله)\s*)?(\d{1,3})$/);
+    if (number) {
+      const n = Number(number[2]);
+      const kind = number[1];
+      const edition = document.body.dataset.edition;
+      if ((kind === 'کارت' && edition !== 'cards') ||
+          (['پرسش','سوال','سؤال'].includes(kind) && !['answers','cross'].includes(edition))) return [];
+      const section = kind === 'فصل' ? 'chapter-' : kind === 'مرحله' ? 'stage-' : '';
+      const target = section ? document.getElementById(section + String(n).padStart(2,'0')) : drills[n-1];
+      if (target) {
+        const heading = target.querySelector('.title,h2');
+        return [{id:target.id, title:heading.textContent, text:(target.querySelector('.prompt,p') || heading).textContent}];
+      }
+      if (kind) return [];
+    }
+    const quoted = /^["«](.*)["»]$/.exec(q);
+    const phrase = (quoted ? quoted[1] : q).trim();
+    if (!phrase) return [];
+    const words = phrase.split(/\s+/);
+    const main = words.filter(w => !['در','به','از','و','با','را'].includes(w));
+    const terms = main.length ? main : words;
+    const compact = phrase.replace(/\s+/g,'');
+    const best = new Map();
+    for (const rec of searchable) {
+      const title = rec.normalTitle;
+      const titlePacked = rec.titlePacked;
+      const exact = rec.value.includes(phrase);
+      if (quoted && !exact) continue;
+      const has = (term, value, packed) => /^r\d+$/.test(term)
+        ? value.match(/[a-z0-9]+/g)?.includes(term)
+        : packed.includes(term);
+      if (!terms.every(term => has(term,rec.value,rec.packed) || has(term,title,titlePacked))) continue;
+      const inBody = terms.filter(term => has(term,rec.value,rec.packed)).length;
+      const score = (rec.ref === phrase ? 200 : 0) + (title === phrase ? 80 : 0)
+        + (exact ? 32 : rec.packed.includes(compact) ? 20 : 0)
+        + (titlePacked.includes(compact) ? 16 : 0) + 4 * inBody
+        + (rec.isTitle ? 2 : 0);
+      const key = rec.card || rec.id;
+      if (!best.has(key) || best.get(key).score < score) best.set(key,{...rec,score});
+    }
+    return [...best.values()].sort((a,b) => b.score - a.score);
+  }
+
+  function search() {
+    const q = queryValue();
+    status.hidden = !q;
+    clear.disabled = !input.value;
+    rendered = 0;
+    if (!q) {
+      hits = [];
+      list.replaceChildren();
+      list.hidden = more.hidden = true;
+      return;
+    }
+    hits = findMatches(q);
+    renderHits(true);
+  }
+
+  function reveal(hash, scroll) {
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    if (target.id === 'index') toc.open = true;
+    const note = target.closest('.docnote'); if(note) note.open = true;
+    const drill = target.closest('.drill');
+    if (drill) drill.open = true;
+    const group = target.closest('.section,.drill');
+    for (const link of indexLinks) {
+      if (group && link.hash === '#' + group.id) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+    if (scroll) requestAnimationFrame(() => {
+      const focusTarget = target.matches('.drill') ? target.querySelector('summary') :
+        target.id === 'index' ? toc.querySelector('summary') : target;
+      if (!focusTarget.matches('a,button,input,summary,[tabindex]')) focusTarget.tabIndex = -1;
+      focusTarget.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
+    });
+  }
+
+  window.addEventListener('hashchange', () => reveal(location.hash,true));
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (link.hash === '#index') toc.open = true;
+    else if (mobile.matches && link.closest('#index')) toc.open = false;
+    if (link.hash === location.hash) {
+      event.preventDefault();
+      reveal(link.hash,true);
+    }
+  });
+  form.hidden = false;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!hits.length) return;
+    const hash = '#' + hits[0].id;
+    if (location.hash === hash) reveal(hash,true);
+    else location.hash = hash;
+  });
+  input.addEventListener('input', search);
+  clear.addEventListener('click', () => {
+    input.value = '';
+    search();
+    input.focus();
+  });
+  more.addEventListener('click', () => {
+    const firstNew = rendered;
+    renderHits(false);
+    list.children[firstNew]?.querySelector('a')?.focus();
+  });
+  toc.open = !mobile.matches;
+  mobile.addEventListener('change', event => { toc.open = !event.matches || location.hash === '#index'; });
+  if (controls) {
+    controls.hidden = false;
+    const open = document.getElementById('open-all');
+    const close = document.getElementById('close-all');
+    for (const button of [open,close]) button.addEventListener('click', () => {
+      for (const drill of drills) drill.open = button === open;
+    });
+    addEventListener('beforeprint', () => {
+      printState = drills.map(drill => drill.open);
+      for (const drill of drills) drill.open = true;
+    });
+    addEventListener('afterprint', () => {
+      if (printState) drills.forEach((drill,i) => { drill.open = printState[i]; });
+    });
+  }
+  if (location.hash) reveal(location.hash,true);
+})();
+
+</script>
+<script>(()=>{const nav = document.querySelector('.docrail');
+const track = nav.querySelector('.rail-track');
+const links = [...track.querySelectorAll('a')];
+const [back, next] = nav.querySelectorAll('button');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+function updateRail(){
+  const overflow = track.scrollWidth > track.clientWidth + 1;
+  back.hidden = next.hidden = !overflow;
+  back.disabled = -track.scrollLeft < 2;
+  next.disabled = track.scrollWidth - track.clientWidth + track.scrollLeft < 2;
+}
+function stepRail(direction){
+  track.scrollBy({left: direction * Math.max(100, track.clientWidth * .72),behavior:motion.matches?'instant':'smooth'});
+}
+back.onclick = () => stepRail(1);
+next.onclick = () => stepRail(-1);
+track.addEventListener('scroll',updateRail,{passive:true});
+track.addEventListener('keydown',event=>{
+  const i = links.indexOf(event.target);
+  if(i<0 || event.altKey || event.metaKey || event.ctrlKey) return;
+  const j = {ArrowLeft:i+1,ArrowRight:i-1,Home:0,End:links.length-1}[event.key];
+  if(j===undefined) return;
+  event.preventDefault();
+  links[Math.max(0,Math.min(j,links.length-1))].focus();
+});
+function layoutRail(){
+  back.hidden = next.hidden = true;
+  updateRail();
+  updateRail();
+}
+new ResizeObserver(layoutRail).observe(nav);
+layoutRail();
+const active = track.querySelector('[aria-current=page]');
+function showActive(){
+  layoutRail();
+  if (!active || back.hidden) return;
+  const rect = active.getBoundingClientRect(), box = track.getBoundingClientRect();
+  track.scrollBy({left:(rect.left+rect.right-box.left-box.right)/2,behavior:'instant'});
+  updateRail();
+}
+showActive();
+document.fonts.ready.then(showActive);
+const topics=document.getElementById('topics');topics?.addEventListener('change',()=>{if(!topics.value)return;const card=document.getElementById(topics.value);card.open=true;location.hash=card.id;card.querySelector('summary').focus();topics.value=''});const note=document.querySelector('.docnote');let wasOpen;addEventListener('beforeprint',()=>{wasOpen=note.open;note.open=true});addEventListener('afterprint',()=>note.open=wasOpen)})();</script><script src="p11.js"></script><script src="../assets/highlight.js" defer></script><script src="../assets/search.js" defer></script></body></html>
